@@ -1,6 +1,13 @@
 {
   "articles": [
     {
+      "source": "Rigzone",
+      "titre": "Rystad Says Russian Refinery Runs Drop to Lowest in Decades",
+      "lien": "https://www.rigzone.com/news/wire/rystad_says_russian_refinery_runs_drop_to_lowest_in_decades-28-nov-2026-185187-article/?rss=true",
+      "date": "2026-11-28T12:00:00+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Rystad-Says-Russian-Refinery-Runs-Drop-to-Lowest-in-Decades-185187-1200x628.png"
+    },
+    {
       "source": "OilPrice",
       "titre": "Wasted Wind and Solar Power Could Run Factories and Data Centers",
       "lien": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Wasted-Wind-and-Solar-Power-Could-Run-Factories-and-Data-Centers.html",
