@@ -2,6 +2,41 @@
   "articles": [
     {
       "source": "Rigzone",
+      "titre": "Petronas Makes First Delivery of Bio-LNG from Malaysia to Japan",
+      "lien": "https://www.rigzone.com/news/petronas_makes_first_delivery_of_biolng_from_malaysia_to_japan-29-nov-2026-185186-article/?rss=true",
+      "date": "2026-11-29T11:00:00+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Petronas-Makes-First-Delivery-of-BioLNG-from-Malaysia-to-Japan-185186-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "U.S. Builds Just 10% of Power Lines Needed to Meet Demand",
+      "lien": "https://oilprice.com/Energy/Energy-General/US-Builds-Just-10-of-Power-Lines-Needed-to-Meet-Demand.html",
+      "date": "2026-11-28T22:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-11-27_uzrqoyahf0.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "U.S. Deep-Sea Mining Plans Spark an Environmental and Legal Battle",
+      "lien": "https://oilprice.com/Energy/Energy-General/US-Deep-Sea-Mining-Plans-Spark-an-Environmental-and-Legal-Battle.html",
+      "date": "2026-11-28T20:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-11-27_fsybg0uhaj.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Energy Fuels Shelves Rare Earths to Run a Million-Pound Uranium Campaign",
+      "lien": "https://oilprice.com/Energy/Energy-General/Energy-Fuels-Shelves-Rare-Earths-to-Run-a-Million-Pound-Uranium-Campaign.html",
+      "date": "2026-11-28T18:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-11-27_nxb6fckzok.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "New York Bets $228 Million on the Future of Offshore Wind",
+      "lien": "https://oilprice.com/Alternative-Energy/Wind-Power/New-York-Bets-228-Million-on-the-Future-of-Offshore-Wind.html",
+      "date": "2026-11-28T16:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-11-27_bt1pvsrikm.jpg"
+    },
+    {
+      "source": "Rigzone",
       "titre": "Rystad Says Russian Refinery Runs Drop to Lowest in Decades",
       "lien": "https://www.rigzone.com/news/wire/rystad_says_russian_refinery_runs_drop_to_lowest_in_decades-28-nov-2026-185187-article/?rss=true",
       "date": "2026-11-28T12:00:00+00:00",
@@ -13053,13 +13088,6 @@
       "titre": "U.S. LNG exports rose 23% in the first half of 2026 because of higher capacity",
       "lien": "https://www.eia.gov/todayinenergy/detail.php?id=68064",
       "date": "2026-09-01T14:00:00+00:00",
-      "image": null
-    },
-    {
-      "source": "IFPEN",
-      "titre": "Tableau de bord transport - 2ème trimestre 2026",
-      "lien": "https://www.ifpenergiesnouvelles.fr/article/tableau-bord-transport-2eme-trimestre-2026",
-      "date": "2026-08-31T08:17:29+00:00",
       "image": null
     },
     {
