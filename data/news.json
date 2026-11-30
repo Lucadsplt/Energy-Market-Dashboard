@@ -1,6 +1,209 @@
 {
   "articles": [
     {
+      "source": "OilPrice",
+      "titre": "How Baghdad Just Killed Kurdistan’s Oil Dream -- And Why Trump Allowed It",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/How-Baghdad-Just-Killed-Kurdistans-Oil-Dream-And-Why-Trump-Allowed-It.html",
+      "date": "2026-11-30T20:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-11-30_a2dkizxi8s.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Iraqi Panel Targets Kurdish Government, Oil Firms and Barzani's Son",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Iraqi-Panel-Targets-Kurdish-Government-Oil-Firms-and-Barzanis-Son.html",
+      "date": "2026-11-30T19:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-11-30_yvcpn3jt0z.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "OPEC+ defers 2027 output decision amid production capacity disputes",
+      "lien": "https://www.ogj.com/general-interest/economics-markets/news/55421942/opec-defers-2027-output-decision-amid-production-capacity-disputes",
+      "date": "2026-11-30T19:29:15+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/11/6b0dcad9b7141e451a1e1cb6-6a70b675d773f2f768d246b5opec.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Targa Resources to acquire Kinetik Holdings, expand Delaware basin footprint",
+      "lien": "https://www.ogj.com/general-interest/companies/news/55421911/targa-resources-to-acquire-kinetik-holdings-expand-delaware-basin-footprint",
+      "date": "2026-11-30T19:21:34+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/11/6b0dbefd97f36ed11bd52dca-kinetic_targa.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "China’s Push for Central Asian Connectivity Gains Speed",
+      "lien": "https://oilprice.com/Energy/Energy-General/Chinas-Push-for-Central-Asian-Connectivity-Gains-Speed.html",
+      "date": "2026-11-30T19:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-11-30_0e34n9sxpq.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "UK National Grid Plans $15.7 Billion Investment in Power Distribution",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/UK-National-Grid-Plans-157-Billion-Investment-in-Power-Distribution.html",
+      "date": "2026-11-30T18:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-11-30_rjwdpnn8m6.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Iraq Threatens to Quit OPEC After Fresh Dispute Over Oil Production Quotas",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/Iraq-Threatens-to-Quit-OPEC-After-Fresh-Dispute-Over-Oil-Production-Quotas.html",
+      "date": "2026-11-30T18:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-11-30_hubrv8oomn.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "FERC approves 61 gas projects in Swett's first year, advances policy reforms",
+      "lien": "https://www.ogj.com/general-interest/government/news/55421867/ferc-approves-61-gas-projects-in-swetts-first-year-advances-policy-reforms",
+      "date": "2026-11-30T17:55:53+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Niger Strips China’s CNPC of Undeveloped Oil Fields",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Niger-Strips-Chinas-CNPC-of-Undeveloped-Oil-Fields.html",
+      "date": "2026-11-30T17:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-11-30_jlyajo7dr2.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "IEA Warns Harsh Winter Could Send European Energy Bills Soaring",
+      "lien": "https://oilprice.com/Energy/Energy-General/IEA-Warns-Harsh-Winter-Could-Send-European-Energy-Bills-Soaring.html",
+      "date": "2026-11-30T17:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-11-30_xvsyogb12h.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Japan Expects Little Change in Middle East Crude Share for 2027",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Japan-Expects-Little-Change-in-Middle-East-Crude-Share-for-2027.html",
+      "date": "2026-11-30T16:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-11-30_n8ouaqbrgs.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "5 Oil Stocks to Watch as OPEC+ Leaves 2027 Wide Open",
+      "lien": "https://oilprice.com/Energy/Energy-General/5-Oil-Stocks-to-Watch-as-OPEC-Leaves-2027-Wide-Open.html",
+      "date": "2026-11-30T16:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-11-30_swr4ua8sgp.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Iraq Weighs Freezing OPEC Membership After Saudi Snub",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Weighs-Freezing-OPEC-Membership-After-Saudi-Snub.html",
+      "date": "2026-11-30T15:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-11-30_ebb7gh4crt.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "BP, Iberdrola Fire Up Spain's Biggest Green Hydrogen Plant",
+      "lien": "https://www.rigzone.com/news/bp_iberdrola_fire_up_spains_biggest_green_hydrogen_plant-30-nov-2026-185201-article/?rss=true",
+      "date": "2026-11-30T15:28:00+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/BP-Iberdrola-Fire-Up-Spains-Biggest-Green-Hydrogen-Plant-185201-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "North America Breaks Rig Addition Streak, BH Shows",
+      "lien": "https://www.rigzone.com/news/north_america_breaks_rig_addition_streak_bh_shows-30-nov-2026-185200-article/?rss=true",
+      "date": "2026-11-30T15:09:48+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/North-America-Breaks-Rig-Addition-Streak-BH-Shows-185200-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Ukraine Signals Readiness for Ceasefire as Pressure Mounts on Putin",
+      "lien": "https://oilprice.com/Geopolitics/Europe/Ukraine-Signals-Readiness-for-Ceasefire-as-Pressure-Mounts-on-Putin.html",
+      "date": "2026-11-30T15:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-11-30_1gtjxfhsey.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "YPF Moves Ahead With $24B LNG Plant",
+      "lien": "https://www.rigzone.com/news/wire/ypf_moves_ahead_with_24b_lng_plant-30-nov-2026-185198-article/?rss=true",
+      "date": "2026-11-30T14:57:23+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/YPF-Moves-Ahead-With-24B-LNG-Plant-185198-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "BW Offshore Boosts Earnings Outlook",
+      "lien": "https://www.rigzone.com/news/bw_offshore_boosts_earnings_outlook-30-nov-2026-185197-article/?rss=true",
+      "date": "2026-11-30T14:37:59+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/BW-Offshore-Boosts-Earnings-Outlook-185197-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Dangote Refinery IPO Raises $2 Billion Amid Strong Interest",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Dangote-Refinery-IPO-Raises-2-Billion-Amid-Strong-Interest.html",
+      "date": "2026-11-30T14:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-11-30_cgpvf2jws6.jpg"
+    },
+    {
+      "source": "EIA",
+      "titre": "California is a large and changing fuel market",
+      "lien": "https://www.eia.gov/todayinenergy/detail.php?id=68544",
+      "date": "2026-11-30T14:00:00+00:00",
+      "image": "https://www.eia.gov/todayinenergy/images/2026.11.30/main.png?1796069379"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Egypt’s Gas Sector Remains Attractive Despite Production Drop",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Egypts-Gas-Sector-Remains-Attractive-Despite-Production-Drop.html",
+      "date": "2026-11-30T13:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-11-30_xqjnftadch.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "OPEC+ Buys Time but Market Won't Wait",
+      "lien": "https://www.rigzone.com/news/opec_buys_time_but_market_wont_wait-30-nov-2026-185196-article/?rss=true",
+      "date": "2026-11-30T13:17:48+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/OPEC-Buys-Time-but-Market-Wont-Wait-185196-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Iberdrola Gets Final Approval for Caruna Acquisition",
+      "lien": "https://www.rigzone.com/news/iberdrola_gets_final_approval_for_caruna_acquisition-30-nov-2026-185195-article/?rss=true",
+      "date": "2026-11-30T12:48:26+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Iberdrola-Gets-Final-Approval-for-Caruna-Acquisition-185195-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Iraq Seeks 5.9 Million Bpd Oil Production Capacity in OPEC Deals",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Seeks-59-Million-Bpd-Oil-Production-Capacity-in-OPEC-Deals.html",
+      "date": "2026-11-30T12:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-11-30_ogmhuu7jdk.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Russia’s LNG Giant Pivots to Asia Ahead of EU Import Ban",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Russias-LNG-Giant-Pivots-to-Asia-Ahead-of-EU-Import-Ban.html",
+      "date": "2026-11-30T11:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-11-30_zzg96eao4t.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "UK Energy Supply Chain Needs Greater Transparency",
+      "lien": "https://www.rigzone.com/news/uk_energy_supply_chain_needs_greater_transparency-30-nov-2026-185194-article/?rss=true",
+      "date": "2026-11-30T11:06:25+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/UK-Energy-Supply-Chain-Needs-Greater-Transparency-185194-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Chevron, Woodside Complete Swap of Aussie LNG Stakes",
+      "lien": "https://www.rigzone.com/news/chevron_woodside_complete_swap_of_aussie_lng_stakes-30-nov-2026-185193-article/?rss=true",
+      "date": "2026-11-30T11:06:23+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Chevron-Woodside-Complete-Swap-of-Aussie-LNG-Stakes-185193-1200x628.png"
+    },
+    {
+      "source": "IFPEN",
+      "titre": "Numéro 62 de Science@ifpen - Travaux de doctorants et prix Yves Chauvin",
+      "lien": "https://www.ifpenergiesnouvelles.fr/article/numero-62-scienceifpen-travaux-doctorants-et-prix-yves-chauvin",
+      "date": "2026-11-30T09:39:38+00:00",
+      "image": null
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Dangote Refinery Scores Africa's Biggest IPO",
+      "lien": "https://www.rigzone.com/news/wire/dangote_refinery_scores_africas_biggest_ipo-30-nov-2026-185192-article/?rss=true",
+      "date": "2026-11-30T08:37:46+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Dangote-Refinery-Scores-Africas-Biggest-IPO-185192-1200x628.png"
+    },
+    {
       "source": "Rigzone",
       "titre": "Petronas Makes First Delivery of Bio-LNG from Malaysia to Japan",
       "lien": "https://www.rigzone.com/news/petronas_makes_first_delivery_of_biolng_from_malaysia_to_japan-29-nov-2026-185186-article/?rss=true",
@@ -377,6 +580,13 @@
       "lien": "https://oilprice.com/Latest-Energy-News/World-News/Dutch-Gas-Network-Operator-Proposes-Creation-of-Strategic-Reserve.html",
       "date": "2026-11-26T13:30:00+00:00",
       "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-11-26_0j2i1qv9wz.jpg"
+    },
+    {
+      "source": "IFPEN",
+      "titre": "Produire des capsules à cœur liquide pour améliorer la catalyse",
+      "lien": "https://www.ifpenergiesnouvelles.fr/article/produire-des-capsules-coeur-liquide-ameliorer-catalyse",
+      "date": "2026-11-26T13:19:04+00:00",
+      "image": null
     },
     {
       "source": "OilPrice",
@@ -13081,13 +13291,6 @@
       "titre": "Weekly average load in ERCOT continues near record high",
       "lien": "https://www.eia.gov/todayinenergy/detail.php?id=68084",
       "date": "2026-09-03T14:00:00+00:00",
-      "image": null
-    },
-    {
-      "source": "EIA",
-      "titre": "U.S. LNG exports rose 23% in the first half of 2026 because of higher capacity",
-      "lien": "https://www.eia.gov/todayinenergy/detail.php?id=68064",
-      "date": "2026-09-01T14:00:00+00:00",
       "image": null
     },
     {
