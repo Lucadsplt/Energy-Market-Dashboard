@@ -2,6 +2,244 @@
   "articles": [
     {
       "source": "OilPrice",
+      "titre": "LNG Glut Is Coming, But Not For A Few Years",
+      "lien": "https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Is-Coming-But-Not-For-A-Few-Years.html",
+      "date": "2026-12-02T00:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-01_i5oebwkzhb.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Ford to End German Carmaking: “The Most Expensive Place to Build a Car”",
+      "lien": "https://oilprice.com/Energy/Energy-General/Ford-to-End-German-Carmaking-The-Most-Expensive-Place-to-Build-a-Car.html",
+      "date": "2026-12-01T23:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-01_i0fjdamnse.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Big Tech's Fusion Bet Gets a Reality Check From a Swiss Plasma Model",
+      "lien": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Big-Techs-Fusion-Bet-Gets-a-Reality-Check-From-a-Swiss-Plasma-Model.html",
+      "date": "2026-12-01T22:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-01_xuxvfclhid.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "US Crude Oil Inventories Dip As Product Inventories Increase",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/US-Crude-Oil-Inventories-Dip-As-Product-Inventories-Increase.html",
+      "date": "2026-12-01T21:52:50+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-01_0cwxw1yizm.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Oil Surges as Middle East Risks Intensify",
+      "lien": "https://www.rigzone.com/news/wire/oil_surges_as_middle_east_risks_intensify-01-dec-2026-185213-article/?rss=true",
+      "date": "2026-12-01T21:07:55+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Oil-Surges-as-Middle-East-Risks-Intensify-185213-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Record Diesel Prices Are Quietly Squeezing U.S. Shale Margins",
+      "lien": "https://oilprice.com/Energy/Energy-General/Record-Diesel-Prices-Are-Quietly-Squeezing-US-Shale-Margins.html",
+      "date": "2026-12-01T21:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-01_4yjgdpwqzf.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Equinor Backs Startup That Captures CO2 From Seawater",
+      "lien": "https://www.rigzone.com/news/wire/equinor_backs_startup_that_captures_co2_from_seawater-01-dec-2026-185211-article/?rss=true",
+      "date": "2026-12-01T21:00:00+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Equinor-Backs-Startup-That-Captures-CO2-From-Seawater-185211-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Why Venezuela’s New Oil Output Target Isn’t As Achievable As It Looks",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/Why-Venezuelas-New-Oil-Output-Target-Isnt-As-Achievable-As-It-Looks.html",
+      "date": "2026-12-01T20:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-01_w17ncpse9q.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "OGJ survey reveals an increase in global oil and gas reserves",
+      "lien": "https://www.ogj.com/general-interest/economics-markets/article/55418481/ogj-survey-reveals-an-increase-in-global-oil-and-gas-reserves",
+      "date": "2026-12-01T19:48:18+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/12/6b0f242e920d21237df16a40-shutterstock_2758412013.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "US DOE authorizes increased LNG exports from Cheniere’s Corpus Christi LNG plant",
+      "lien": "https://www.ogj.com/general-interest/government/news/55422257/us-doe-authorizes-increased-lng-exports-from-chenieres-corpus-christi-lng-plant",
+      "date": "2026-12-01T19:45:34+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Chord executives warn of high-single-digit inflation in ’27",
+      "lien": "https://www.ogj.com/general-interest/companies/news/55422283/chord-executives-warn-of-high-single-digit-inflation-in-27",
+      "date": "2026-12-01T19:42:47+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/12/6b0f1d62c8e1671f39fc3d04-chrd_williston_well_1.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Russia Loses Major Turkish Oil Buyer",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Loses-Major-Turkish-Oil-Buyer.html",
+      "date": "2026-12-01T19:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-01_39x4ndrkoq.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Armenia’s Constitutional Battle Threatens Landmark Peace Deal With Azerbaijan",
+      "lien": "https://oilprice.com/Geopolitics/Asia/Armenias-Constitutional-Battle-Threatens-Landmark-Peace-Deal-With-Azerbaijan.html",
+      "date": "2026-12-01T19:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-11-30_cbnrtx2hoy.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Iran Threatens Oil Pipelines and Export Terminals Across the Gulf",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Threatens-Oil-Pipelines-and-Export-Terminals-Across-the-Gulf.html",
+      "date": "2026-12-01T18:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-01_o1dfp0ygsy.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Gold Posts a Third Straight Monthly Loss as a December Fed Hike Looms",
+      "lien": "https://oilprice.com/Metals/Commodities/Gold-Posts-a-Third-Straight-Monthly-Loss-as-a-December-Fed-Hike-Looms.html",
+      "date": "2026-12-01T18:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-01_yzhtfqvmex.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Iraq Asks Oil Majors For More Despite OPEC Fight",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Asks-Oil-Majors-For-More-Despite-OPEC-Fight.html",
+      "date": "2026-12-01T17:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-01_6fzbuptpgm.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Russia Targets Ukraine’s Energy Grid as Ceasefire Diplomacy Continues",
+      "lien": "https://oilprice.com/Geopolitics/Europe/Russia-Targets-Ukraines-Energy-Grid-as-Ceasefire-Diplomacy-Continues.html",
+      "date": "2026-12-01T17:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-11-30_jqax621dnb.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Why Is the Oil Price Rising Today?",
+      "lien": "https://www.rigzone.com/news/why_is_the_oil_price_rising_today-01-dec-2026-185212-article/?rss=true",
+      "date": "2026-12-01T16:39:45+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Why-Is-the-Oil-Price-Rising-Today-185212-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Europe Wins the Race for U.S. Spot LNG as China Steps Back",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Europe-Wins-the-Race-for-US-Spot-LNG-as-China-Steps-Back.html",
+      "date": "2026-12-01T16:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-01_1vriofhywp.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Oil Markets Have Become Dangerously Comfortable With Tanker Attacks",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/Oil-Markets-Have-Become-Dangerously-Comfortable-With-Tanker-Attacks.html",
+      "date": "2026-12-01T16:15:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-01_pdpm3hx7ao.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Iraq Seeks Oil Majors' Output Boost",
+      "lien": "https://www.rigzone.com/news/wire/iraq_seeks_oil_majors_output_boost-01-dec-2026-185210-article/?rss=true",
+      "date": "2026-12-01T15:54:58+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Iraq-Seeks-Oil-Majors-Output-Boost-185210-1200x628.png"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "North American refiners benefit from strong margins as distillate markets remain tight",
+      "lien": "https://www.ogj.com/general-interest/economics-markets/news/55422138/north-american-refiners-benefit-from-strong-margins-as-distillate-markets-remain-tight",
+      "date": "2026-12-01T15:41:20+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/12/6b0ee29f97f36ed11bd8b864-morningstar_refining.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "EU Moves to Strengthen Carbon Border Tax Rules",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/EU-Moves-to-Strengthen-Carbon-Border-Tax-Rules.html",
+      "date": "2026-12-01T15:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-01_vh7stgurjm.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Var Energi Starts Up New Balder Project",
+      "lien": "https://www.rigzone.com/news/var_energi_starts_up_new_balder_project-01-dec-2026-185209-article/?rss=true",
+      "date": "2026-12-01T14:18:04+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Var-Energi-Starts-Up-New-Balder-Project-185209-1200x628.png"
+    },
+    {
+      "source": "EIA",
+      "titre": "Hawaii imports fuel to supplement its lone oil refinery",
+      "lien": "https://www.eia.gov/todayinenergy/detail.php?id=68545",
+      "date": "2026-12-01T14:00:00+00:00",
+      "image": "https://www.eia.gov/todayinenergy/images/2026.12.01/main.png?1796172757"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Petronas farms out partial interest in East Java block to INPEX",
+      "lien": "https://www.ogj.com/general-interest/companies/news/55422103/petronas-farms-out-partial-interest-in-east-java-block-to-inpex",
+      "date": "2026-12-01T13:36:02+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/12/6b0ec6ebc8e1671f39fb4fb4-inpex_north_madura_ii_block.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Norway to Roll Out New Work Injury, Illness Compensation Rules Next Year",
+      "lien": "https://www.rigzone.com/news/norway_to_roll_out_new_work_injury_illness_compensation_rules_next_year-01-dec-2026-185208-article/?rss=true",
+      "date": "2026-12-01T13:32:41+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Norway-to-Roll-Out-New-Work-Injury-Illness-Compensation-Rules-Next-Year-185208-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "ADNOC Report Finds Energy AI Investment, Adoption Accelerating",
+      "lien": "https://www.rigzone.com/news/adnoc_report_finds_energy_ai_investment_adoption_accelerating-01-dec-2026-185207-article/?rss=true",
+      "date": "2026-12-01T13:25:28+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/ADNOC-Report-Finds-Energy-AI-Investment-Adoption-Accelerating-185207-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Petronas Takes Over Vietnamese Gas Field from ExxonMobil",
+      "lien": "https://www.rigzone.com/news/wire/petronas_takes_over_vietnamese_gas_field_from_exxonmobil-01-dec-2026-185206-article/?rss=true",
+      "date": "2026-12-01T11:29:36+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Petronas-Takes-Over-Vietnamese-Gas-Field-from-ExxonMobil-185206-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "LA Earthquakes Trigger Chevron Refinery Safety System",
+      "lien": "https://www.rigzone.com/news/la_earthquakes_trigger_chevron_refinery_safety_system-01-dec-2026-185205-article/?rss=true",
+      "date": "2026-12-01T11:06:19+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/LA-Earthquakes-Trigger-Chevron-Refinery-Safety-System-185205-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Reabold Says High Court Upheld West Newton Well Permit",
+      "lien": "https://www.rigzone.com/news/reabold_says_high_court_upheld_west_newton_well_permit-01-dec-2026-185204-article/?rss=true",
+      "date": "2026-12-01T09:00:31+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Reabold-Says-High-Court-Upheld-West-Newton-Well-Permit-185204-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "BPCL Eyes $9B Debt to Build Indian Refinery",
+      "lien": "https://www.rigzone.com/news/wire/bpcl_eyes_9b_debt_to_build_indian_refinery-01-dec-2026-185203-article/?rss=true",
+      "date": "2026-12-01T07:28:25+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/BPCL-Eyes-9B-Debt-to-Build-Indian-Refinery-185203-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Oil Posts First Monthly Drop Since June",
+      "lien": "https://www.rigzone.com/news/wire/oil_posts_first_monthly_drop_since_june-30-nov-2026-185202-article/?rss=true",
+      "date": "2026-11-30T22:13:38+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Oil-Posts-First-Monthly-Drop-Since-June-185202-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Birol Says Rosebank Isn't a 'Gamechanger' for UK",
+      "lien": "https://www.rigzone.com/news/wire/birol_says_rosebank_isnt_a_gamechanger_for_uk-30-nov-2026-185199-article/?rss=true",
+      "date": "2026-11-30T21:00:00+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Birol-Says-Rosebank-Isnt-a-Gamechanger-for-UK-185199-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
       "titre": "How Baghdad Just Killed Kurdistan’s Oil Dream -- And Why Trump Allowed It",
       "lien": "https://oilprice.com/Energy/Crude-Oil/How-Baghdad-Just-Killed-Kurdistans-Oil-Dream-And-Why-Trump-Allowed-It.html",
       "date": "2026-11-30T20:00:00+00:00",
