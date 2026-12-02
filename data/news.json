@@ -2,6 +2,13 @@
   "articles": [
     {
       "source": "OilPrice",
+      "titre": "Argentina’s $51 Billion LNG Gamble Is a Bet on Asian Demand",
+      "lien": "https://oilprice.com/Energy/Natural-Gas/Argentinas-51-Billion-LNG-Gamble-Is-a-Bet-on-Asian-Demand.html",
+      "date": "2026-12-02T01:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-01_a4cmiqn7ur.jpg"
+    },
+    {
+      "source": "OilPrice",
       "titre": "LNG Glut Is Coming, But Not For A Few Years",
       "lien": "https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Is-Coming-But-Not-For-A-Few-Years.html",
       "date": "2026-12-02T00:00:00+00:00",
