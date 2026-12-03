@@ -2,6 +2,34 @@
   "articles": [
     {
       "source": "OilPrice",
+      "titre": "EU Snaps Up 44% of Russian LNG Exports Ahead of Landmark Ban",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/EU-Snaps-Up-44-of-Russian-LNG-Exports-Ahead-of-Landmark-Ban.html",
+      "date": "2026-12-03T08:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-03_o3fbmmcngh.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Restart of Khor Mor Gas Field Uncertain Following Drone Strikes",
+      "lien": "https://www.rigzone.com/news/wire/restart_of_khor_mor_gas_field_uncertain_following_drone_strikes-03-dec-2026-185226-article/?rss=true",
+      "date": "2026-12-03T08:05:43+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Restart-of-Khor-Mor-Gas-Field-Uncertain-Following-Drone-Strikes-185226-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Australia Greenlights Massive Coal Mine Extension Despite Climate Goals",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Australia-Greenlights-Massive-Coal-Mine-Extension-Despite-Climate-Goals.html",
+      "date": "2026-12-03T07:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-03_esh61gkvax.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "MidOcean Doubles Down on Aussie LNG with Santos Stake",
+      "lien": "https://www.rigzone.com/news/midocean_doubles_down_on_aussie_lng_with_santos_stake-03-dec-2026-185225-article/?rss=true",
+      "date": "2026-12-03T06:45:26+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/MidOcean-Doubles-Down-on-Aussie-LNG-with-Santos-Stake-185225-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
       "titre": "Oil Prices Edge Lower Despite Mounting Middle East Supply Risks",
       "lien": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Edge-Lower-Despite-Mounting-Middle-East-Supply-Risks.html",
       "date": "2026-12-03T05:50:00+00:00",
