@@ -2,6 +2,230 @@
   "articles": [
     {
       "source": "OilPrice",
+      "titre": "Oil Prices Edge Lower Despite Mounting Middle East Supply Risks",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Edge-Lower-Despite-Mounting-Middle-East-Supply-Risks.html",
+      "date": "2026-12-03T05:50:00+00:00",
+      "image": "https://d1o9e4un86hhpc.cloudfront.net/images/facebook-share-logo.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "The 2027 Oil Glut Exists on Paper, Not in the Tanks",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/The-2027-Oil-Glut-Exists-on-Paper-Not-in-the-Tanks.html",
+      "date": "2026-12-03T01:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-02_l3xjdasz1p.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "A Democratic Congress Can't Fix Clean Energy's Cost of Capital",
+      "lien": "https://oilprice.com/Alternative-Energy/Renewable-Energy/A-Democratic-Congress-Cant-Fix-Clean-Energys-Cost-of-Capital.html",
+      "date": "2026-12-03T00:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-02_sbkhajwctg.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Diamondback commits gas, water management for West Texas data center project",
+      "lien": "https://www.ogj.com/general-interest/companies/news/55422719/diamondback-commits-gas-water-infrastructure-for-west-texas-ai-data-center-project",
+      "date": "2026-12-02T23:33:59+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Venezuela’s Opposition Vows to Attract $200 Billion Energy Investment",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/Venezuelas-Opposition-Vows-to-Attract-200-Billion-Energy-Investment.html",
+      "date": "2026-12-02T23:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-02_fj1wwz0zq3.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "New 3D Platform Could Make China's Fast Nuclear Pipeline Even Faster",
+      "lien": "https://oilprice.com/Alternative-Energy/Nuclear-Power/New-3D-Platform-Could-Make-Chinas-Fast-Nuclear-Pipeline-Even-Faster.html",
+      "date": "2026-12-02T22:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-02_dyrc6coslm.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Gulf Oil Exports Plunge as Glut Talk Grows",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/Gulf-Oil-Exports-Plunge-as-Glut-Talk-Grows.html",
+      "date": "2026-12-02T21:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-02_fja02iyyve.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Kenya Starts First Oil at Ex-Tullow Fields",
+      "lien": "https://www.rigzone.com/news/wire/kenya_starts_first_oil_at_extullow_fields-02-dec-2026-185222-article/?rss=true",
+      "date": "2026-12-02T21:00:00+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Sweden-Concludes-Nord-Stream-Explosions-Caused-by-Sabotage-171091-582x327.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Oil Climbs as Supply Risks Intensify",
+      "lien": "https://www.rigzone.com/news/wire/oil_climbs_as_supply_risks_intensify-02-dec-2026-185224-article/?rss=true",
+      "date": "2026-12-02T20:41:05+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Oil-Climbs-as-Supply-Risks-Intensify-185224-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "ExxonMobil Unleashes Its Next Wave of Oil Production Growth",
+      "lien": "https://oilprice.com/Energy/Energy-General/ExxonMobil-Unleashes-Its-Next-Wave-of-Oil-Production-Growth.html",
+      "date": "2026-12-02T20:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-02_xoh7gnkvvd.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "EIA: US crude oil inventories up 3.3 million bbl",
+      "lien": "https://www.ogj.com/general-interest/economics-markets/news/55422602/eia-us-crude-oil-inventories-up-33-million-bbl",
+      "date": "2026-12-02T19:10:08+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/12/6b106d04b847153e1514f603-ogjrecapnovember272026.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "New Canadian Pipeline Would Export LNG from the Beaufort Sea",
+      "lien": "https://oilprice.com/Energy/Natural-Gas/New-Canadian-Pipeline-Would-Export-LNG-from-the-Beaufort-Sea.html",
+      "date": "2026-12-02T19:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-02_h0ea1rmrox.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Germany Moves to Give Offshore Wind Developers a Way Out of Costly Leases",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Germany-Moves-to-Give-Offshore-Wind-Developers-a-Way-Out-of-Costly-Leases.html",
+      "date": "2026-12-02T18:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-02_npuldi8sqy.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "bp awarded license offshore Venezuela",
+      "lien": "https://www.ogj.com/general-interest/news/55422552/bp-awarded-offshore-venezuela-license",
+      "date": "2026-12-02T18:16:33+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/12/6b10600a595199f1189abf10-26030498979978__marko_bukorovicderamstime.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Why Governments Are Walking Back Nuclear Power Phaseouts",
+      "lien": "https://oilprice.com/Energy/Energy-General/Why-Governments-Are-Walking-Back-Nuclear-Power-Phaseouts.html",
+      "date": "2026-12-02T18:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-02_p6e2wv7lgh.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "US Congress passes sweeping bipartisan permitting reform legislation",
+      "lien": "https://www.ogj.com/general-interest/government/news/55422563/us-congress-passes-sweeping-bipartisan-permitting-reform-legislation",
+      "date": "2026-12-02T17:48:46+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/12/6b1059d0d0a3ee9820105d02-us_capitol_photo_26783151__aniruddha_sahasrabuddhe.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "EU Moves to Scrap Its 90% Gas Storage Mandate",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/EU-Moves-to-Scrap-Its-90-Gas-Storage-Mandate.html",
+      "date": "2026-12-02T17:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-02_8isqbymdzj.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Halliburton names Slocum president, CEO successor",
+      "lien": "https://www.ogj.com/general-interest/personnel-moves-promotions/news/55422538/halliburton-names-slocum-president-ceo-successor",
+      "date": "2026-12-02T17:12:56+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Iran War Energy Shock Threatens to Force Another UK Rate Hike",
+      "lien": "https://oilprice.com/Energy/Energy-General/Iran-War-Energy-Shock-Threatens-to-Force-Another-UK-Rate-Hike.html",
+      "date": "2026-12-02T17:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-02_pm9uoywakl.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Brent Tops $96 as Iran Reports Two More Tanker Mine Strikes",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Tops-96-as-Iran-Reports-Two-More-Tanker-Mine-Strikes.html",
+      "date": "2026-12-02T16:12:47+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-02_s94z1de7xt.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Microsoft Explores Mexico for Energy to Power Data Centers",
+      "lien": "https://www.rigzone.com/news/wire/microsoft_explores_mexico_for_energy_to_power_data_centers-02-dec-2026-185223-article/?rss=true",
+      "date": "2026-12-02T15:58:19+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Microsoft-Explores-Mexico-for-Energy-to-Power-Data-Centers-185223-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Pemex Shut Down Refinery After 6.8M Earthquake",
+      "lien": "https://www.rigzone.com/news/pemex_shut_down_refinery_after_68m_earthquake-02-dec-2026-185221-article/?rss=true",
+      "date": "2026-12-02T15:45:58+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Pemex-Shut-Down-Refinery-After-68M-Earthquake-185221-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Oil Prices Climb Despite Crude Inventory Build",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/Oil-Prices-Climb-Despite-Crude-Inventory-Build.html",
+      "date": "2026-12-02T15:39:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-02_wldyflv8vi.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Iran War Spurs Gulf Exporters to Expand Overseas Oil Storage",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Iran-War-Spurs-Gulf-Exporters-to-Expand-Overseas-Oil-Storage.html",
+      "date": "2026-12-02T15:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-02_6vs3artkaq.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "BP Expands Acreage in Plataforma Deltana offshore Venezuela",
+      "lien": "https://www.rigzone.com/news/bp_expands_acreage_in_plataforma_deltana_offshore_venezuela-02-dec-2026-185220-article/?rss=true",
+      "date": "2026-12-02T15:16:44+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/BP-Expands-Acreage-in-Plataforma-Deltana-offshore-Venezuela-185220-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Shell Takes Full Control of Tri Star",
+      "lien": "https://www.rigzone.com/news/shell_takes_full_control_of_tri_star-02-dec-2026-185219-article/?rss=true",
+      "date": "2026-12-02T14:36:06+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Shell-Takes-Full-Control-of-Tri-Star-185219-1200x628.png"
+    },
+    {
+      "source": "EIA",
+      "titre": "Nevada relies on neighboring states for its transport fuels",
+      "lien": "https://www.eia.gov/todayinenergy/detail.php?id=68546",
+      "date": "2026-12-02T14:00:00+00:00",
+      "image": "https://www.eia.gov/todayinenergy/images/2026.12.02/main.png?1796277815"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "BAAJA Permitting Bill Passes House",
+      "lien": "https://www.rigzone.com/news/baaja_permitting_bill_passes_house-02-dec-2026-185218-article/?rss=true",
+      "date": "2026-12-02T13:17:15+00:00",
+      "image": "https://images.rigzone.com/images/rz-facebook.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "TotalEnergies Seals Acquisition of Shell Portfolio of European Renewables",
+      "lien": "https://www.rigzone.com/news/totalenergies_seals_acquisition_of_shell_portfolio_of_european_renewables-02-dec-2026-185217-article/?rss=true",
+      "date": "2026-12-02T12:33:32+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/TotalEnergies-Seals-Acquisition-of-Shell-Portfolio-of-European-Renewables-185217-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Rosneft Profit Surges as Vostok Oil Project Starts Production",
+      "lien": "https://www.rigzone.com/news/rosneft_profit_surges_as_vostok_oil_project_starts_production-02-dec-2026-185216-article/?rss=true",
+      "date": "2026-12-02T11:32:40+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Rosneft-Profit-Surges-as-Vostok-Oil-Project-Starts-Production-185216-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Worker Dies Following Phra Khanong Refinery Fire",
+      "lien": "https://www.rigzone.com/news/worker_dies_following_phra_khanong_refinery_fire-02-dec-2026-185215-article/?rss=true",
+      "date": "2026-12-02T10:35:55+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Worker-Dies-Following-Phra-Khanong-Refinery-Fire-185215-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Diesel Major Russia Turns to Imports amid Refinery Strikes",
+      "lien": "https://www.rigzone.com/news/wire/diesel_major_russia_turns_to_imports_amid_refinery_strikes-02-dec-2026-185214-article/?rss=true",
+      "date": "2026-12-02T09:08:05+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Diesel-Major-Russia-Turns-to-Imports-amid-Refinery-Strikes-185214-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
       "titre": "Argentina’s $51 Billion LNG Gamble Is a Bet on Asian Demand",
       "lien": "https://oilprice.com/Energy/Natural-Gas/Argentinas-51-Billion-LNG-Gamble-Is-a-Bet-on-Asian-Demand.html",
       "date": "2026-12-02T01:00:00+00:00",
@@ -216,6 +440,13 @@
       "lien": "https://www.rigzone.com/news/la_earthquakes_trigger_chevron_refinery_safety_system-01-dec-2026-185205-article/?rss=true",
       "date": "2026-12-01T11:06:19+00:00",
       "image": "https://images.rigzone.com/images/news/articles/LA-Earthquakes-Trigger-Chevron-Refinery-Safety-System-185205-1200x628.png"
+    },
+    {
+      "source": "IFPEN",
+      "titre": "Position paper IFPEN - Matériaux de batteries : trois leviers pour une industrie européenne souveraine",
+      "lien": "https://www.ifpenergiesnouvelles.fr/article/position-paper-ifpen-materiaux-batteries-trois-leviers-industrie-europeenne-souveraine",
+      "date": "2026-12-01T10:50:27+00:00",
+      "image": null
     },
     {
       "source": "Rigzone",
@@ -13529,13 +13760,6 @@
       "titre": "Modèle proche-paroi pour le refroidissement par jet d’huile d'un moteur électrique",
       "lien": "https://www.ifpenergiesnouvelles.fr/article/modele-proche-paroi-refroidissement-jet-dhuile-dun-moteur-electrique",
       "date": "2026-09-04T09:45:14+00:00",
-      "image": null
-    },
-    {
-      "source": "EIA",
-      "titre": "Weekly average load in ERCOT continues near record high",
-      "lien": "https://www.eia.gov/todayinenergy/detail.php?id=68084",
-      "date": "2026-09-03T14:00:00+00:00",
       "image": null
     },
     {
