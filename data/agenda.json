@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-03T06:04:01Z",
+  "genere": "2026-12-04T06:43:01Z",
   "verifie_le": "2026-10-26",
   "evenements": [
     {
@@ -54,8 +54,8 @@
       "note": "Variation hebdomadaire des stocks, compar\u00e9e \u00e0 la moyenne des ann\u00e9es pass\u00e9es.",
       "lien": "https://ir.eia.gov/ngs/ngs.html",
       "prochaines": [
-        "2026-12-03T15:30:00Z",
-        "2026-12-10T15:30:00Z"
+        "2026-12-10T15:30:00Z",
+        "2026-12-17T15:30:00Z"
       ]
     },
     {

@@ -2,6 +2,209 @@
   "articles": [
     {
       "source": "OilPrice",
+      "titre": "Oil Prices Slide Despite Escalating Attacks on Gulf Energy Infrastructure",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slide-Despite-Escalating-Attacks-on-Gulf-Energy-Infrastructure.html",
+      "date": "2026-12-04T05:45:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-03_rjl1g5byci.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "OPEC+ Is Fighting Over Market Share Before the Glut Even Arrives",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/OPEC-Is-Fighting-Over-Market-Share-Before-the-Glut-Even-Arrives.html",
+      "date": "2026-12-04T01:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-03_xvbgg9eh7a.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "The Permian's Next Oil Boom Lies Deeper",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/The-Permians-Next-Oil-Boom-Lies-Deeper.html",
+      "date": "2026-12-04T00:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-03_yniuegcyzw.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Britain Moves to Ban New North Sea Oil Licenses",
+      "lien": "https://oilprice.com/Energy/Energy-General/Britain-Moves-to-Ban-New-North-Sea-Oil-Licenses.html",
+      "date": "2026-12-03T23:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-03_7xqm0ijgac.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Why Europe's New Energy Security Plan May Not Survive the Next Crisis",
+      "lien": "https://oilprice.com/Energy/Energy-General/Why-Europes-New-Energy-Security-Plan-May-Not-Survive-the-Next-Crisis.html",
+      "date": "2026-12-03T22:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-03_ftfly9s1wt.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Editorial: Will it go round in circles",
+      "lien": "https://www.ogj.com/general-interest/blog/55419377/will-it-go-round-in-circles",
+      "date": "2026-12-03T21:46:25+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Oil Falls as Traders Take Profits",
+      "lien": "https://www.rigzone.com/news/wire/oil_falls_as_traders_take_profits-03-dec-2026-185235-article/?rss=true",
+      "date": "2026-12-03T21:37:31+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Oil-Falls-as-Traders-Take-Profits-185235-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "AI’s Thirst for Water Is Becoming a Threat to Its Expansion",
+      "lien": "https://oilprice.com/Energy/Energy-General/AIs-Thirst-for-Water-Is-Becoming-a-Threat-to-Its-Expansion.html",
+      "date": "2026-12-03T21:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-03_te1waisiuo.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "China Forms Specialty Chemicals Giant",
+      "lien": "https://www.rigzone.com/news/wire/china_forms_specialty_chemicals_giant-03-dec-2026-185233-article/?rss=true",
+      "date": "2026-12-03T21:00:00+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/China-Forms-Specialty-Chemicals-Giant-185233-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Renewables Really Do Lower Electricity Prices. The Bill Is Hiding It",
+      "lien": "https://oilprice.com/Alternative-Energy/Solar-Energy/Renewables-Really-Do-Lower-Electricity-Prices-The-Bill-Is-Hiding-It.html",
+      "date": "2026-12-03T20:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-03_yij6lz2z07.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Trump Expands U.S. Influence in the Caucasus With Landmark Deals",
+      "lien": "https://oilprice.com/Geopolitics/Asia/Trump-Expands-US-Influence-in-the-Caucasus-With-Landmark-Deals.html",
+      "date": "2026-12-03T19:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-03_wyou6ifh7r.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Dangote Eyes Third Megarefinery as European Refiners Retreat",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Dangote-Eyes-Third-Megarefinery-as-European-Refiners-Retreat.html",
+      "date": "2026-12-03T18:31:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-03_4wwrsyan38.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Czech Refiner Takes Its Tax Battle to Brussels",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Czech-Refiner-Takes-Its-Tax-Battle-to-Brussels.html",
+      "date": "2026-12-03T18:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-03_frtrowfn8h.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Energy Industry Faces a Costly Encryption Reset After NSA's AI Warning",
+      "lien": "https://oilprice.com/Energy/Energy-General/Energy-Industry-Faces-a-Costly-Encryption-Reset-After-NSAs-AI-Warning.html",
+      "date": "2026-12-03T18:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-03_qdh8bmlpts.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "US EPA limits state authority over water permits for energy infrastructure",
+      "lien": "https://www.ogj.com/general-interest/government/news/55422886/us-epa-limits-state-authority-over-water-permits-for-energy-infrastructure",
+      "date": "2026-12-03T17:50:22+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/12/6b11ab5377e6859f58d5a53a-240401epa113230993__paul_brady_dreamstime_11323099.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "BP Sets Aside $6.1 Billion for Deepwater Horizon",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/BP-Sets-Aside-61-Billion-for-Deepwater-Horizon.html",
+      "date": "2026-12-03T17:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-03_zepa84mz2w.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Why U.S. Gasoline Prices Have Plunged by Nearly $1 Per Gallon",
+      "lien": "https://oilprice.com/Energy/Energy-General/Why-US-Gasoline-Prices-Have-Plunged-by-Nearly-1-Per-Gallon.html",
+      "date": "2026-12-03T17:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-02_lamrbsa6hb.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Woodside, Senegal contemplate Sangomar Phase 2 development",
+      "lien": "https://www.ogj.com/general-interest/companies/news/55422854/woodside-senegal-contemplate-sangomar-phase-2-development",
+      "date": "2026-12-03T16:54:10+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/12/6b119e3f44901d445a878689-sangomar_fpso.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Egypt Taps Baker Hughes to Lift Output at 100 Aging Wells",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Egypt-Taps-Baker-Hughes-to-Lift-Output-at-100-Aging-Wells.html",
+      "date": "2026-12-03T16:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-03_r43v78gric.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Chevron sets 2027 capital spending budget at $18.5-19.5 billion",
+      "lien": "https://www.ogj.com/general-interest/economics-markets/news/55422818/chevron-sets-2027-capital-spending-budget-at-185-195-billion",
+      "date": "2026-12-03T16:29:50+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/12/6b1198d57db60acbec74b54b-260409id_160794961__andreistanescu_dreamstime.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Indonesia Claims $200 Billion Rare Earth Discovery but Offers Few Details",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Indonesia-Claims-200-Billion-Rare-Earth-Discovery-but-Offers-Few-Details.html",
+      "date": "2026-12-03T16:09:49+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-03_xb1qpvx5sw.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "NOAA Dubs 2026 Hurricane Season a 'Year of Contrasts'",
+      "lien": "https://www.rigzone.com/news/noaa_dubs_2026_hurricane_season_a_year_of_contrasts-03-dec-2026-185234-article/?rss=true",
+      "date": "2026-12-03T15:38:32+00:00",
+      "image": "https://images.rigzone.com/images/rz-facebook.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "ExxonMobil Says Growth Plans Next Year Hinge on Hormuz Reopening",
+      "lien": "https://www.rigzone.com/news/exxonmobil_says_growth_plans_next_year_hinge_on_hormuz_reopening-03-dec-2026-185231-article/?rss=true",
+      "date": "2026-12-03T15:28:54+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/ExxonMobil-Says-Growth-Plans-Next-Year-Hinge-on-Hormuz-Reopening-185231-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Global Shipping Carbon Tax in Jeopardy",
+      "lien": "https://www.rigzone.com/news/wire/global_shipping_carbon_tax_in_jeopardy-03-dec-2026-185232-article/?rss=true",
+      "date": "2026-12-03T15:28:44+00:00",
+      "image": "https://images.rigzone.com/images/rz-facebook.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Equinor Discovers More Gas in Northern North Sea",
+      "lien": "https://www.rigzone.com/news/equinor_discovers_more_gas_in_northern_north_sea-03-dec-2026-185230-article/?rss=true",
+      "date": "2026-12-03T14:11:07+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Equinor-Discovers-More-Gas-in-Northern-North-Sea-185230-1200x628.png"
+    },
+    {
+      "source": "EIA",
+      "titre": "Natural gas generation set summer record as renewables gained market share",
+      "lien": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
+      "date": "2026-12-03T14:00:00+00:00",
+      "image": "https://www.eia.gov/todayinenergy/images/2026.12.03/main.png?1796366554"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Eni Makes New 'Significant' Discovery offshore Indonesia",
+      "lien": "https://www.rigzone.com/news/eni_makes_new_significant_discovery_offshore_indonesia-03-dec-2026-185229-article/?rss=true",
+      "date": "2026-12-03T12:52:11+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Eni-Makes-New-Significant-Discovery-offshore-Indonesia-185229-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Texas Oil Regulator Sounds Alarm on AI Cyber Threats",
+      "lien": "https://www.rigzone.com/news/texas_oil_regulator_sounds_alarm_on_ai_cyber_threats-03-dec-2026-185228-article/?rss=true",
+      "date": "2026-12-03T12:26:57+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Texas-Oil-Regulator-Sounds-Alarm-on-AI-Cyber-Threats-185228-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "OPEC+ Risks Could Weaken Oil Price Floor",
+      "lien": "https://www.rigzone.com/news/opec_risks_could_weaken_oil_price_floor-03-dec-2026-185227-article/?rss=true",
+      "date": "2026-12-03T10:35:54+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/OPEC-Risks-Could-Weaken-Oil-Price-Floor-185227-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
       "titre": "EU Snaps Up 44% of Russian LNG Exports Ahead of Landmark Ban",
       "lien": "https://oilprice.com/Latest-Energy-News/World-News/EU-Snaps-Up-44-of-Russian-LNG-Exports-Ahead-of-Landmark-Ban.html",
       "date": "2026-12-03T08:30:00+00:00",
@@ -13774,20 +13977,6 @@
       "titre": "New England natural gas prices have been trading near record discounts to Henry Hub",
       "lien": "https://www.eia.gov/todayinenergy/detail.php?id=68124",
       "date": "2026-09-09T14:00:00+00:00",
-      "image": null
-    },
-    {
-      "source": "EIA",
-      "titre": "Elevated crack spreads and crude oil prices contribute to higher prices at the pump",
-      "lien": "https://www.eia.gov/todayinenergy/detail.php?id=68104",
-      "date": "2026-09-04T14:00:00+00:00",
-      "image": null
-    },
-    {
-      "source": "IFPEN",
-      "titre": "Modèle proche-paroi pour le refroidissement par jet d’huile d'un moteur électrique",
-      "lien": "https://www.ifpenergiesnouvelles.fr/article/modele-proche-paroi-refroidissement-jet-dhuile-dun-moteur-electrique",
-      "date": "2026-09-04T09:45:14+00:00",
       "image": null
     },
     {
