@@ -2,6 +2,146 @@
   "articles": [
     {
       "source": "OilPrice",
+      "titre": "UK Mulls Changes to Wind Power Trade to Slash Grid Balancing Cost",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/UK-Mulls-Changes-to-Wind-Power-Trade-to-Slash-Grid-Balancing-Cost.html",
+      "date": "2026-12-04T15:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-04_uzkvg0grl2.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Iran Claims Three More Tankers Hit Mines in Hormuz",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Tankers-Hit-Mines-in-Hormuz.html",
+      "date": "2026-12-04T15:12:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-04_jt1rplbq3c.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "NATO Divided Over Shooting Down Russian Missiles Over Ukraine",
+      "lien": "https://oilprice.com/Geopolitics/Europe/NATO-Divided-Over-Shooting-Down-Russian-Missiles-Over-Ukraine.html",
+      "date": "2026-12-04T15:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-03_msbrkehawj.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Summit Midstream appoints Grisko to lead gas transmission business",
+      "lien": "https://www.ogj.com/general-interest/personnel-moves-promotions/news/55423079/summit-midstream-appoints-grisko-to-lead-gas-transmission-business",
+      "date": "2026-12-04T14:54:28+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Europe Targets Fuel Supply to Russia in Meeting on Shadow Fleet Deterrence",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Europe-Targets-Fuel-Supply-to-Russia-in-Meeting-on-Shadow-Fleet-Deterrence.html",
+      "date": "2026-12-04T14:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-04_otjaomwudb.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Petronas Strikes More Oil offshore Suriname",
+      "lien": "https://www.rigzone.com/news/petronas_strikes_more_oil_offshore_suriname-04-dec-2026-185240-article/?rss=true",
+      "date": "2026-12-04T13:38:57+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Petronas-Strikes-More-Oil-offshore-Suriname-185240-1200x628.png"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Equinor farms down 30% Bay du Nord stake to Petronas",
+      "lien": "https://www.ogj.com/general-interest/companies/news/55423048/equinor-farms-down-30-bay-du-nord-stake-to-petronas",
+      "date": "2026-12-04T13:38:45+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/12/6b12c21c77e6859f58d94235-bay_du_nord.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "UK Approves 16 Battery and Pumped Hydro Storage Projects",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/UK-Approves-16-Battery-and-Pumped-Hydro-Storage-Projects.html",
+      "date": "2026-12-04T13:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-04_bfcj1sdgzf.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Gulf Coast Refinery Utilization Sets New Record",
+      "lien": "https://www.rigzone.com/news/gulf_coast_refinery_utilization_sets_new_record-04-dec-2026-185239-article/?rss=true",
+      "date": "2026-12-04T13:20:32+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Gulf-Coast-Refinery-Utilization-Sets-New-Record-185239-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Oil Markets Torn Between Tanker Attacks and Record U.S. Production",
+      "lien": "https://oilprice.com/Energy/Energy-General/Oil-Markets-Torn-Between-Tanker-Attacks-and-Record-US-Production.html",
+      "date": "2026-12-04T12:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-03_ulgcep9a4p.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Saudi Arabia’s Oil Infrastructure Faces a Growing Houthi Threat",
+      "lien": "https://oilprice.com/Energy/Energy-General/Saudi-Arabias-Oil-Infrastructure-Faces-a-Growing-Houthi-Threat.html",
+      "date": "2026-12-04T12:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-03_9apyz3ujdk.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Winter Threatens to Sever Iran’s Caspian Lifeline",
+      "lien": "https://oilprice.com/Energy/Energy-General/Winter-Threatens-to-Sever-Irans-Caspian-Lifeline.html",
+      "date": "2026-12-04T12:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-03_jekyrwlgbf.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Macquarie Sees 3 Million Bpd Global Oil Surplus in 2027",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Macquarie-Sees-3-Million-Bpd-Global-Oil-Surplus-in-2027.html",
+      "date": "2026-12-04T12:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-04_h2lv5kvmbw.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Russia Ramps Up Arctic LNG Shipments to Asia Ahead of EU Ban",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Ramps-Up-Arctic-LNG-Shipments-to-Asia-Ahead-of-EU-Ban.html",
+      "date": "2026-12-04T12:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-04_kjbvqrdh3p.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "BP Sets Up $6.1B Trust to Settle Deepwater Horizon Payments",
+      "lien": "https://www.rigzone.com/news/bp_sets_up_61b_trust_to_settle_deepwater_horizon_payments-04-dec-2026-185238-article/?rss=true",
+      "date": "2026-12-04T10:57:14+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/BP-Sets-Up-61B-Trust-to-Settle-Deepwater-Horizon-Payments-185238-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "NSTA Offers 5 Awards in 2nd UK Carbon Storage Round",
+      "lien": "https://www.rigzone.com/news/nsta_offers_5_awards_in_2nd_uk_carbon_storage_round-04-dec-2026-185237-article/?rss=true",
+      "date": "2026-12-04T10:39:37+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/NSTA-Offers-5-Awards-in-2nd-UK-Carbon-Storage-Round-185237-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Europe Is Burning Through Its Gas Reserves at the Fastest Pace in a Decade",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Europe-Is-Burning-Through-Its-Gas-Reserves-at-the-Fastest-Pace-in-a-Decade.html",
+      "date": "2026-12-04T10:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-04_d41z0qtslm.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "India’s Gasoline Benchmark Falls 28% but Pain at the Pump Persists",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Gasoline-Benchmark-Falls-28-but-Pain-at-the-Pump-Persists.html",
+      "date": "2026-12-04T09:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-04_4nrtfiq13u.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "UK Power Grid Chief Quits amid Supply Scrutiny",
+      "lien": "https://www.rigzone.com/news/wire/uk_power_grid_chief_quits_amid_supply_scrutiny-04-dec-2026-185236-article/?rss=true",
+      "date": "2026-12-04T08:30:37+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/UK-Power-Grid-Chief-Quits-amid-Supply-Scrutiny-185236-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Argentina Targets Four More Firms Over Falklands Oil Development",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Argentina-Targets-Four-More-Firms-Over-Falklands-Oil-Development.html",
+      "date": "2026-12-04T07:45:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-04_vgzy41dlmk.jpg"
+    },
+    {
+      "source": "OilPrice",
       "titre": "Oil Prices Slide Despite Escalating Attacks on Gulf Energy Infrastructure",
       "lien": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slide-Despite-Escalating-Attacks-on-Gulf-Energy-Infrastructure.html",
       "date": "2026-12-04T05:45:00+00:00",
