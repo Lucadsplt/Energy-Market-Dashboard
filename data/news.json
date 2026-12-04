@@ -2,6 +2,97 @@
   "articles": [
     {
       "source": "OilPrice",
+      "titre": "MIT Lithium Method Tops 95% Extraction Across 17 Rock Types",
+      "lien": "https://oilprice.com/Metals/Commodities/MIT-Lithium-Method-Tops-95-Extraction-Across-17-Rock-Types.html",
+      "date": "2026-12-04T23:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-04_nhe0us5z1b.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Earth’s Ores Beat Most Asteroids, a New Space Mining Report Finds",
+      "lien": "https://oilprice.com/Metals/Commodities/Earths-Ores-Beat-Most-Asteroids-a-New-Space-Mining-Report-Finds.html",
+      "date": "2026-12-04T21:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-04_ws14qbeuzn.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Oil Ends Week Lower Amid Market Slump",
+      "lien": "https://www.rigzone.com/news/wire/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article/?rss=true",
+      "date": "2026-12-04T20:43:42+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Oil-Ends-Week-Lower-Amid-Market-Slump-185247-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Ukraine Refinery Attacks Leave Russia Facing Record Fuel Bill",
+      "lien": "https://www.rigzone.com/news/wire/ukraine_refinery_attacks_leave_russia_facing_record_fuel_bill-04-dec-2026-185246-article/?rss=true",
+      "date": "2026-12-04T20:00:01+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Ukraine-Refinery-Attacks-Leave-Russia-Facing-Record-Fuel-Bill-185246-1200x628.png"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Williams adds to gas-to-power strategy with 2.5-Gw Texas project",
+      "lien": "https://www.ogj.com/general-interest/companies/news/55423214/williams-adds-to-gas-to-power-strategy-with-25-gw-texas-project",
+      "date": "2026-12-04T19:51:46+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "U.S. Oil, Gas Rig Count Still Stuck in the Mud",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Gas-Rig-Count-Still-Stuck-in-the-Mud.html",
+      "date": "2026-12-04T18:32:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-04_tbjpoad1xc.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "WBI Energy files FERC application for Bakken East pipeline project",
+      "lien": "https://www.ogj.com/general-interest/government/news/55423188/wbi-energy-files-ferc-application-for-bakken-east-pipeline-project",
+      "date": "2026-12-04T18:21:29+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/12/6b13059f0f0c083920c84013-wbi_bepp.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Britain’s Biggest Undeveloped Oilfield Faces Fresh Delays",
+      "lien": "https://oilprice.com/Energy/Energy-General/Britains-Biggest-Undeveloped-Oilfield-Faces-Fresh-Delays.html",
+      "date": "2026-12-04T17:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-03_uqatf0a36v.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/Oil-Prices-Tumble-as-Demand-Fears-Overshadow-Hormuz-Risks.html",
+      "date": "2026-12-04T16:44:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-04_o84kcwsjyh.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Renewables Hit Record 65.4% Share of Germany’s Power Generation",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Renewables-Hit-Record-654-Share-of-Germanys-Power-Generation.html",
+      "date": "2026-12-04T16:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-04_djmk80sgci.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Chevron to Raise Overseas Upstream Investment, Curb US Shale Spending",
+      "lien": "https://www.rigzone.com/news/chevron_to_raise_overseas_upstream_investment_curb_us_shale_spending-04-dec-2026-185242-article/?rss=true",
+      "date": "2026-12-04T16:21:27+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Chevron-to-Raise-Overseas-Upstream-Investment-Curb-US-Shale-Spending-185242-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "China's Floating Stockpile of Iranian Oil Comes to an End",
+      "lien": "https://www.rigzone.com/news/wire/chinas_floating_stockpile_of_iranian_oil_comes_to_an_end-04-dec-2026-185245-article/?rss=true",
+      "date": "2026-12-04T15:59:23+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Chinas-Floating-Stockpile-of-Iranian-Oil-Comes-to-an-End-185245-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Shell Uses Water Injection at GOA Asset to Boost Recovery",
+      "lien": "https://www.rigzone.com/news/shell_uses_water_injection_at_goa_asset_to_boost_recovery-04-dec-2026-185243-article/?rss=true",
+      "date": "2026-12-04T15:43:41+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Shell-Uses-Water-Injection-at-GOA-Asset-to-Boost-Recovery-185243-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
       "titre": "UK Mulls Changes to Wind Power Trade to Slash Grid Balancing Cost",
       "lien": "https://oilprice.com/Latest-Energy-News/World-News/UK-Mulls-Changes-to-Wind-Power-Trade-to-Slash-Grid-Balancing-Cost.html",
       "date": "2026-12-04T15:30:00+00:00",
