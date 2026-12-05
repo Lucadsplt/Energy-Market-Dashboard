@@ -1,11 +1,25 @@
 {
   "articles": [
     {
+      "source": "Rigzone",
+      "titre": "Key Ingredient for Canada Pipelines Climbs",
+      "lien": "https://www.rigzone.com/news/wire/key_ingredient_for_canada_pipelines_climbs-05-dec-2026-185244-article/?rss=true",
+      "date": "2026-12-05T12:00:00+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Key-Ingredient-for-Canada-Pipelines-Climbs-185244-1200x628.png"
+    },
+    {
       "source": "OilPrice",
       "titre": "MIT Lithium Method Tops 95% Extraction Across 17 Rock Types",
       "lien": "https://oilprice.com/Metals/Commodities/MIT-Lithium-Method-Tops-95-Extraction-Across-17-Rock-Types.html",
       "date": "2026-12-04T23:00:00+00:00",
       "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-04_nhe0us5z1b.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Crude markets ignore attacks, focus on surplus",
+      "lien": "https://www.ogj.com/general-interest/economics-markets/article/55423235/crude-markets-ignore-attacks-focus-on-surplus",
+      "date": "2026-12-04T22:58:07+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
     },
     {
       "source": "OilPrice",
