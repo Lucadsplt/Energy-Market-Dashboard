@@ -1,6 +1,41 @@
 {
   "articles": [
     {
+      "source": "Rigzone",
+      "titre": "Saudi Cuts All Oil Prices to Asia for Jan 2027",
+      "lien": "https://www.rigzone.com/news/wire/saudi_cuts_all_oil_prices_to_asia_for_jan_2027-07-dec-2026-185254-article/?rss=true",
+      "date": "2026-12-07T20:00:00+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Saudi-Cuts-All-Oil-Prices-to-Asia-for-Jan-2027-185254-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "How Qatar’s Latest LNG Deal Fits Into Trump’s New World Order",
+      "lien": "https://oilprice.com/Geopolitics/Africa/How-Qatars-Latest-LNG-Deal-Fits-Into-Trumps-New-World-Order.html",
+      "date": "2026-12-07T19:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-07_euggovii1n.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Central Asia Eyes New Trade Corridor Linking the Caspian and Arabian Seas",
+      "lien": "https://oilprice.com/Geopolitics/Asia/Central-Asia-Eyes-New-Trade-Corridor-Linking-the-Caspian-and-Arabian-Seas.html",
+      "date": "2026-12-07T19:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-06_oprhj92gsr.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "BKV acquires last of SM Energy’s South Texas assets in $2 billion deal",
+      "lien": "https://www.ogj.com/general-interest/companies/news/55423452/bkv-acquires-last-of-sm-energys-south-texas-assets-in-2-billion-deal",
+      "date": "2026-12-07T18:46:24+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/12/6b16ec2506797b493f881c53-eagle_ford.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Abu Dhabi's XRG, Aramco-Backed MidOcean Weigh Joint Bid for Santos",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Abu-Dhabis-XRG-Aramco-Backed-MidOcean-Weigh-Joint-Bid-for-Santos.html",
+      "date": "2026-12-07T18:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-07_hbh3zo1xiu.jpg"
+    },
+    {
       "source": "OilPrice",
       "titre": "Tesla and SpaceX Call Off Merger Over Valuation",
       "lien": "https://oilprice.com/Energy/Energy-General/Tesla-and-SpaceX-Call-Off-Merger-Over-Valuation.html",
