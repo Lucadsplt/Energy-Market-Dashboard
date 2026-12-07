@@ -1,6 +1,188 @@
 {
   "articles": [
     {
+      "source": "OilPrice",
+      "titre": "Tesla and SpaceX Call Off Merger Over Valuation",
+      "lien": "https://oilprice.com/Energy/Energy-General/Tesla-and-SpaceX-Call-Off-Merger-Over-Valuation.html",
+      "date": "2026-12-07T18:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-07_34mdje7r2i.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Russia Bans Power Grid Data as Ukrainian Drones Close In",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Bans-Power-Grid-Data-as-Ukrainian-Drones-Close-In.html",
+      "date": "2026-12-07T17:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-07_yaejfql8t6.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "GeoPark Makes New Discoveries in Colombian Llanos Basin",
+      "lien": "https://www.rigzone.com/news/geopark_makes_new_discoveries_in_colombian_llanos_basin-07-dec-2026-185257-article/?rss=true",
+      "date": "2026-12-07T17:08:08+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/GeoPark-Makes-New-Discoveries-in-Colombian-Llanos-Basin-185257-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Why a Weaker OPEC Could Be Bad News for American Oil Producers",
+      "lien": "https://oilprice.com/Energy/Energy-General/Why-a-Weaker-OPEC-Could-Be-Bad-News-for-American-Oil-Producers.html",
+      "date": "2026-12-07T17:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-06_9nzlkmg485.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Tatneft Caps Fuel Sales as Ukrainian Drones Cripple Russian Supply",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Tatneft-Caps-Fuel-Sales-as-Ukrainian-Drones-Cripple-Russian-Supply.html",
+      "date": "2026-12-07T16:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-07_0leoizpyc7.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Ovintiv to acquire CSV Midstream Solutions for $1.2 billion",
+      "lien": "https://www.ogj.com/general-interest/companies/news/55423383/ovintiv-to-acquire-csv-midstream-solutions-for-12-billion",
+      "date": "2026-12-07T16:13:26+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/12/6b16d2b7baaf474f04154b8a-csv_albright_plant.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "The Oil Lesson Warren Buffett Wrote in 1979",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/The-Oil-Lesson-Warren-Buffett-Wrote-in-1979.html",
+      "date": "2026-12-07T16:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-07_078bksqfzr.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "North America Rig Count Hits Highest Level In Almost 3 Years",
+      "lien": "https://www.rigzone.com/news/north_america_rig_count_hits_highest_level_in_almost_3_years-07-dec-2026-185256-article/?rss=true",
+      "date": "2026-12-07T15:41:05+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/North-America-Rig-Count-Hits-Highest-Level-In-Almost-3-Years-185256-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Vestas Shares Plunge 15% as Another V236 Blade Breaks at Sea",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Vestas-Shares-Plunge-15-as-Another-V236-Blade-Breaks-at-Sea.html",
+      "date": "2026-12-07T15:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-07_se1iuovbay.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "CIA Warns Ukraine War Will Drag On Through Winter",
+      "lien": "https://oilprice.com/Geopolitics/Europe/CIA-Warns-Ukraine-War-Will-Drag-On-Through-Winter.html",
+      "date": "2026-12-07T15:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-06_zjh71gzvrw.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Another Russian Fuel Retailer Imposes Gasoline Curbs",
+      "lien": "https://www.rigzone.com/news/wire/another_russian_fuel_retailer_imposes_gasoline_curbs-07-dec-2026-185255-article/?rss=true",
+      "date": "2026-12-07T14:45:56+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Another-Russian-Fuel-Retailer-Imposes-Gasoline-Curbs-185255-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "U.S. Diesel Prices Dip Below $5.50 for First Time Since August",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/US-Diesel-Prices-Dip-Below-550-for-First-Time-Since-August.html",
+      "date": "2026-12-07T14:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-07_j8gisjw972.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "DOE Approves Over 15 Percent Increase in Corpus Christi LNG Volumes",
+      "lien": "https://www.rigzone.com/news/doe_approves_over_15_percent_increase_in_corpus_christi_lng_volumes-07-dec-2026-185253-article/?rss=true",
+      "date": "2026-12-07T14:08:13+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/DOE-Approves-Over-15-Percent-Increase-in-Corpus-Christi-LNG-Volumes-185253-1200x628.png"
+    },
+    {
+      "source": "EIA",
+      "titre": "Pacific Northwest refineries supply transportation fuel across the West Coast",
+      "lien": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+      "date": "2026-12-07T14:00:00+00:00",
+      "image": "https://www.eia.gov/todayinenergy/images/2026.12.07/main.png?1796666822"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "U.S. Strikes Tanker Trying to Breach Blockade Against Iran",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/US-Strikes-Tanker-Trying-to-Breach-Blockade-Against-Iran.html",
+      "date": "2026-12-07T13:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-07_v6rt1f2thn.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "BAAJA Permitting Bill Becomes Law",
+      "lien": "https://www.rigzone.com/news/baaja_permitting_bill_becomes_law-07-dec-2026-185252-article/?rss=true",
+      "date": "2026-12-07T13:23:01+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/BAAJA-Permitting-Bill-Becomes-Law-185252-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Petronas to Acquire 30 Percent in Bay du Nord Oil Project",
+      "lien": "https://www.rigzone.com/news/petronas_to_acquire_30_percent_in_bay_du_nord_oil_project-07-dec-2026-185251-article/?rss=true",
+      "date": "2026-12-07T12:50:22+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Petronas-to-Acquire-30-Percent-in-Bay-du-Nord-Oil-Project-185251-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "European Gas Falls Below €80 for First Time Since October",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Falls-Below-80-for-First-Time-Since-October.html",
+      "date": "2026-12-07T12:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-07_keml8vrqex.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "UK Power Grid Issues Fresh Warning as Wind Generation Slumps",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/UK-Power-Grid-Issues-Fresh-Warning-as-Wind-Generation-Slumps.html",
+      "date": "2026-12-07T11:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-07_dy21qlag4j.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "UK Energy Independence Bill Advances",
+      "lien": "https://www.rigzone.com/news/uk_energy_independence_bill_advances-07-dec-2026-185250-article/?rss=true",
+      "date": "2026-12-07T09:58:19+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/UK-Energy-Independence-Bill-Advances-185250-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Eni Starts New Drilling Campaign in Venezuela",
+      "lien": "https://www.rigzone.com/news/eni_starts_new_drilling_campaign_in_venezuela-07-dec-2026-185249-article/?rss=true",
+      "date": "2026-12-07T09:46:56+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Eni-Starts-New-Drilling-Campaign-in-Venezuela-185249-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Tanker Attacks Beyond Hormuz Threaten Gulf Oil Export Recovery",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Tanker-Attacks-Beyond-Hormuz-Threaten-Gulf-Oil-Export-Recovery.html",
+      "date": "2026-12-07T09:45:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-07_7dc5axh6bv.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "CIA Chief Sees No More Oil Revenue for Iran by Yearend",
+      "lien": "https://www.rigzone.com/news/wire/cia_chief_sees_no_more_oil_revenue_for_iran_by_yearend-07-dec-2026-185248-article/?rss=true",
+      "date": "2026-12-07T08:42:06+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/CIA-Chief-Sees-No-More-Oil-Revenue-for-Iran-by-Yearend-185248-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Cyberattack Forces LG Energy Solution to Halt Battery Production Worldwide",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Cyberattack-Forces-LG-Energy-Solution-to-Halt-Battery-Production-Worldwide.html",
+      "date": "2026-12-07T08:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-07_biz3byour8.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "China’s Offshore Wind Power Capacity Smashes Through 50 GW Milestone",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Chinas-Offshore-Wind-Power-Capacity-Smashes-Through-50-GW-Milestone.html",
+      "date": "2026-12-07T07:15:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-07_asmk6mtec5.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Oil Prices Edge Higher as Fresh Tanker Attacks Rattle Markets",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Edge-Higher-as-Fresh-Tanker-Attacks-Rattle-Markets.html",
+      "date": "2026-12-07T05:40:36+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-06_dzhha7v9bb.jpg"
+    },
+    {
       "source": "Rigzone",
       "titre": "UK Government Endorses Hartlepool Advanced Nuclear Project",
       "lien": "https://www.rigzone.com/news/uk_government_endorses_hartlepool_advanced_nuclear_project-06-dec-2026-185241-article/?rss=true",
