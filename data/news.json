@@ -1,6 +1,34 @@
 {
   "articles": [
     {
+      "source": "Oil & Gas Journal",
+      "titre": "EIA: Brent to average $85/bbl in 2027 as global oil inventories build",
+      "lien": "https://www.ogj.com/general-interest/economics-markets/news/55423792/eia-brent-to-average-85-bbl-in-2027-as-global-oil-inventories-build",
+      "date": "2026-12-08T19:15:17+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/12/6b18495d712749bb9e96291c-eia_steo_dec.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Central Asia’s Trade and Energy Dreams Collide With Afghan Instability",
+      "lien": "https://oilprice.com/Energy/Energy-General/Central-Asias-Trade-and-Energy-Dreams-Collide-With-Afghan-Instability.html",
+      "date": "2026-12-08T19:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-07_v2smentwlu.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "India Eases Chinese Tanker Ban as Shipping Costs Soar",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/India-Eases-Chinese-Tanker-Ban-as-Shipping-Costs-Soar.html",
+      "date": "2026-12-08T18:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-08_edd08fqscx.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Equinor Expects to Pay Norway Over $60,000 a Minute in Taxes in 2026",
+      "lien": "https://oilprice.com/Energy/Energy-General/Equinor-Expects-to-Pay-Norway-Over-60000-a-Minute-in-Taxes-in-2026.html",
+      "date": "2026-12-08T18:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-08_xp07qloc6l.jpg"
+    },
+    {
       "source": "OilPrice",
       "titre": "U.S. Sanctions Oil Smuggling Network With Russian Ties",
       "lien": "https://oilprice.com/Latest-Energy-News/World-News/US-Sanctions-Oil-Smuggling-Network-With-Russian-Ties.html",
