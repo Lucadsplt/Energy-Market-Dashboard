@@ -1,6 +1,181 @@
 {
   "articles": [
     {
+      "source": "OilPrice",
+      "titre": "U.S. Sanctions Oil Smuggling Network With Russian Ties",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/US-Sanctions-Oil-Smuggling-Network-With-Russian-Ties.html",
+      "date": "2026-12-08T17:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-08_2rhdtwyjou.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "The Iran War Is Reshaping China’s Eurasian Trade Routes",
+      "lien": "https://oilprice.com/Geopolitics/Asia/The-Iran-War-Is-Reshaping-Chinas-Eurasian-Trade-Routes.html",
+      "date": "2026-12-08T17:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-07_kqazxbpdrn.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "National Petroleum Council names Wirth to succeed Lance as chair",
+      "lien": "https://www.ogj.com/general-interest/personnel-moves-promotions/news/55423730/national-petroleum-council-names-wirth-to-succeed-lance-as-chair",
+      "date": "2026-12-08T16:48:41+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Brent Breaks Below $90 as the 2027 Demand Outlook Darkens",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/Brent-Breaks-Below-90-as-the-2027-Demand-Outlook-Darkens.html",
+      "date": "2026-12-08T16:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-08_qeuszvnsmx.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "U.S. Residential Solar Installations Hit a Six-Year Low After Tax Credits End",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/US-Residential-Solar-Installations-Hit-a-Six-Year-Low-After-Tax-Credits-End.html",
+      "date": "2026-12-08T16:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-08_nr7rkjukod.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Valero closes deal for former LyondellBasell Houston refinery",
+      "lien": "https://www.ogj.com/refining-processing/news/55423719/valero-closes-deal-for-former-lyondellbasell-houston-refinery",
+      "date": "2026-12-08T16:15:24+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/12/6b182bdfd6df9b83e723cec7-valero_energy_corp.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Musk's Mega-Merger Dies as Tesla, SpaceX Can't Agree on Price",
+      "lien": "https://oilprice.com/Energy/Energy-General/Musks-Mega-Merger-Dies-as-Tesla-SpaceX-Cant-Agree-on-Price.html",
+      "date": "2026-12-08T16:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-08_q9z4ciuedn.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Voter Concerns Likely to Slow Data Centers, Wirth Says",
+      "lien": "https://www.rigzone.com/news/wire/voter_concerns_likely_to_slow_data_centers_wirth_says-08-dec-2026-185265-article/?rss=true",
+      "date": "2026-12-08T15:32:38+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Voter-Concerns-Likely-to-Slow-Data-Centers-Wirth-Says-185265-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Russia Earned $525 Million from Fuel Sales in Europe Even After 2026 Ban",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Earned-525-Million-from-Fuel-Sales-in-Europe-Even-After-2026-Ban.html",
+      "date": "2026-12-08T15:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-08_axu5fewezc.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "China Rebuilds Oil Stocks",
+      "lien": "https://www.rigzone.com/news/wire/china_rebuilds_oil_stocks-08-dec-2026-185264-article/?rss=true",
+      "date": "2026-12-08T15:24:17+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/China-Rebuilds-Oil-Stocks-185264-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "QatarEnergy Signs 10 Year LNG Supply Deal with India's GEL",
+      "lien": "https://www.rigzone.com/news/qatarenergy_signs_10_year_lng_supply_deal_with_indias_gel-08-dec-2026-185263-article/?rss=true",
+      "date": "2026-12-08T15:16:40+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/QatarEnergy-Signs-10-Year-LNG-Supply-Deal-with-Indias-GEL-185263-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Why the Collapse of COP31 Won’t Derail the Energy Transition",
+      "lien": "https://oilprice.com/Energy/Energy-General/Why-the-Collapse-of-COP31-Wont-Derail-the-Energy-Transition.html",
+      "date": "2026-12-08T15:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-07_wzeo1qxd68.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "UAE’s Alterra Bets on AI Power Demand with $1.6 Billion Climate Fund",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/UAEs-Alterra-Bets-on-AI-Power-Demand-with-16-Billion-Climate-Fund.html",
+      "date": "2026-12-08T14:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-08_7ribgx4fil.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Grid Constraints Prompt Frequent UK Warnings of Tight Power Supply",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Grid-Constraints-Prompt-Frequent-UK-Warnings-of-Tight-Power-Supply.html",
+      "date": "2026-12-08T13:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-08_tzwcvrjrac.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "2026 Dubbed 'Devilish' for Oil Markets",
+      "lien": "https://www.rigzone.com/news/2026_dubbed_devilish_for_oil_markets-08-dec-2026-185262-article/?rss=true",
+      "date": "2026-12-08T13:10:54+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/2026-Dubbed-Devilish-for-Oil-Markets-185262-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Papua LNG Signs Marubeni to 15-Year Supply Deal",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Papua-LNG-Signs-Marubeni-to-15-Year-Supply-Deal.html",
+      "date": "2026-12-08T12:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-08_qs3fbnigmz.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "What Really Happened at COP31?",
+      "lien": "https://www.rigzone.com/news/what_really_happened_at_cop31-08-dec-2026-185261-article/?rss=true",
+      "date": "2026-12-08T11:39:22+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/What-Really-Happened-at-COP31-185261-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "TotalEnergies Threatens to Sue Germany Over Offshore Wind Reform",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/TotalEnergies-Threatens-to-Sue-Germany-Over-Offshore-Wind-Reform.html",
+      "date": "2026-12-08T11:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-08_l9705qactv.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "China Set to Receive First Venezuelan Oil Since Maduro’s Capture",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/China-Set-to-Receive-First-Venezuelan-Oil-Since-Maduros-Capture.html",
+      "date": "2026-12-08T10:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-08_yxcodaqhwi.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "China Imports First VEN Oil Cargoes Since Maduro Ouster",
+      "lien": "https://www.rigzone.com/news/wire/china_imports_first_ven_oil_cargoes_since_maduro_ouster-08-dec-2026-185260-article/?rss=true",
+      "date": "2026-12-08T10:17:26+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/China-Imports-First-VEN-Oil-Cargoes-Since-Maduro-Ouster-185260-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Iran-Linked Gas Tankers Hit in Gulf of Oman",
+      "lien": "https://www.rigzone.com/news/wire/iranlinked_gas_tankers_hit_in_gulf_of_oman-08-dec-2026-185259-article/?rss=true",
+      "date": "2026-12-08T10:03:57+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/IranLinked-Gas-Tankers-Hit-in-Gulf-of-Oman-185259-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Qatari LNG Tanker Ablaze After Strike in Strait of Hormuz",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Qatari-LNG-Tanker-Ablaze-After-Strike-in-Strait-of-Hormuz.html",
+      "date": "2026-12-08T09:15:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-08_msplj4wtgq.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "China’s Oil Imports Surge Above Pre-War Levels",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Chinas-Oil-Imports-Surge-Above-Pre-War-Levels.html",
+      "date": "2026-12-08T08:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-08_awgpnb4w6s.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Brent Crude Slips Below $90 as Traders Shrug Off Tanker Attacks",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Crude-Slips-Below-90-as-Traders-Shrug-Off-Tanker-Attacks.html",
+      "date": "2026-12-08T06:00:01+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-08_24urwajz3b.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Oil Falls as Supply Recovery Outweighs Attacks",
+      "lien": "https://www.rigzone.com/news/wire/oil_falls_as_supply_recovery_outweighs_attacks-07-dec-2026-185258-article/?rss=true",
+      "date": "2026-12-07T20:52:14+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Oil-Falls-as-Supply-Recovery-Outweighs-Attacks-185258-1200x628.png"
+    },
+    {
       "source": "Rigzone",
       "titre": "Saudi Cuts All Oil Prices to Asia for Jan 2027",
       "lien": "https://www.rigzone.com/news/wire/saudi_cuts_all_oil_prices_to_asia_for_jan_2027-07-dec-2026-185254-article/?rss=true",
@@ -14474,13 +14649,6 @@
       "titre": "United States on track for record crude oil production in 2026",
       "lien": "https://www.eia.gov/todayinenergy/detail.php?id=68125",
       "date": "2026-09-10T14:00:00+00:00",
-      "image": null
-    },
-    {
-      "source": "EIA",
-      "titre": "New England natural gas prices have been trading near record discounts to Henry Hub",
-      "lien": "https://www.eia.gov/todayinenergy/detail.php?id=68124",
-      "date": "2026-09-09T14:00:00+00:00",
       "image": null
     },
     {
