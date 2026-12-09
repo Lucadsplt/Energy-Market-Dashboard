@@ -2,6 +2,34 @@
   "articles": [
     {
       "source": "OilPrice",
+      "titre": "China Fires Up Molten Salt Storage at a Hebei Coal Plant",
+      "lien": "https://oilprice.com/Energy/Energy-General/China-Fires-Up-Molten-Salt-Storage-at-a-Hebei-Coal-Plant.html",
+      "date": "2026-12-09T22:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-09_rueclhms5j.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Iraq’s Pivot Toward Egypt Could Reshape Middle Eastern Energy Flows",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/Iraqs-Pivot-Toward-Egypt-Could-Reshape-Middle-Eastern-Energy-Flows.html",
+      "date": "2026-12-09T21:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-09_mqnyzybez0.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Battery Storage Is Repurposing a Third of UK Coal Power Plants",
+      "lien": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Battery-Storage-Is-Repurposing-a-Third-of-UK-Coal-Power-Plants.html",
+      "date": "2026-12-09T20:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-09_k1jdjqgdef.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Exxon Takes Over Roraima Block Off Guyana",
+      "lien": "https://www.rigzone.com/news/wire/exxon_takes_over_roraima_block_off_guyana-09-dec-2026-185271-article/?rss=true",
+      "date": "2026-12-09T20:00:00+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Exxon-Takes-Over-Roraima-Block-Off-Guyana-185271-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
       "titre": "China Expands Its AI and Energy Footprint Across Central Asia",
       "lien": "https://oilprice.com/Energy/Energy-General/China-Expands-Its-AI-and-Energy-Footprint-Across-Central-Asia.html",
       "date": "2026-12-09T19:00:00+00:00",
