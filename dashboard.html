@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Luceo · Marchés de l'énergie</title>
-    <meta name="description" content="Luceo — analyse des marchés du pétrole, du gaz et de l'électricité.">
+    <title>Luceo, marchés de l'énergie</title>
+    <meta name="description" content="Luceo : analyse des marchés du pétrole, du gaz et de l'électricité.">
     <link rel="icon" type="image/png" href="assets/luceo-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
-    <link rel="stylesheet" href="css/style.css?v=22">
+    <link rel="stylesheet" href="css/style.css?v=23">
     <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1"></script>
 </head>
 <body>
@@ -32,7 +32,7 @@
 
     <div class="intro">
         <div>
-            <p class="intro-sur" id="intro-sur">Pétrole · gaz · GNL · électricité — données différées</p>
+            <p class="intro-sur" id="intro-sur">Pétrole, gaz, GNL et électricité, données différées</p>
             <h1 id="intro-titre">Marchés</h1>
         </div>
         <div class="segment" id="plage" role="group" aria-label="Période affichée" style="display:none">
@@ -60,7 +60,7 @@
                     <div class="bloc-marche">
                         <h2>Fraîcheur des données</h2>
                         <div id="fraicheur"></div>
-                        <p class="legende-marche">Contrat à terme : prix d'un baril ou d'une cargaison livrés dans environ un mois, coté en continu. Spot : prix du baril physique (FRED), publié avec environ une semaine de retard ; les analyses utilisent le spot.</p>
+                        <p class="legende-marche">Contrat à terme : le prix d'une livraison dans environ un mois, coté en continu. Spot : le prix du baril physique (FRED), publié avec une semaine de retard. Les analyses du site utilisent le spot.</p>
                     </div>
                 </div>
             </div>
@@ -77,7 +77,7 @@
             </nav>
 
             <div class="volet" data-volet="marche">
-                <p class="volet-intro">Prix du Brent et du WTI, au comptant (spot) et à terme, et l'écart entre les deux.</p>
+                <p class="volet-intro">Brent et WTI, au comptant et à terme, avec l'écart entre les deux.</p>
             <div class="bandeau-live" aria-live="polite">Chargement des prix du jour…</div>
             <div class="grille-2">
                 <article class="carte"><h2>Prix spot <small>Brent / WTI, $/baril, FRED</small></h2>
@@ -85,28 +85,28 @@
                 <article class="carte"><h2>Écart de prix <small>Brent − WTI, $/baril</small></h2>
                     <div class="chart-box"><canvas id="graphique-spread"></canvas></div></article>
             </div>
-            <p class="note">Prix spot : pétrole physique livré immédiatement (FRED, séries DCOILBRENTEU et DCOILWTICO), publié avec environ une semaine de retard. C'est la référence de qualité utilisée pour toutes les analyses de cette page. Le bandeau « Prix du jour » affiche en revanche le contrat à terme (Yahoo Finance) : plus récent, mais ce n'est pas le même prix.</p>
+            <p class="note">Le prix spot est celui du pétrole physique livré tout de suite (FRED, séries DCOILBRENTEU et DCOILWTICO). Il arrive avec environ une semaine de retard, mais c'est celui que j'utilise pour toutes les analyses de la page. Le bandeau « Prix du jour » montre le contrat à terme (Yahoo Finance) : plus récent, mais ce n'est pas le même prix.</p>
             </div>
 
             <div class="volet" data-volet="rendements" hidden>
-                <p class="volet-intro">Comment le prix varie-t-il d'un jour à l'autre ? Distribution des variations quotidiennes du Brent sur 5 ans, comparée à une loi normale.</p>
+                <p class="volet-intro">Variations quotidiennes du Brent sur 5 ans, comparées à une loi normale.</p>
             <div class="grille-2">
                 <article class="carte"><h2>Distribution des rendements <small>Brent, variation quotidienne en %</small></h2>
                     <div class="chart-box"><canvas id="graphique-distribution"></canvas></div></article>
-                <article class="carte"><h2>Ce que montre la distribution</h2>
+                <article class="carte"><h2>Lecture de la distribution</h2>
                     <dl class="stats" id="stats-distribution"></dl>
                     <p class="note" id="lecture-distribution"></p></article>
             </div>
             </div>
 
             <div class="volet" data-volet="simulation" hidden>
-                <p class="volet-intro">Où peut se trouver le Brent dans 30 jours ? 10 000 trajectoires simulées avec un modèle à retour à la moyenne, et le risque qui en découle.</p>
+                <p class="volet-intro">10 000 trajectoires du Brent sur 30 jours, simulées avec un modèle à retour à la moyenne, et le risque qui en découle.</p>
             <div class="grille-2">
                 <article class="carte"><h2>Cône de projection du Brent <small id="risk-sous-titre"></small></h2>
                     <div class="chart-box"><canvas id="graphique-risque"></canvas></div></article>
                 <article class="carte"><h2>Paramètres du modèle</h2>
                     <dl class="stats" id="stats-risque"></dl>
-                    <p class="note">Modèle à retour à la moyenne (Ornstein-Uhlenbeck) sur le logarithme du prix, calibré sur 10 ans de données FRED, avec 10 000 trajectoires simulées. Bandes : 90 % des cas (claire) et 50 % des cas (foncée).</p></article>
+                    <p class="note">Modèle d'Ornstein-Uhlenbeck sur le logarithme du prix, calibré sur 10 ans de données FRED. La bande claire couvre 90 % des cas, la foncée 50 %.</p></article>
             </div>
             <div class="grille-2" style="margin-top:20px">
                 <article class="carte"><h2>Prix du Brent dans 30 jours <small>10 000 scénarios simulés</small></h2>
@@ -119,7 +119,7 @@
             </div>
 
             <div class="volet" data-volet="backtest" hidden>
-                <p class="volet-intro">Le modèle est-il fiable ? On rejoue le passé et on compte les fois où la perte réelle a dépassé la perte maximale probable annoncée.</p>
+                <p class="volet-intro">Pour tester le modèle, je rejoue le passé et je compte les fois où la perte réelle a dépassé la perte annoncée.</p>
             <article class="carte">
                 <h2>Backtest de la VaR 95 % <small>2008-2026, horizon 30 jours</small></h2>
                 <table class="table-proba" id="table-backtest"></table>
@@ -128,7 +128,7 @@
             </div>
 
             <div class="volet" data-volet="ecart" hidden>
-                <p class="volet-intro">Cet écart est-il normal ? Le z-score mesure à combien d'écarts-types il se situe de sa moyenne des 12 derniers mois.</p>
+                <p class="volet-intro">Le z-score mesure à combien d'écarts-types l'écart se situe de sa moyenne des 12 derniers mois.</p>
             <article class="carte">
                 <h2>Écart Brent − WTI <small>z-score sur 1 an glissant</small></h2>
                 <div class="chart-box" style="height:260px"><canvas id="graphique-zscore"></canvas></div>
@@ -147,22 +147,22 @@
             </nav>
 
             <div class="volet" data-volet="marche">
-                <p class="volet-intro">Prix du gaz européen (TTF), du gaz américain (Henry Hub) et du GNL asiatique (JKM), et leur volatilité.</p>
+                <p class="volet-intro">Gaz européen (TTF), gaz américain (Henry Hub) et GNL asiatique (JKM), avec leur volatilité.</p>
             <div class="grille-2">
-                <article class="carte"><h2>Prix <small>TTF (€/MWh) · Henry Hub et JKM ($/MMBtu)</small></h2>
+                <article class="carte"><h2>Prix <small>TTF en €/MWh, Henry Hub et JKM en $/MMBtu</small></h2>
                     <div class="chart-box"><canvas id="graphique-gaz"></canvas></div></article>
                 <article class="carte"><h2>Volatilité <small>glissante annualisée, %</small></h2>
                     <div class="chart-box"><canvas id="graphique-gaz-vol"></canvas></div></article>
             </div>
-            <p class="note">Source : Yahoo Finance (TTF=F, NG=F, JKM=F). Le JKM (Japan-Korea Marker) est le prix de référence du GNL en Asie, coté en contrat à terme. La volatilité du JKM n'est pas affichée : à chaque changement de contrat, la série saute et fausserait le calcul.</p>
+            <p class="note">Source : Yahoo Finance (TTF=F, NG=F, JKM=F). Le JKM (Japan-Korea Marker) est le prix de référence du GNL en Asie, en contrat à terme. Je n'affiche pas sa volatilité : la série saute à chaque changement de contrat et fausserait le calcul.</p>
             </div>
 
             <div class="volet" data-volet="saison" hidden>
-                <p class="volet-intro">À quels mois le TTF est-il habituellement cher ou bon marché ? Indice par rapport à la moyenne de chaque année, 2018 à 2025.</p>
+                <p class="volet-intro">Prix du TTF mois par mois, par rapport à la moyenne de chaque année (2018 à 2025).</p>
             <div class="grille-2">
                 <article class="carte"><h2>Saisonnalité du TTF <small>indice, 100 = moyenne de l'année</small></h2>
                     <div class="chart-box"><canvas id="graphique-saison-gaz"></canvas></div></article>
-                <article class="carte"><h2>Ce que montre la saisonnalité</h2>
+                <article class="carte"><h2>Lecture de la saisonnalité</h2>
                     <dl class="stats" id="stats-saison-gaz"></dl>
                     <p class="note" id="lecture-saison-gaz"></p></article>
             </div>
@@ -170,7 +170,7 @@
             </div>
 
             <div class="volet" data-volet="ecarts" hidden>
-                <p class="volet-intro">Comparer les marchés entre eux : ce que l'Europe paie de plus que les États-Unis, et vers où part le GNL, Asie ou Europe.</p>
+                <p class="volet-intro">Ce que l'Europe paie de plus que les États-Unis, et l'écart de prix du GNL entre l'Asie et l'Europe.</p>
                 <h3 class="titre-section" style="margin-top:6px">Europe et États-Unis</h3>
             <div class="grille-2">
                 <article class="carte"><h2>TTF et Henry Hub <small>même unité, €/MWh</small></h2>
@@ -203,7 +203,7 @@
             </nav>
 
             <div class="volet" data-volet="marche">
-                <p class="volet-intro">Prix de marché de l'électricité en France et en Allemagne (veille pour le lendemain), et l'écart entre les deux pays.</p>
+                <p class="volet-intro">Prix de l'électricité en France et en Allemagne, fixés la veille pour le lendemain, et écart entre les deux.</p>
             <div class="grille-2">
                 <article class="carte"><h2>Prix de marché <small>veille pour le lendemain, €/MWh</small></h2>
                     <div class="chart-box"><canvas id="graphique-electricite"></canvas></div></article>
@@ -214,26 +214,26 @@
             </div>
 
             <div class="volet" data-volet="profil" hidden>
-                <p class="volet-intro">À quelle heure et quel jour l'électricité est-elle chère ? Prix moyen par heure et par jour de la semaine, sur 12 mois, en France.</p>
+                <p class="volet-intro">Prix moyen en France par heure et par jour de la semaine, sur 12 mois.</p>
             <article class="carte">
                 <h2>Profil de prix <small>France, moyenne par heure et jour de la semaine, €/MWh</small></h2>
                 <div class="heatmap" id="heatmap-elec"></div>
                 <div class="legende-heatmap"><span id="legende-min"></span><div class="degrade"></div><span id="legende-max"></span></div>
             </article>
-            <article class="carte" style="margin-top:20px"><h2>Ce que montre le profil de prix</h2>
+            <article class="carte" style="margin-top:20px"><h2>Lecture du profil de prix</h2>
                     <dl class="stats" id="stats-profil"></dl>
                     <p class="note" id="lecture-profil"></p></article>
             </div>
 
             <div class="volet" data-volet="negatifs" hidden>
-                <p class="volet-intro">Quand les prix deviennent-ils négatifs ? Part des quarts d'heure à prix négatif, par mois et par heure, sur 12 mois.</p>
+                <p class="volet-intro">Part des quarts d'heure à prix négatif, par mois et par heure, sur 12 mois.</p>
             <div class="grille-2">
                 <article class="carte"><h2>Prix négatifs par mois <small>% des quarts d'heure</small></h2>
                     <div class="chart-box"><canvas id="graphique-neg-mois"></canvas></div></article>
                 <article class="carte"><h2>Prix négatifs par heure <small>% des quarts d'heure</small></h2>
                     <div class="chart-box"><canvas id="graphique-neg-heure"></canvas></div></article>
             </div>
-            <article class="carte" style="margin-top:20px"><h2>Ce que montrent les prix négatifs</h2>
+            <article class="carte" style="margin-top:20px"><h2>Lecture des prix négatifs</h2>
                     <dl class="stats" id="stats-neg"></dl>
                     <p class="note" id="lecture-neg"></p></article>
             </div>
@@ -275,8 +275,8 @@
             </div>
 
             <div class="volet" data-volet="agenda" hidden>
-                <p class="volet-intro">Rendez-vous à venir susceptibles de faire bouger les prix de l'énergie : décisions de banques centrales, réunions de l'OPEP+, échéances politiques.</p>
-                <div class="avertissement"><b>Ce que cet agenda ne contient pas.</b> Les discours non annoncés (déclarations d'un chef d'État, d'un ministre ou d'un dirigeant de banque centrale) ne figurent pas ici : aucune source gratuite et fiable ne les publie à l'avance. Un événement peut aussi être déplacé : vérifie la source avant de t'y fier. L'importance est une estimation indicative, pas une mesure. <span id="agenda-verif"></span></div>
+                <p class="volet-intro">Décisions de banques centrales, réunions de l'OPEP+, échéances politiques : les rendez-vous qui peuvent faire bouger les prix.</p>
+                <div class="avertissement"><b>Les discours non annoncés ne sont pas dans cet agenda</b> : je n'ai pas trouvé de source gratuite et fiable qui les publie à l'avance. Une date peut aussi bouger, donc mieux vaut regarder la source avant de s'y fier. L'importance de chaque rendez-vous est mon estimation, pas une mesure. <span id="agenda-verif"></span></div>
                 <div class="filtres-news" style="margin:0 0 12px">
                     <label class="filtre">Marché
                         <select id="agenda-marche" class="menu">
@@ -310,7 +310,7 @@
         <!-- ========== TRAFIC MARITIME ========== -->
         <section id="maritime" class="onglet" data-volets>
             <div class="kpi-grid">
-                <article class="carte kpi"><span class="kpi-label">Détroit d'Ormuz <i>pétroliers/jour · moyenne 7 jours</i></span>
+                <article class="carte kpi"><span class="kpi-label">Détroit d'Ormuz <i>pétroliers par jour, moyenne sur 7 jours</i></span>
                     <span class="kpi-value" id="mar-ormuz">—</span>
                     <span class="kpi-change" id="mar-ormuz-var"></span></article>
                 <article class="carte kpi"><span class="kpi-label">Détroits en rupture <i>z-score ≤ −2 par rapport à 2025</i></span>
@@ -328,7 +328,7 @@
             </nav>
 
             <div class="volet" data-volet="carte">
-                <p class="volet-intro">Où sont les pétroliers et les méthaniers ? Positions AIS relevées environ toutes les heures, et état des six détroits stratégiques.</p>
+                <p class="volet-intro">Positions des pétroliers et des méthaniers, relevées toutes les heures, et état des six détroits stratégiques.</p>
             <article class="carte">
                 <h2>Carte des pétroliers et des détroits <small id="carte-releve"></small></h2>
                 <div class="carte-outils" id="carte-outils">
@@ -357,13 +357,13 @@
                 <div id="carte-maritime" class="carte-maritime"></div>
                 <div class="zones-live" id="zones-live">Chargement du relevé AIS…</div>
                 <p class="bilan-carte" id="carte-bilan"></p>
-                <p class="note">Les positions viennent d'Open Waters AIS, qui réunit des stations de volontaires, AISHub et des services publics (Norvège, Finlande). Ce sont des signaux reçus depuis les côtes : la couverture est bonne près des côtes d'Europe et des États-Unis, et nulle en pleine mer (Ormuz, mer Rouge, Suez et Bosphore ne sont pas suivis). Chaque relevé garde les navires entendus depuis moins de 30 minutes. Seuls les navires dont le type est connu (codes 80 à 89, navires-citernes) sont affichés : le nombre de pétroliers est donc un minimum. Les méthaniers sont reconnus par leur MMSI ou leur IMO dans la flotte LNG-T3 (jusqu'en 2024-2025 : un navire très récent peut échapper à la reconnaissance), les autres navires-citernes restent regroupés comme « pétroliers » (brut, produits raffinés, produits chimiques). Terminaux et flotte GNL : Zhou et al., LNG-T3, <em>Scientific Data</em> (2026), licence CC BY 4.0. Les cercles des détroits viennent d'IMF PortWatch (moyenne 7 jours).</p>
+                <p class="note">Les positions viennent d'Open Waters AIS (stations de volontaires, AISHub, services publics norvégien et finlandais). Elles sont reçues depuis les côtes : la couverture est bonne près de l'Europe et des États-Unis, nulle en pleine mer, donc rien à Ormuz, en mer Rouge, à Suez ni au Bosphore. Le relevé garde les navires entendus depuis moins de 30 minutes et n'affiche que ceux dont le type est connu (codes 80 à 89, navires-citernes) : le nombre de pétroliers est un minimum. Les méthaniers sont reconnus par leur MMSI ou leur IMO dans la flotte LNG-T3, qui s'arrête en 2024-2025 : un navire très récent peut passer inaperçu. Terminaux et flotte GNL : Zhou et al., LNG-T3, <em>Scientific Data</em> (2026), CC BY 4.0. Les cercles des détroits viennent d'IMF PortWatch (moyenne sur 7 jours).</p>
                 <p class="note" id="carte-credits"></p>
             </article>
             </div>
 
             <div class="volet" data-volet="ormuz" hidden>
-                <p class="volet-intro">Le trafic dans le détroit d'Ormuz et le prix du Brent spot, sur la même période.</p>
+                <p class="volet-intro">Trafic dans le détroit d'Ormuz et prix du Brent spot, sur la même période.</p>
             <article class="carte">
                 <h2>Ormuz et prix du Brent <small>pétroliers par jour (moyenne 7 jours) et Brent spot FRED</small></h2>
                 <div class="chart-box grand"><canvas id="graphique-ormuz"></canvas></div>
@@ -372,11 +372,11 @@
             </div>
 
             <div class="volet" data-volet="detroits" hidden>
-                <p class="volet-intro">Comparaison du trafic de pétroliers de chaque détroit avec la moyenne de 2025.</p>
+                <p class="volet-intro">Trafic de pétroliers de chaque détroit, comparé à la moyenne de 2025.</p>
             <article class="carte">
                 <h2>Pétroliers par détroit <small>moyenne 7 jours, comparée à l'année 2025</small></h2>
                 <div class="defile"><table class="table-detroits" id="table-detroits"></table></div>
-                <p class="note">Source : IMF PortWatch (FMI), passages quotidiens de navires estimés à partir de signaux AIS. Ce sont des estimations, pas des chiffres douaniers : dans une zone de conflit, des navires peuvent couper leur AIS, ce qui sous-estime le trafic. Le z-score mesure l'écart à la moyenne de 2025 en écarts-types : en dessous de −2, le trafic est anormalement bas.</p>
+                <p class="note">Source : IMF PortWatch (FMI). Les passages quotidiens sont estimés à partir de signaux AIS : ce sont des estimations, pas des chiffres de douane. Dans une zone de conflit, des navires coupent leur AIS et le trafic est sous-estimé. Le z-score mesure l'écart à la moyenne de 2025 en écarts-types ; sous −2, le trafic est anormalement bas.</p>
             </article>
             </div>
         </section>
@@ -415,7 +415,7 @@
                         <div class="chart-box"><canvas id="graphique-strat-courbe"></canvas></div></article>
                     <article class="carte"><h2>Résistance au retard d'exécution <small>ratio de Sharpe selon le retard</small></h2>
                         <div class="chart-box"><canvas id="graphique-strat-retard"></canvas></div>
-                        <p class="note">Si le gain s'effondre dès le premier jour de retard, il ne vient pas d'un vrai pouvoir de prévision : il est probablement un artefact de mesure.</p></article>
+                        <p class="note">Si le gain disparaît dès le premier jour de retard, il ne vient pas d'un vrai pouvoir de prévision : c'est probablement un artefact de mesure.</p></article>
                 </div>
                 <div class="grille-2" style="margin-top:20px">
                     <article class="carte"><h2>Chiffres clés</h2><dl class="stats" id="stats-strat"></dl></article>
@@ -423,12 +423,12 @@
                         <p class="texte-verdict" id="strat-verdict"></p>
                         <h2 style="margin-top:6px">Position théorique actuelle de la règle</h2>
                         <p class="texte-verdict" id="strat-etat"></p>
-                        <p class="note">C'est l'état de la règle à la dernière date, pas une recommandation : une règle non démontrée n'a pas de valeur prédictive établie.</p></article>
+                        <p class="note">C'est l'état de la règle à la dernière date, pas une recommandation. Une règle non démontrée n'a pas de valeur prédictive établie.</p></article>
                 </div>
             </div>
 
             <div class="volet" data-volet="methode" hidden>
-                <p class="volet-intro">Comment les règles sont évaluées, et ce que ces résultats ne disent pas.</p>
+                <p class="volet-intro">Comment j'évalue les règles, et ce que les résultats ne disent pas.</p>
                 <article class="carte methode">
                     <h2>Les garde-fous du backtest</h2>
                     <ol>
@@ -437,7 +437,7 @@
                         <li><b>Coûts.</b> 5 points de base par jambe négociée à chaque changement de position (frais et glissement) ; pour une règle sur un écart, les deux jambes sont facturées.</li>
                         <li><b>Stabilité.</b> Une règle doit être positive sur deux sous-périodes (la coupure est indiquée dans le détail de chaque règle), pas seulement sur l'ensemble.</li>
                         <li><b>Hasard.</b> Un bootstrap par blocs donne la probabilité d'obtenir un résultat aussi bon sans aucun talent. Comme quatre règles ont été essayées, le seuil est divisé par quatre (correction de Bonferroni).</li>
-                        <li><b>Règles fixées à l'avance.</b> Les quatre règles et leurs paramètres ont été choisis avant de voir les résultats, et non ajustés ensuite.</li>
+                        <li><b>Règles fixées à l'avance.</b> Les quatre règles et leurs paramètres sont choisis avant de voir les résultats, et jamais ajustés ensuite.</li>
                     </ol>
                     <h2>Les trois verdicts</h2>
                     <p><b>Démontré</b> : probabilité de hasard sous le seuil corrigé, positif sur les deux sous-périodes et qui tient avec 3 jours de retard. <b>Probable artefact</b> : bon résultat sans retard qui s'effondre dès 1 jour de retard. <b>Non démontré</b> : tout le reste.</p>
@@ -450,21 +450,21 @@
 
     </main>
 
-    <footer class="pied">Luceo · données ENTSO-E, FRED, Yahoo Finance · <span id="maj-site">mises à jour automatiques</span></footer>
+    <footer class="pied">Luceo. Données : ENTSO-E, FRED, Yahoo Finance, <span id="maj-site">mises à jour automatiques</span></footer>
 
-    <script src="js/nav.js?v=19"></script>
+    <script src="js/nav.js?v=20"></script>
     <script src="js/charts.js?v=14"></script>
     <script src="js/risk.js?v=12"></script>
-    <script src="js/oil_analysis.js?v=2"></script>
+    <script src="js/oil_analysis.js?v=3"></script>
     <script src="js/gas_analysis.js?v=3"></script>
     <script src="js/elec_analysis.js?v=3"></script>
-    <script src="js/news.js?v=11"></script>
+    <script src="js/news.js?v=12"></script>
     <script src="js/maj.js?v=1"></script>
-    <script src="js/oil_live.js?v=3"></script>
-    <script src="js/marche.js?v=4"></script>
+    <script src="js/oil_live.js?v=4"></script>
+    <script src="js/marche.js?v=5"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
-    <script src="js/maritime.js?v=10"></script>
-    <script src="js/strategies.js?v=2"></script>
+    <script src="js/maritime.js?v=11"></script>
+    <script src="js/strategies.js?v=3"></script>
     <script src="js/agenda.js?v=2"></script>
     <script src="js/volets.js?v=2"></script>
 </body>

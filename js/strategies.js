@@ -10,8 +10,8 @@
     const MARCHES = {
         petrole: {
             fichier: "data/strategies.json",
-            intro: "Quatre règles de trading classiques testées sur le pétrole depuis 2000, avec des garde-fous pour ne pas se laisser tromper par un bon résultat passé.",
-            avertissement: "<b>Outil d'étude, pas un conseil en investissement.</b> Ces règles sont des hypothèses testées sur des prix passés. Un résultat passé ne garantit rien, et les prix utilisés (spot) ne sont pas directement négociables.",
+            intro: "J'ai testé quatre règles de trading classiques sur le pétrole depuis 2000, avec des garde-fous contre les bons résultats dus au hasard.",
+            avertissement: "<b>Outil d'étude, pas un conseil en investissement.</b> Un résultat passé ne garantit rien, et les prix spot utilisés ne se négocient pas directement.",
             reference: "Acheter et garder le Brent",
             donnees: "Données : prix spot du Brent et du WTI (FRED), positions des fonds spéculatifs (rapports COT de la CFTC).",
             limites: [
@@ -24,8 +24,8 @@
         },
         gaz: {
             fichier: "data/strategies_gaz.json",
-            intro: "Quatre règles testées sur le gaz (Henry Hub, TTF, JKM), avec les mêmes garde-fous que pour le pétrole.",
-            avertissement: "<b>Outil d'étude, pas un conseil en investissement.</b> Ces règles sont des hypothèses testées sur des prix passés. Un résultat passé ne garantit rien, et les séries utilisées sont des contrats à terme « continus » qui ne se négocient pas tels quels.",
+            intro: "Quatre règles testées sur le gaz (Henry Hub, TTF, JKM), avec les mêmes garde-fous que sur le pétrole.",
+            avertissement: "<b>Outil d'étude, pas un conseil en investissement.</b> Un résultat passé ne garantit rien, et les séries utilisées sont des contrats à terme « continus », qui ne se négocient pas tels quels.",
             reference: "Acheter et garder le Henry Hub",
             donnees: "Données : contrats à terme continus Henry Hub (NG=F), TTF (TTF=F), JKM (JKM=F) et taux EUR/USD (Yahoo Finance).",
             limites: [

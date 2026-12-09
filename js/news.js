@@ -69,7 +69,7 @@ function afficher() {
         meta.className = "news-meta";
         const date = article.date ? new Date(article.date).toLocaleDateString("fr-FR") : "";
         const marches = article.marches.map(m => NOMS_MARCHES[m]).join(", ");
-        meta.textContent = [article.source, date, marches].filter(Boolean).join(" · ");
+        meta.textContent = [article.source, date, marches].filter(Boolean).join(", ");
 
         corps.appendChild(lien);
         corps.appendChild(meta);

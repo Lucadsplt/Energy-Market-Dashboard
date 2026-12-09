@@ -155,7 +155,7 @@ const COULEUR_GNL = "#3b6fb6";
 
 function ficheMethanier(p) {
     const lignes = [`<b>${p.nom}</b> <span class="badge gnl">Méthanier</span>`];
-    lignes.push(`${p.classe} · ${Number(p.capacite_m3).toLocaleString("fr-FR")} m³ · construit en ${p.annee}`);
+    lignes.push(`${p.classe}, ${Number(p.capacite_m3).toLocaleString("fr-FR")} m³, construit en ${p.annee}`);
     if (p.destination) lignes.push(`Destination : ${p.destination}`);
     lignes.push(p.arret ? "À l'arrêt (ancre ou quai)" : `Vitesse : ${virgule(p.sog || 0)} nœuds`);
     if (p.tirant_eau) lignes.push(`Tirant d'eau : ${virgule(p.tirant_eau)} m`);
@@ -171,8 +171,8 @@ function iconeTerminal(t) {
 function ficheTerminal(t) {
     const statut = { operating: "en exploitation", construction: "en construction", idle: "à l'arrêt" }[t.statut] || t.statut;
     const lignes = [`<b>${t.nom}</b> <span class="badge gnl">Terminal GNL</span>`];
-    lignes.push(`${t.type === "export" ? "Exportation (liquéfaction)" : "Importation (regazéification)"} · ${statut}`);
-    lignes.push(`${t.pays}${t.annee ? " · depuis " + t.annee : ""}`);
+    lignes.push(`${t.type === "export" ? "Exportation (liquéfaction)" : "Importation (regazéification)"}, ${statut}`);
+    lignes.push(`${t.pays}${t.annee ? ", depuis " + t.annee : ""}`);
     if (t.capacite_mtpa) lignes.push(`Capacité : ${virgule(t.capacite_mtpa)} millions de tonnes par an`);
     return lignes.join("<br>");
 }
@@ -189,7 +189,7 @@ function fichePetrolier(p) {
 function ficheDetroit(d) {
     const [classe, texte] = etiquette(d.zscore);
     return `<b>${d.nom}</b><br>${virgule(d.actuel_7j)} pétroliers/jour (référence 2025 : ${virgule(d.reference)})<br>
-        ${d.variation_pct > 0 ? "+" : ""}${d.variation_pct} % · z-score ${virgule(d.zscore)}<br>
+        ${d.variation_pct > 0 ? "+" : ""}${d.variation_pct} %, z-score ${virgule(d.zscore)}<br>
         <span class="badge ${classe}">${texte}</span>`;
 }
 
@@ -316,7 +316,7 @@ function remplirZones(r) {
     // credits des sources : obligatoires (licences ODbL, NLOD...)
     const credits = document.getElementById("carte-credits");
     if (credits && Array.isArray(r.credits) && r.credits.length) {
-        credits.textContent = "Positions : " + r.credits.join(" · ");
+        credits.textContent = "Positions : " + r.credits.join(" ");
     }
 
     // bilan global : le taux d'identification explique pourquoi le nombre de pétroliers est un minimum

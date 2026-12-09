@@ -72,8 +72,8 @@ function dessinerMonteCarlo(mc) {
     document.getElementById("mc-sous-titre").textContent = `prix actuel ${mc.dernier_prix} $, horizon ${mc.horizon_jours} jours`;
     document.getElementById("stats-mc").innerHTML = `
         <dt>Médiane simulée</dt><dd>${g.mediane} $</dd>
-        <dt>Perte maximale probable (VaR 95 %)</dt><dd>${g.var95} % · ${q.var95} %</dd>
-        <dt>Perte moyenne pires cas (ES 95 %)</dt><dd>${g.es95} % · ${q.es95} %</dd>`;
+        <dt>Perte maximale probable (VaR 95 %)</dt><dd>${g.var95} % / ${q.var95} %</dd>
+        <dt>Perte moyenne pires cas (ES 95 %)</dt><dd>${g.es95} % / ${q.es95} %</dd>`;
     document.getElementById("table-proba").innerHTML =
         "<tr><th>Niveau atteint d'ici 30 jours</th><th>Gaussien</th><th>Queues épaisses</th></tr>" +
         g.probas.map((p, i) => {
@@ -81,7 +81,7 @@ function dessinerMonteCarlo(mc) {
             return `<tr><td>${nom}</td><td>${p.proba} %</td><td>${q.probas[i].proba} %</td></tr>`;
         }).join("");
     document.getElementById("lecture-mc").textContent =
-        "Les valeurs de VaR et d'ES sont données au format gaussien · queues épaisses. La probabilité compte les scénarios qui touchent le niveau à un moment quelconque des 30 jours.";
+        "Les valeurs de VaR et d'ES sont données d'abord pour le modèle gaussien, puis pour les queues épaisses. La probabilité compte les scénarios qui touchent le niveau à un moment quelconque des 30 jours.";
 }
 
 function dessinerBacktest(lignes) {

@@ -73,7 +73,7 @@ function construireLignes({ live, oil, gas, elec }) {
     const lignes = [];
 
     if (live || oil) {
-        lignes.push({ groupe: "Pétrole", cle: "petrole", sous: "Brent et WTI · prix en dollars par baril", aller: "petrole" });
+        lignes.push({ groupe: "Pétrole", cle: "petrole", sous: "Brent et WTI, prix en dollars par baril", aller: "petrole" });
         if (live) {
             lignes.push({ nom: "Brent, contrat à terme", serie: live.brent.clotures, dates: live.brent.dates, unite: "$/bbl", source: "Yahoo, " + heureLocale(live.brent.heure_utc), aller: "petrole", bandeau: "Brent" });
             lignes.push({ nom: "WTI, contrat à terme", serie: live.wti.clotures, dates: live.wti.dates, unite: "$/bbl", source: "Yahoo, " + heureLocale(live.wti.heure_utc), aller: "petrole", bandeau: "WTI" });
@@ -96,7 +96,7 @@ function construireLignes({ live, oil, gas, elec }) {
 
     if (elec) {
         const { jours, valeurs } = moyennesJournalieres(elec);
-        lignes.push({ groupe: "Électricité", cle: "electricite", sous: "Prix de marché de la veille pour le lendemain · France", aller: "electricite" });
+        lignes.push({ groupe: "Électricité", cle: "electricite", sous: "Prix de marché de la veille pour le lendemain, France", aller: "electricite" });
         lignes.push({ nom: "France, day-ahead (moyenne du jour)", serie: valeurs, unite: "€/MWh", source: "ENTSO-E, " + courte(jours[jours.length - 1]), aller: "electricite", bandeau: "FR", sansSemaine: true });
     }
     return lignes;

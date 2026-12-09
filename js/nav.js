@@ -1,12 +1,12 @@
 // Titre affiché en haut de chaque page
 const TITRES = {
-    general:     ["Pétrole · gaz · GNL · électricité — données différées", "Marchés"],
+    general:     ["Pétrole, gaz, GNL et électricité, données différées", "Marchés"],
     petrole:     ["Brent et WTI", "Pétrole"],
     gaz:         ["TTF et Henry Hub", "Gaz"],
     electricite: ["France et Allemagne", "Électricité"],
-    news:        ["Pétrole · Gaz · Électricité", "Actualités"],
-    maritime:    ["Pétroliers · détroits stratégiques", "Trafic maritime"],
-    strategies:  ["Règles testées sur le pétrole et le gaz · outil d'étude, pas un conseil en investissement", "Stratégies"],
+    news:        ["Pétrole, gaz, électricité", "Actualités"],
+    maritime:    ["Pétroliers et détroits stratégiques", "Trafic maritime"],
+    strategies:  ["Règles testées sur le pétrole et le gaz. Outil d'étude, pas un conseil en investissement", "Stratégies"],
 };
 // Le sélecteur de période ne concerne que les pages avec des prix journaliers
 const AVEC_PERIODE = ["petrole", "gaz"];

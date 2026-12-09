@@ -54,9 +54,9 @@ window.addEventListener("load", () => {
 
         const html = `
             <div class="live-tete">
-                <span class="live-badge">Contrat à terme · Yahoo Finance</span>
+                <span class="live-badge">Contrat à terme, Yahoo Finance</span>
                 <span class="live-titre">Prix du jour</span>
-                <span class="live-heure">cotation différée · ${heure}</span>
+                <span class="live-heure">cotation différée, ${heure}</span>
             </div>
             <div class="live-prix-liste">
                 ${pastille("Brent", brent)}
