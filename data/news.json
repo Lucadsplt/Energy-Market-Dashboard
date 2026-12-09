@@ -1,6 +1,62 @@
 {
   "articles": [
     {
+      "source": "OilPrice",
+      "titre": "LNG Exports Could Lift Canadian Gas Prices to U.S. Levels, Not Asia's",
+      "lien": "https://oilprice.com/Energy/Natural-Gas/LNG-Exports-Could-Lift-Canadian-Gas-Prices-to-US-Levels-Not-Asias.html",
+      "date": "2026-12-09T01:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-08_rhv6riqz25.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "US Gasoline, Distillate Inventories See Huge Gains",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/US-Gasoline-Distillate-Inventories-See-Huge-Gains.html",
+      "date": "2026-12-09T00:12:26+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-08_bpvc7iw2xe.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Soaring Freight Costs Wipe Out Asian Refiners’ Profits",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/Soaring-Freight-Costs-Wipe-Out-Asian-Refiners-Profits.html",
+      "date": "2026-12-09T00:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-08_duxyy2m0iz.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "EU Gas Storage Retreat Leaves Europe Exposed to LNG Prices",
+      "lien": "https://oilprice.com/Energy/Natural-Gas/EU-Gas-Storage-Retreat-Leaves-Europe-Exposed-to-LNG-Prices.html",
+      "date": "2026-12-08T23:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-08_w1yo3r7pfe.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "5 Energy Stocks to Watch as a Record El Niño Warms the Winter",
+      "lien": "https://oilprice.com/Energy/Energy-General/5-Energy-Stocks-to-Watch-as-a-Record-El-Nio-Warms-the-Winter.html",
+      "date": "2026-12-08T22:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-08_a1wsdp2ybr.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Electrified Homes Could Cut Energy Bills by up to 76%, Study Finds",
+      "lien": "https://oilprice.com/Energy/Energy-General/Electrified-Homes-Could-Cut-Energy-Bills-by-up-to-76-Study-Finds.html",
+      "date": "2026-12-08T21:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-08_biae9whnxl.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Oil Snaps Losing Streak Amid Gulf Tensions",
+      "lien": "https://www.rigzone.com/news/wire/oil_snaps_losing_streak_amid_gulf_tensions-08-dec-2026-185266-article/?rss=true",
+      "date": "2026-12-08T20:50:26+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Oil-Snaps-Losing-Streak-Amid-Gulf-Tensions-185266-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Saudi Arabia’s Siemens Deal Is About More Than Just Electricity",
+      "lien": "https://oilprice.com/Geopolitics/Middle-East/Saudi-Arabias-Siemens-Deal-Is-About-More-Than-Just-Electricity.html",
+      "date": "2026-12-08T20:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-08_xfnpm3itvr.jpg"
+    },
+    {
       "source": "Oil & Gas Journal",
       "titre": "EIA: Brent to average $85/bbl in 2027 as global oil inventories build",
       "lien": "https://www.ogj.com/general-interest/economics-markets/news/55423792/eia-brent-to-average-85-bbl-in-2027-as-global-oil-inventories-build",
