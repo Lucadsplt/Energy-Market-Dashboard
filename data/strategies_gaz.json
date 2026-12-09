@@ -1,6 +1,6 @@
 {
   "meta": {
-    "periode": "2000-08-30 \u2192 2026-12-08",
+    "periode": "2000-08-30 \u2192 2026-12-09",
     "cout_pb_par_jambe": 5.0,
     "retard_reference_jours": 1,
     "nb_tests": 4,
@@ -14,7 +14,7 @@
     "max_drawdown_pct": -90.4,
     "trades": 0,
     "jours_en_position_pct": 100,
-    "p_valeur": 0.056
+    "p_valeur": 0.055
   },
   "signaux": [
     {
@@ -70,9 +70,9 @@
           "sharpe": -0.21
         }
       ],
-      "p_valeur": 0.752,
+      "p_valeur": 0.754,
       "verdict": "non_demontre",
-      "explication": "Non d\u00e9montr\u00e9 : probabilit\u00e9 de hasard de 0,752 (seuil corrig\u00e9 0,0125) ; r\u00e9sultat n\u00e9gatif sur au moins une sous-p\u00e9riode ; le r\u00e9sultat ne r\u00e9siste pas au retard d'ex\u00e9cution.",
+      "explication": "Non d\u00e9montr\u00e9 : probabilit\u00e9 de hasard de 0,754 (seuil corrig\u00e9 0,0125) ; r\u00e9sultat n\u00e9gatif sur au moins une sous-p\u00e9riode ; le r\u00e9sultat ne r\u00e9siste pas au retard d'ex\u00e9cution.",
       "courbe": {
         "dates": [
           "2000-08",
@@ -1029,7 +1029,7 @@
           63.3,
           60.6,
           70.8,
-          76.3
+          76.4
         ]
       },
       "etat": {
@@ -1091,9 +1091,9 @@
           "sharpe": 0.18
         }
       ],
-      "p_valeur": 0.124,
+      "p_valeur": 0.129,
       "verdict": "non_demontre",
-      "explication": "Non d\u00e9montr\u00e9 : probabilit\u00e9 de hasard de 0,124 (seuil corrig\u00e9 0,0125).",
+      "explication": "Non d\u00e9montr\u00e9 : probabilit\u00e9 de hasard de 0,129 (seuil corrig\u00e9 0,0125).",
       "courbe": {
         "dates": [
           "2000-08",
@@ -1731,7 +1731,7 @@
           27.1,
           25.9,
           30.3,
-          30.8
+          30.7
         ],
         "reference": [
           100.0,
@@ -2050,7 +2050,7 @@
           63.3,
           60.6,
           70.8,
-          76.3
+          76.4
         ]
       },
       "etat": {
@@ -2065,15 +2065,15 @@
       "actif": "\u00c9cart TTF \u2212 Henry Hub",
       "regle": "Quand l'\u00e9cart s'\u00e9loigne de plus de 2 \u00e9carts-types de sa moyenne sur un an, on parie sur son retour ; on sort sous 0,5 \u00e9cart-type.",
       "metriques": {
-        "annualise_pct": -20.3,
+        "annualise_pct": -20.5,
         "volatilite_pct": 45.2,
-        "sharpe": -0.27,
+        "sharpe": -0.28,
         "max_drawdown_pct": -93.9,
         "trades": 17,
         "jours_en_position_pct": 39
       },
       "metriques_sans_retard": {
-        "annualise_pct": -20.4,
+        "annualise_pct": -20.5,
         "volatilite_pct": 46.3,
         "sharpe": -0.26,
         "max_drawdown_pct": -91.8,
@@ -2087,11 +2087,11 @@
         },
         {
           "jours": 1,
-          "sharpe": -0.27
+          "sharpe": -0.28
         },
         {
           "jours": 2,
-          "sharpe": -0.24
+          "sharpe": -0.25
         },
         {
           "jours": 3,
@@ -2099,7 +2099,7 @@
         },
         {
           "jours": 5,
-          "sharpe": -0.1
+          "sharpe": -0.11
         }
       ],
       "sous_periodes": [
@@ -2109,12 +2109,12 @@
         },
         {
           "nom": "2022\u20132026",
-          "sharpe": 0.08
+          "sharpe": 0.07
         }
       ],
-      "p_valeur": 0.838,
+      "p_valeur": 0.845,
       "verdict": "non_demontre",
-      "explication": "Non d\u00e9montr\u00e9 : probabilit\u00e9 de hasard de 0,838 (seuil corrig\u00e9 0,0125) ; r\u00e9sultat n\u00e9gatif sur au moins une sous-p\u00e9riode ; le r\u00e9sultat ne r\u00e9siste pas au retard d'ex\u00e9cution.",
+      "explication": "Non d\u00e9montr\u00e9 : probabilit\u00e9 de hasard de 0,845 (seuil corrig\u00e9 0,0125) ; r\u00e9sultat n\u00e9gatif sur au moins une sous-p\u00e9riode ; le r\u00e9sultat ne r\u00e9siste pas au retard d'ex\u00e9cution.",
       "courbe": {
         "dates": [
           "2017-10",
@@ -2340,7 +2340,7 @@
           13.5,
           9.6,
           11.3,
-          12.7
+          12.4
         ]
       },
       "etat": {
@@ -2402,9 +2402,9 @@
           "sharpe": 0.75
         }
       ],
-      "p_valeur": 0.017,
+      "p_valeur": 0.013,
       "verdict": "non_demontre",
-      "explication": "Non d\u00e9montr\u00e9 : probabilit\u00e9 de hasard de 0,017 (seuil corrig\u00e9 0,0125).",
+      "explication": "Non d\u00e9montr\u00e9 : probabilit\u00e9 de hasard de 0,013 (seuil corrig\u00e9 0,0125).",
       "courbe": {
         "dates": [
           "2017-10",
@@ -2634,7 +2634,7 @@
         ]
       },
       "etat": {
-        "libelle": "Hors march\u00e9 : z-score de +1.5 (seuil d'entr\u00e9e \u00b12)",
+        "libelle": "Hors march\u00e9 : z-score de +0.5 (seuil d'entr\u00e9e \u00b12)",
         "depuis": "2026-11-12",
         "position": 0.0
       }

@@ -2,6 +2,202 @@
   "articles": [
     {
       "source": "OilPrice",
+      "titre": "China Expands Its AI and Energy Footprint Across Central Asia",
+      "lien": "https://oilprice.com/Energy/Energy-General/China-Expands-Its-AI-and-Energy-Footprint-Across-Central-Asia.html",
+      "date": "2026-12-09T19:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-08_vyyzvewjeo.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Kingdom Tower Hit as Houthis Take Aim at Saudi Arabia's Skyline",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Kingdom-Tower-Hit-as-Houthis-Take-Aim-at-Saudi-Arabias-Skyline.html",
+      "date": "2026-12-09T18:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-09_hlaofuv03n.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Washington’s G20 Guest List Reveals Its Growing Interest in Eurasia",
+      "lien": "https://oilprice.com/Energy/Energy-General/Washingtons-G20-Guest-List-Reveals-Its-Growing-Interest-in-Eurasia.html",
+      "date": "2026-12-09T18:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-09_zmahfxgrxp.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "The Architect of Iran's $220 Billion Shadow Oil Network Is Back in Business",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/The-Architect-of-Irans-220-Billion-Shadow-Oil-Network-Is-Back-in-Business.html",
+      "date": "2026-12-09T17:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-09_7iqvskcx2e.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "QatarEnergy CEO Talks NFE Project, Asset Damage, and Trust",
+      "lien": "https://www.rigzone.com/news/qatarenergy_ceo_talks_nfe_project_asset_damage_and_trust-09-dec-2026-185276-article/?rss=true",
+      "date": "2026-12-09T17:20:15+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/QatarEnergy-CEO-Talks-NFE-Project-Asset-Damage-and-Trust-185276-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Petrobras Unveils Its Biggest Investment Plan in More Than a Decade",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/Petrobras-Unveils-Its-Biggest-Investment-Plan-in-More-Than-a-Decade.html",
+      "date": "2026-12-09T17:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-08_jqgxcgdopi.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Deloitte: Five trends could reshape oil and gas in 2027",
+      "lien": "https://www.ogj.com/general-interest/economics-markets/news/55424083/deloitte-five-trends-could-reshape-oil-and-gas-in-2027",
+      "date": "2026-12-09T16:42:59+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/12/6b1977b20e1808c4d5ae7b98-c4d80abe2b9546528ec52aa8dbad642e.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "EIA: US crude oil inventories up 2.4 million bbl",
+      "lien": "https://www.ogj.com/general-interest/economics-markets/news/55424105/eia-us-crude-oil-inventories-up-24-million-bbl",
+      "date": "2026-12-09T16:35:53+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/12/6b1983542a44ab7ba0978f45-ogjrecap20261204.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "US government watchdog calls for update of offshore oil spill regulations",
+      "lien": "https://www.ogj.com/general-interest/government/news/55424087/us-government-watchdog-calls-for-update-of-offshore-oil-spill-regulations",
+      "date": "2026-12-09T16:31:34+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/12/6b1982150e1808c4d5ae988c-gao_hq.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Quality Problems Cut U.S. Demand for Venezuelan Oil",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Quality-Problems-Cut-US-Demand-for-Venezuelan-Oil.html",
+      "date": "2026-12-09T16:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-09_4jrqsunt8a.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Valero Completes Houston Refinery Acquisition, Targets 2027 Restart",
+      "lien": "https://www.rigzone.com/news/valero_completes_houston_refinery_acquisition_targets_2027_restart-09-dec-2026-185275-article/?rss=true",
+      "date": "2026-12-09T15:49:16+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Valero-Completes-Houston-Refinery-Acquisition-Targets-2027-Restart-185275-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "U.S. Oil Inventories Climb Again",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Inventories-Climb-Again.html",
+      "date": "2026-12-09T15:44:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-09_gn4nmxgkzc.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Iran Urges Households to Cut Heating as Gas Output Edges Higher",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Urges-Households-to-Cut-Heating-as-Gas-Output-Edges-Higher.html",
+      "date": "2026-12-09T15:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-09_gvz3e5sien.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "U.S. Tightens the Noose on Iran’s Oil Revenues",
+      "lien": "https://oilprice.com/Geopolitics/Middle-East/US-Tightens-the-Noose-on-Irans-Oil-Revenues.html",
+      "date": "2026-12-09T15:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-08_kppbkae8mh.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Beach Bolsters Taroom Trough Position as Santos Exits Southern Part",
+      "lien": "https://www.rigzone.com/news/beach_bolsters_taroom_trough_position_as_santos_exits_southern_part-09-dec-2026-185274-article/?rss=true",
+      "date": "2026-12-09T14:49:42+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Beach-Bolsters-Taroom-Trough-Position-as-Santos-Exits-Southern-Part-185274-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Dangote Group Plans $68-Billion Expansion in Africa",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Dangote-Group-Plans-68-Billion-Expansion-in-Africa.html",
+      "date": "2026-12-09T14:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-09_ikmaaz1xfp.jpg"
+    },
+    {
+      "source": "EIA",
+      "titre": "In-state refineries supply most of the transportation fuels consumed in Alaska",
+      "lien": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
+      "date": "2026-12-09T14:00:00+00:00",
+      "image": "https://www.eia.gov/todayinenergy/images/2026.12.09/main.png?1796845969"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "USA Invites Oil Traders to Talk Boosting Mideast Flows",
+      "lien": "https://www.rigzone.com/news/wire/usa_invites_oil_traders_to_talk_boosting_mideast_flows-09-dec-2026-185270-article/?rss=true",
+      "date": "2026-12-09T14:00:00+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/USA-Invites-Oil-Traders-to-Talk-Boosting-Mideast-Flows-185270-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Climate Groups to Sue Equinor Over Oil and Gas Expansion",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Climate-Groups-to-Sue-Equinor-Over-Oil-and-Gas-Expansion.html",
+      "date": "2026-12-09T13:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-09_8gyxmwd4cf.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Senegal, Woodside Pursue Talks on Potential Sangomar Expansion",
+      "lien": "https://www.rigzone.com/news/senegal_woodside_pursue_talks_on_potential_sangomar_expansion-09-dec-2026-185273-article/?rss=true",
+      "date": "2026-12-09T13:01:33+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Senegal-Woodside-Pursue-Talks-on-Potential-Sangomar-Expansion-185273-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "U.S.-Japan Row over $550 Billion Japanese Investment Escalates",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/US-Japan-Row-over-550-Billion-Japanese-Investment-Escalates.html",
+      "date": "2026-12-09T12:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-09_rydpk2xhle.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "What Would an Oil Market Without OPEC Mean?",
+      "lien": "https://www.rigzone.com/news/what_would_an_oil_market_without_opec_mean-09-dec-2026-185272-article/?rss=true",
+      "date": "2026-12-09T12:12:56+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/What-Would-an-Oil-Market-Without-OPEC-Mean-185272-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "India Ramps Up Iraqi Oil Purchases as Hormuz Flows Recover",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/India-Ramps-Up-Iraqi-Oil-Purchases-as-Hormuz-Flows-Recover.html",
+      "date": "2026-12-09T11:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-09_vefk6d90ai.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "EIA Further Reduces 2026 Oil Crunch Forecast",
+      "lien": "https://www.rigzone.com/news/eia_further_reduces_2026_oil_crunch_forecast-09-dec-2026-185269-article/?rss=true",
+      "date": "2026-12-09T10:53:04+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/EIA-Further-Reduces-2026-Oil-Crunch-Forecast-185269-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Germany's SuedLink Grid Project Secures Over $1B EIB Loan",
+      "lien": "https://www.rigzone.com/news/germanys_suedlink_grid_project_secures_over_1b_eib_loan-09-dec-2026-185268-article/?rss=true",
+      "date": "2026-12-09T10:16:58+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Germanys-SuedLink-Grid-Project-Secures-Over-1B-EIB-Loan-185268-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Morgan Stanley Cuts Oil Price Forecast as 2027 Supply Glut Looms",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Morgan-Stanley-Cuts-Oil-Price-Forecast-as-2027-Supply-Glut-Looms.html",
+      "date": "2026-12-09T09:45:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-09_9frbghmiuu.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "India Eases Curbs on Chinese Tankers for Gulf Oil Imports",
+      "lien": "https://www.rigzone.com/news/wire/india_eases_curbs_on_chinese_tankers_for_gulf_oil_imports-09-dec-2026-185267-article/?rss=true",
+      "date": "2026-12-09T08:46:17+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/India-Eases-Curbs-on-Chinese-Tankers-for-Gulf-Oil-Imports-185267-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Asian Diesel Premiums Triple as Buyers Scramble to Secure 2027 Supplies",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Asian-Diesel-Premiums-Triple-as-Buyers-Scramble-to-Secure-2027-Supplies.html",
+      "date": "2026-12-09T08:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-09_0znob3tbh2.jpg"
+    },
+    {
+      "source": "OilPrice",
       "titre": "LNG Exports Could Lift Canadian Gas Prices to U.S. Levels, Not Asia's",
       "lien": "https://oilprice.com/Energy/Natural-Gas/LNG-Exports-Could-Lift-Canadian-Gas-Prices-to-US-Levels-Not-Asias.html",
       "date": "2026-12-09T01:00:00+00:00",
@@ -174,6 +370,13 @@
       "lien": "https://oilprice.com/Latest-Energy-News/World-News/UAEs-Alterra-Bets-on-AI-Power-Demand-with-16-Billion-Climate-Fund.html",
       "date": "2026-12-08T14:30:00+00:00",
       "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-08_7ribgx4fil.jpg"
+    },
+    {
+      "source": "EIA",
+      "titre": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
+      "lien": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
+      "date": "2026-12-08T14:00:00+00:00",
+      "image": "https://www.eia.gov/todayinenergy/images/2026.12.08/main.png?1796845970"
     },
     {
       "source": "OilPrice",
@@ -14726,13 +14929,6 @@
       "titre": "Participation d’IFPEN à ROG.e 2026",
       "lien": "https://www.ifpenergiesnouvelles.fr/article/participation-difpen-roge-2026",
       "date": "2026-09-11T12:49:32+00:00",
-      "image": null
-    },
-    {
-      "source": "EIA",
-      "titre": "United States on track for record crude oil production in 2026",
-      "lien": "https://www.eia.gov/todayinenergy/detail.php?id=68125",
-      "date": "2026-09-10T14:00:00+00:00",
       "image": null
     },
     {
