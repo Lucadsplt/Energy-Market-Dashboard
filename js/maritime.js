@@ -124,7 +124,7 @@ function dessinerOrmuz(o) {
 
 
 // ======================================================================
-// Carte : détroits (IMF PortWatch) + pétroliers en direct (AISStream)
+// Carte : détroits (IMF PortWatch) + pétroliers en direct (Open Waters AIS)
 // ======================================================================
 const URL_LIVE = "https://raw.githubusercontent.com/Lucadsplt/Energy-Market-Dashboard/live-data/tankers.json";
 const URL_TEST = "data/tankers_demo.json";      // relevé d'exemple, utilisé tant que la branche live-data n'existe pas
@@ -135,7 +135,6 @@ const POSITIONS_DETROITS = [
     ["Malacca", [2.5, 101.2]], ["Cap", [-34.35, 18.5]], ["Bosphore", [41.12, 29.05]],
 ];
 const COULEUR_ETAT = { rupture: "#d6453d", baisse: "#d99a0b", normal: "#6f7a73", hausse: "#1a7f4b" };
-const COULEUR_COUVERTURE = { excellente: "#1a7f4b", bonne: "#5fb48a", moyenne: "#d99a0b", faible: "#d6453d" };
 
 const VUES = {
     monde: [[25, 25], 2], nord: [[54.5, 2], 5], mexique: [[28.4, -93], 6],
@@ -261,8 +260,8 @@ function dessinerCarte(detroits) {
 
     chargerReleve().then(r => {
         r.zones.forEach(z => {
-            L.rectangle(z.bbox, { color: COULEUR_COUVERTURE[z.couverture], weight: 1.5, dashArray: "5 4", fill: false })
-                .bindTooltip(`${z.nom} : couverture ${z.couverture}`, { sticky: true })
+            L.rectangle(z.bbox, { color: "#6f7a73", weight: 1.5, dashArray: "5 4", fill: false })
+                .bindTooltip(z.nom, { sticky: true })
                 .addTo(calqueZones);
         });
         r.petroliers.forEach(p => {
@@ -306,13 +305,19 @@ function remplirZones(r) {
     const nb = n => Number(n).toLocaleString("fr-FR");
     document.getElementById("zones-live").innerHTML = r.zones.map(z => `
         <div class="zone-live">
-            <div class="zone-tete"><b>${z.nom}</b><span class="badge ${z.couverture}">Couverture ${z.couverture}</span></div>
+            <div class="zone-tete"><b>${z.nom}</b></div>
             <div class="zone-chiffres"><span><b>${nb(z.petroliers)}</b> pétroliers</span>
                 <span>dont <b>${nb(z.a_l_ancre)}</b> à l'arrêt</span>
                 <span><b>${nb(z.methaniers || 0)}</b> méthaniers</span></div>
-            <div class="zone-detail">${nb(z.navires)} navires entendus · ${nb(z.identifies)} identifiés
+            <div class="zone-detail">${nb(z.navires)} navires relevés · ${nb(z.identifies)} identifiés
                 (<b>${z.navires ? Math.round(100 * z.identifies / z.navires) : 0} %</b>)</div>
         </div>`).join("");
+
+    // credits des sources : obligatoires (licences ODbL, NLOD...)
+    const credits = document.getElementById("carte-credits");
+    if (credits && Array.isArray(r.credits) && r.credits.length) {
+        credits.textContent = "Positions : " + r.credits.join(" · ");
+    }
 
     // bilan global : le taux d'identification explique pourquoi le nombre de pétroliers est un minimum
     const total = r.zones.reduce((a, z) => a + z.navires, 0);
@@ -320,8 +325,8 @@ function remplirZones(r) {
     const petroliers = r.zones.reduce((a, z) => a + z.petroliers, 0);
     const methaniers = r.zones.reduce((a, z) => a + (z.methaniers || 0), 0);
     document.getElementById("carte-bilan").innerHTML =
-        `Sur <b>${nb(total)}</b> navires entendus, <b>${nb(identifies)}</b> (${total ? Math.round(100 * identifies / total) : 0} %) ont un type connu, dont <b>${nb(petroliers)}</b> pétroliers et <b>${nb(methaniers)}</b> méthaniers affichés. ` +
-        `Les autres navires sont peut-être des pétroliers : activez la couche « Navires non identifiés » pour voir tout le trafic entendu.`;
+        `Sur <b>${nb(total)}</b> navires relevés, <b>${nb(identifies)}</b> (${total ? Math.round(100 * identifies / total) : 0} %) ont un type connu, dont <b>${nb(petroliers)}</b> pétroliers et <b>${nb(methaniers)}</b> méthaniers affichés. ` +
+        `Les autres navires sont peut-être des pétroliers : activez la couche « Navires non identifiés » pour voir tout le trafic relevé.`;
 }
 
 // La carte est créée dans un onglet masqué : elle doit recalculer sa taille quand l'onglet s'affiche

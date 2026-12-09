@@ -6,9 +6,9 @@ on:
     - cron: "20 * * * *"
   workflow_dispatch:
     inputs:
-      duree:
-        description: "Duree d'ecoute en secondes (300 pour remplir plus vite la memoire des navires)"
-        default: "120"
+      fenetre:
+        description: "On garde les navires entendus depuis moins de N secondes"
+        default: "1800"
 
 permissions:
   contents: write
@@ -34,24 +34,10 @@ jobs:
       - name: Installer les dependances
         run: pip install -r requirements.txt
 
-      - name: Restaurer la memoire des navires
-        uses: actions/cache/restore@v4
-        with:
-          path: .cache
-          key: ais-static-${{ github.run_id }}
-          restore-keys: ais-static-
-
-      - name: Ecouter AISStream
+      - name: Interroger Open Waters AIS
         env:
-          AISSTREAM_API_KEY: ${{ secrets.AISSTREAM_API_KEY }}
-          AIS_DUREE_S: ${{ inputs.duree || '120' }}
+          AIS_FENETRE_S: ${{ inputs.fenetre || '1800' }}
         run: python pipeline/sources/ais_snapshot.py
-
-      - name: Sauvegarder la memoire des navires
-        uses: actions/cache/save@v4
-        with:
-          path: .cache
-          key: ais-static-${{ github.run_id }}
 
       - name: Publier le releve sur la branche live-data
         run: |
