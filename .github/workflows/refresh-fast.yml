@@ -32,13 +32,31 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Regenerer les donnees rapides
+        id: regeneration
         env:
           ENTSOE_API_KEY: ${{ secrets.ENTSOE_API_KEY }}
         run: |
-          python pipeline/sources/gas_source.py
-          python pipeline/sources/oil_live.py
-          python pipeline/sources/electricity_source.py
-          python pipeline/sources/news_source.py
+          # Chaque script est lance separement : si l'un echoue, les autres sont quand meme executes et publies.
+          # Le robot signale l'echec a la fin (etape suivante), pour que GitHub previenne par e-mail.
+          echec=0
+          scripts=(
+            pipeline/sources/gas_source.py
+            pipeline/sources/oil_live.py
+            pipeline/sources/electricity_source.py
+            pipeline/sources/news_source.py
+          )
+          for script in "${scripts[@]}"
+          do
+            echo "::group::$script"
+            if python "$script"; then
+              echo "OK : $script"
+            else
+              echo "::error::Echec de $script"
+              echec=1
+            fi
+            echo "::endgroup::"
+          done
+          echo "echec=$echec" >> "$GITHUB_OUTPUT"
 
       - name: Committer seulement si quelque chose a change
         run: |
@@ -53,3 +71,9 @@ jobs:
           else
             echo "Aucun changement a publier."
           fi
+
+      - name: Signaler les scripts en echec
+        if: steps.regeneration.outputs.echec == '1'
+        run: |
+          echo "Au moins un script a echoue (voir les lignes en rouge plus haut). Les autres donnees ont ete publiees."
+          exit 1

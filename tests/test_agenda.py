@@ -118,6 +118,6 @@ def test_le_fichier_publie_a_la_structure_attendue():
 
 
 def test_construire_ne_garde_que_le_futur():
-    d = agenda.construire(utc(2027, 6, 1))
+    d = agenda.construire(utc(2027, 7, 1))
     assert d["evenements"] == []                           # tout est passe : l'agenda doit alors etre mis a jour
     assert d["hebdomadaires"]

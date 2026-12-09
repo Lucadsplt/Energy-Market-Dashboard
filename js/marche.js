@@ -17,6 +17,21 @@ function variation(serie, k) {
     return (s[s.length - 1] / s[s.length - 1 - k] - 1) * 100;
 }
 
+// Variation sur un mois : on compare au plus ancien prix situé à environ 30 jours du dernier.
+// Compter 20 séances échouait dès qu'un jour férié en retirait une (les séries n'ont qu'une vingtaine de séances).
+function variationMois(serie, dates) {
+    if (!dates) return null;
+    const indices = serie.map((v, i) => (v !== null && v !== undefined ? i : -1)).filter(i => i >= 0);
+    if (indices.length < 2) return null;
+    const jour = d => new Date(d.slice(0, 10)).getTime();
+    const dernier = indices[indices.length - 1];
+    const cible = jour(dates[dernier]) - 30 * 86400e3;
+    const base = indices.find(i => jour(dates[i]) >= cible - 4 * 86400e3);
+    if (base === undefined || base === dernier) return null;
+    if (jour(dates[dernier]) - jour(dates[base]) < 25 * 86400e3) return null;      // période trop courte pour parler d'un mois
+    return (serie[dernier] / serie[base] - 1) * 100;
+}
+
 function celluleVariation(v) {
     if (v === null) return '<td class="neutre">n.d.</td>';
     return `<td class="${v >= 0 ? "hausse" : "baisse"}">${signe(v)}${fr(Math.abs(v), 1)} %</td>`;
@@ -60,22 +75,22 @@ function construireLignes({ live, oil, gas, elec }) {
     if (live || oil) {
         lignes.push({ groupe: "Pétrole", cle: "petrole", sous: "Brent et WTI · prix en dollars par baril", aller: "petrole" });
         if (live) {
-            lignes.push({ nom: "Brent, contrat à terme", serie: live.brent.clotures, unite: "$/bbl", source: "Yahoo, " + heureLocale(live.brent.heure_utc), aller: "petrole", bandeau: "Brent" });
-            lignes.push({ nom: "WTI, contrat à terme", serie: live.wti.clotures, unite: "$/bbl", source: "Yahoo, " + heureLocale(live.wti.heure_utc), aller: "petrole", bandeau: "WTI" });
+            lignes.push({ nom: "Brent, contrat à terme", serie: live.brent.clotures, dates: live.brent.dates, unite: "$/bbl", source: "Yahoo, " + heureLocale(live.brent.heure_utc), aller: "petrole", bandeau: "Brent" });
+            lignes.push({ nom: "WTI, contrat à terme", serie: live.wti.clotures, dates: live.wti.dates, unite: "$/bbl", source: "Yahoo, " + heureLocale(live.wti.heure_utc), aller: "petrole", bandeau: "WTI" });
         }
         if (oil) {
             const derniere = oil.dates[oil.series.brent.map(v => v !== null).lastIndexOf(true)];
-            lignes.push({ nom: "Brent spot", serie: oil.series.brent, unite: "$/bbl", source: "FRED, au " + courte(derniere), aller: "petrole" });
+            lignes.push({ nom: "Brent spot", serie: oil.series.brent, dates: oil.dates, unite: "$/bbl", source: "FRED, au " + courte(derniere), aller: "petrole" });
         }
     }
 
     if (gas) {
         const dern = cle => courte(gas.dates[gas.series[cle].map(v => v !== null).lastIndexOf(true)]);
         lignes.push({ groupe: "Gaz", cle: "gaz", sous: "TTF européen, Henry Hub américain et GNL asiatique", aller: "gaz" });
-        lignes.push({ nom: "TTF (Europe)", serie: gas.series.ttf, unite: "€/MWh", source: "Yahoo, au " + dern("ttf"), aller: "gaz", bandeau: "TTF" });
-        lignes.push({ nom: "Henry Hub (États-Unis)", serie: gas.series.henry_hub, unite: "$/MMBtu", source: "Yahoo, au " + dern("henry_hub"), aller: "gaz", bandeau: "HH" });
+        lignes.push({ nom: "TTF (Europe)", serie: gas.series.ttf, dates: gas.dates, unite: "€/MWh", source: "Yahoo, au " + dern("ttf"), aller: "gaz", bandeau: "TTF" });
+        lignes.push({ nom: "Henry Hub (États-Unis)", serie: gas.series.henry_hub, dates: gas.dates, unite: "$/MMBtu", source: "Yahoo, au " + dern("henry_hub"), aller: "gaz", bandeau: "HH" });
         if (gas.series.jkm) {
-            lignes.push({ nom: "JKM, GNL Asie (à terme)", serie: gas.series.jkm, unite: "$/MMBtu", source: "Yahoo, au " + dern("jkm"), aller: "gaz", bandeau: "JKM" });
+            lignes.push({ nom: "JKM, GNL Asie (à terme)", serie: gas.series.jkm, dates: gas.dates, unite: "$/MMBtu", source: "Yahoo, au " + dern("jkm"), aller: "gaz", bandeau: "JKM" });
         }
     }
 
@@ -98,7 +113,7 @@ function afficherTableau(lignes) {
             <td>${l.nom}</td>
             <td>${fr(dernier, decimales)}<span class="unite">${l.unite}</span></td>
             ${celluleVariation(variation(l.serie, 1))}
-            ${l.sansSemaine ? '<td class="neutre">n.d.</td><td class="neutre">n.d.</td>' : celluleVariation(variation(l.serie, 5)) + celluleVariation(variation(l.serie, 20))}
+            ${l.sansSemaine ? '<td class="neutre">n.d.</td><td class="neutre">n.d.</td>' : celluleVariation(variation(l.serie, 5)) + celluleVariation(variationMois(l.serie, l.dates))}
             <td>${minicourbe(l.serie)}</td>
             <td class="source">${l.source}</td></tr>`;
     }).join("");
