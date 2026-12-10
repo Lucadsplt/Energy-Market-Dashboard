@@ -37,3 +37,10 @@ body.portfolio { scroll-behavior: smooth; }
     .folio-tete h1 { font-size: 30px; }
     .projet header { flex-direction: column; gap: 2px; }
 }
+
+.figures { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 18px; }
+.figures figure { margin: 0; }
+.figures figure:first-child { grid-column: 1 / -1; }
+.figures img { display: block; width: 100%; height: auto; border: 1px solid var(--bordure); border-radius: 4px; background: #fff; }
+.figures figcaption { margin-top: 6px; font-size: 12.5px; line-height: 1.45; color: var(--texte-doux); }
+@media (max-width: 620px) { .figures { grid-template-columns: 1fr; } }

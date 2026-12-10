@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css?v=23">
-    <link rel="stylesheet" href="css/portfolio.css?v=1">
+    <link rel="stylesheet" href="css/portfolio.css?v=2">
 </head>
 <body class="portfolio">
     <header class="topbar">
@@ -125,11 +125,28 @@
             <article class="projet">
                 <header><h3>Jumeau numérique d'une aile de drone en composite</h3><span>2025 à 2026</span></header>
                 <p class="projet-role">Chef de projet d'une équipe de 5 étudiants (ICAM, 4<sup>e</sup> année)</p>
+                <p>Objectif : trouver l'orientation des 8 plis d'un composite carbone/époxy destiné à une aile de drone, prédire son comportement par simulation, puis vérifier avec une pièce réelle.</p>
+                <h4>La démarche</h4>
                 <ul>
-                    <li>Modélisation par éléments finis d'un stratifié carbone/époxy.</li>
-                    <li>Développement en Python d'un outil d'optimisation de l'empilement des plis, selon le critère de Tsai-Hill.</li>
+                    <li><b>Calcul en Python :</b> théorie des stratifiés et critère de rupture de Tsai-Hill. Sur 256 empilements symétriques, 104 respectent les règles de conception ; nous avons retenu [90/−45/45/90] symétrique.</li>
+                    <li><b>Simulation :</b> modèle par éléments finis sous Patran/Nastran, en flexion trois points.</li>
+                    <li><b>Fabrication :</b> plaque réalisée par infusion de résine sous vide.</li>
+                    <li><b>Essais :</b> quatre éprouvettes testées en flexion jusqu'à rupture.</li>
                 </ul>
-                <p class="projet-outils">Patran, Nastran, Python</p>
+                <h4>Résultats</h4>
+                <ul>
+                    <li>Essais répétables : charge à rupture moyenne de 449 N, dispersion de 3 à 5 % entre éprouvettes.</li>
+                    <li>Raideur mesurée de 64 N/mm contre 55 N/mm pour le modèle, soit 14 % d'écart, analysé à partir du module, de la largeur et de l'épaisseur réelle.</li>
+                    <li>Limite identifiée : le modèle linéaire ne reproduit pas la rupture progressive. Il faudrait un modèle pli par pli.</li>
+                </ul>
+                <div class="figures">
+                    <figure><img src="assets/portfolio/jn-modele.jpg" alt="Modèle par éléments finis de la plaque en flexion, coloré selon le déplacement" loading="lazy"><figcaption>Modèle par éléments finis : le déplacement est maximal au centre (en rouge).</figcaption></figure>
+                    <figure><img src="assets/portfolio/jn-infusion.jpg" alt="Plaque composite sous bâche pendant l'infusion de résine" loading="lazy"><figcaption>Fabrication de la plaque par infusion sous vide.</figcaption></figure>
+                    <figure><img src="assets/portfolio/jn-essais.jpg" alt="Courbes charge en fonction de la flèche des quatre éprouvettes" loading="lazy"><figcaption>Essais de flexion : les quatre éprouvettes suivent la même courbe jusqu'à la rupture.</figcaption></figure>
+                </div>
+                <h4>Organisation</h4>
+                <p>Projet mené en méthode agile, avec 14 sprints et un suivi des tâches sur Trello.</p>
+                <p class="projet-outils">Python, Patran, Nastran, infusion sous vide, flexion trois points</p>
             </article>
 
             <article class="projet">
