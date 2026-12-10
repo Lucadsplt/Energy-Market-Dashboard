@@ -2,10 +2,213 @@
   "articles": [
     {
       "source": "OilPrice",
+      "titre": "Higher Costs Could Derail The Next U.S. LNG Expansion Wave",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/Higher-Costs-Could-Derail-The-Next-US-LNG-Expansion-Wave.html",
+      "date": "2026-12-10T21:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-10_jlivgdkwyc.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Putin Insists Fuel Shortages Will Not Become Critical",
+      "lien": "https://www.rigzone.com/news/wire/putin_insists_fuel_shortages_will_not_become_critical-10-dec-2026-185286-article/?rss=true",
+      "date": "2026-12-10T20:00:00+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Putin-Insists-Fuel-Shortages-Will-Not-Become-Critical-185286-1200x628.png"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Eni lets maintenance contract for Zubair field work near Basra",
+      "lien": "https://www.ogj.com/general-interest/news/55424452/eni-lets-maintenance-contract-for-zubair-field-near-basra",
+      "date": "2026-12-10T19:37:49+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "JPMorgan Sees Bigger AI Opportunity in Power Than Data Centers",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/JPMorgan-Sees-Bigger-AI-Opportunity-in-Power-Than-Data-Centers.html",
+      "date": "2026-12-10T19:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-10_gvg1upcz7f.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Azerbaijan Looks Beyond Oil in Its Bid to Become a Eurasian Middle Power",
+      "lien": "https://oilprice.com/Geopolitics/Asia/Azerbaijan-Looks-Beyond-Oil-in-Its-Bid-to-Become-a-Eurasian-Middle-Power.html",
+      "date": "2026-12-10T19:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-09_sjd7u1az0d.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "U.S. Claims Iran Has Lost $35 Billion in Oil Revenue",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/US-Claims-Iran-Has-Lost-35-Billion-in-Oil-Revenue.html",
+      "date": "2026-12-10T18:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-10_sm2mnqekn4.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Germany Needs Backup Power. It Does Not Need 15 Years of Gas Lock-In",
+      "lien": "https://oilprice.com/Energy/Natural-Gas/Germany-Needs-Backup-Power-It-Does-Not-Need-15-Years-of-Gas-Lock-In.html",
+      "date": "2026-12-10T18:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-10_kbrda8tiss.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Venezuela Nears Deal to Hand Major Oilfield to Foreign Operators",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Venezuela-Nears-Deal-to-Hand-Major-Oilfield-to-Foreign-Operators.html",
+      "date": "2026-12-10T17:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-10_qsgzk5hzdo.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Airlines Face a Costly Battle to Decarbonize by 2050",
+      "lien": "https://oilprice.com/Energy/Energy-General/Airlines-Face-a-Costly-Battle-to-Decarbonize-by-2050.html",
+      "date": "2026-12-10T17:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-09_j73xp4n8es.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Sinopec: China’s oil demand to post record decline in 2026",
+      "lien": "https://www.ogj.com/general-interest/economics-markets/news/55424387/sinopec-chinas-oil-demand-to-post-record-decline-in-2026",
+      "date": "2026-12-10T16:30:44+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/12/6b1ace3ffd90506e1d98379a-chinas_oil_demand.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Vista, Emvolon to evaluate methanol production from associated gas in Argentina",
+      "lien": "https://www.ogj.com/general-interest/news/55424408/vista-emvolon-to-evaluate-methanol-production-from-associated-gas-in-argentina",
+      "date": "2026-12-10T16:18:02+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Americans Are More Worried About Heating Bills Than Christmas Gifts",
+      "lien": "https://oilprice.com/Energy/Energy-General/Americans-Are-More-Worried-About-Heating-Bills-Than-Christmas-Gifts.html",
+      "date": "2026-12-10T16:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-10_l1il4uvbym.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "EIA Lowers 2026, 2027 USA Gasoline Price Forecasts",
+      "lien": "https://www.rigzone.com/news/eia_lowers_2026_2027_usa_gasoline_price_forecasts-10-dec-2026-185287-article/?rss=true",
+      "date": "2026-12-10T15:58:19+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/EIA-Lowers-2026-2027-USA-Gasoline-Price-Forecasts-185287-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Rystad Sees Global LNG Output Jumping 66 Million Tonnes in 2027",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Rystad-Sees-Global-LNG-Output-Jumping-66-Million-Tonnes-in-2027.html",
+      "date": "2026-12-10T15:48:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-10_iolyhpk9uh.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Repsol, Reliance, ONGC Close to Signing VEN Oil Deal",
+      "lien": "https://www.rigzone.com/news/wire/repsol_reliance_ongc_close_to_signing_ven_oil_deal-10-dec-2026-185285-article/?rss=true",
+      "date": "2026-12-10T15:44:12+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Repsol-Reliance-ONGC-Close-to-Signing-VEN-Oil-Deal-185285-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Russia’s Baltic Crude Oil Exports Rise 7.3% as Refining Slumps",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Baltic-Crude-Oil-Exports-Rise-73-as-Refining-Slumps.html",
+      "date": "2026-12-10T15:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-10_pgdkfenza6.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Iran Shuts Down Public Institutions as Energy Crisis Deepens",
+      "lien": "https://oilprice.com/Energy/Energy-General/Iran-Shuts-Down-Public-Institutions-as-Energy-Crisis-Deepens.html",
+      "date": "2026-12-10T15:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-09_h7kmubacdx.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Chevron Awards Contract for New Drilling Campaign in Venezuela",
+      "lien": "https://www.rigzone.com/news/chevron_awards_contract_for_new_drilling_campaign_in_venezuela-10-dec-2026-185284-article/?rss=true",
+      "date": "2026-12-10T14:30:56+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Chevron-Awards-Contract-for-New-Drilling-Campaign-in-Venezuela-185284-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Tanker Owners Grow Increasingly Wary of Transfers Outside Hormuz",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Tanker-Owners-Grow-Increasingly-Wary-of-Transfers-Outside-Hormuz.html",
+      "date": "2026-12-10T14:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-10_be4zdltapg.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Iberdrola Wins 210 MW of Energy Storage Projects in Brazil",
+      "lien": "https://www.rigzone.com/news/iberdrola_wins_210_mw_of_energy_storage_projects_in_brazil-10-dec-2026-185283-article/?rss=true",
+      "date": "2026-12-10T13:34:47+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Iberdrola-Wins-210-MW-of-Energy-Storage-Projects-in-Brazil-185283-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "China’s Solar Overcapacity Set to Persist into 2027",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Chinas-Solar-Overcapacity-Set-to-Persist-into-2027.html",
+      "date": "2026-12-10T13:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-10_ciorycqghm.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "What Does Fed Hike Mean for Energy Markets?",
+      "lien": "https://www.rigzone.com/news/what_does_fed_hike_mean_for_energy_markets-10-dec-2026-185282-article/?rss=true",
+      "date": "2026-12-10T12:46:43+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/What-Does-Fed-Hike-Mean-for-Energy-Markets-185282-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Cheaper Fuel Likely Pulled U.S. Inflation Down 0.1% in November",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Cheaper-Fuel-Likely-Pulled-US-Inflation-Down-01-in-November.html",
+      "date": "2026-12-10T12:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-10_itm0btrls2.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Shell Approves Development of Malaysian Gas Fields",
+      "lien": "https://www.rigzone.com/news/shell_approves_development_of_malaysian_gas_fields-10-dec-2026-185281-article/?rss=true",
+      "date": "2026-12-10T12:20:22+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Shell-Approves-Development-of-Malaysian-Gas-Fields-185281-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "European Gas Prices Hover Near Two-Month Lows as LNG Floods In",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Hover-Near-Two-Month-Lows-as-LNG-Floods-In.html",
+      "date": "2026-12-10T11:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-10_8j2cwyxmtc.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Striking Apache Workers offshore UK Win Pay Deal",
+      "lien": "https://www.rigzone.com/news/striking_apache_workers_offshore_uk_win_pay_deal-10-dec-2026-185280-article/?rss=true",
+      "date": "2026-12-10T10:48:33+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Striking-Apache-Workers-offshore-UK-Win-Pay-Deal-185280-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Rovtech Takes Tech from North Sea to Front Lines",
+      "lien": "https://www.rigzone.com/news/rovtech_takes_tech_from_north_sea_to_front_lines-10-dec-2026-185279-article/?rss=true",
+      "date": "2026-12-10T10:35:13+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Rovtech-Takes-Tech-from-North-Sea-to-Front-Lines-185279-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "China Oil Demand at Record Low following Iran War, Sinopec Says",
+      "lien": "https://www.rigzone.com/news/wire/china_oil_demand_at_record_low_following_iran_war_sinopec_says-10-dec-2026-185278-article/?rss=true",
+      "date": "2026-12-10T07:59:56+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/China-Oil-Demand-at-Record-Low-following-Iran-War-Sinopec-Says-185278-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
       "titre": "China Fires Up Molten Salt Storage at a Hebei Coal Plant",
       "lien": "https://oilprice.com/Energy/Energy-General/China-Fires-Up-Molten-Salt-Storage-at-a-Hebei-Coal-Plant.html",
       "date": "2026-12-09T22:00:00+00:00",
       "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-09_rueclhms5j.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Oil Steadies in Light Trading",
+      "lien": "https://www.rigzone.com/news/wire/oil_steadies_in_light_trading-09-dec-2026-185277-article/?rss=true",
+      "date": "2026-12-09T21:24:39+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Oil-Steadies-in-Light-Trading-185277-1200x628.png"
     },
     {
       "source": "OilPrice",
@@ -14950,13 +15153,6 @@
       "titre": "Corpus Christi LNG expansion makes facility the second-largest in the United States",
       "lien": "https://www.eia.gov/todayinenergy/detail.php?id=68144",
       "date": "2026-09-15T14:00:00+00:00",
-      "image": null
-    },
-    {
-      "source": "IFPEN",
-      "titre": "Participation d’IFPEN à ROG.e 2026",
-      "lien": "https://www.ifpenergiesnouvelles.fr/article/participation-difpen-roge-2026",
-      "date": "2026-09-11T12:49:32+00:00",
       "image": null
     },
     {

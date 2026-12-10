@@ -1,21 +1,7 @@
 {
-  "genere": "2026-12-09T19:53:06Z",
+  "genere": "2026-12-10T21:48:41Z",
   "verifie_le": "2026-12-09",
   "evenements": [
-    {
-      "quand": "2026-12-09T19:00:00Z",
-      "titre": "Fed (FOMC) : d\u00e9cision sur les taux et nouvelles projections",
-      "type": "banque_centrale",
-      "marches": [
-        "petrole",
-        "gaz"
-      ],
-      "importance": "moyenne",
-      "statut": "confirme",
-      "note": "R\u00e9union des 8 et 9 d\u00e9cembre, avec les projections \u00e9conomiques des membres.",
-      "source": "R\u00e9serve f\u00e9d\u00e9rale am\u00e9ricaine",
-      "lien": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
-    },
     {
       "quand": "2026-12-17T13:15:00Z",
       "titre": "BCE : d\u00e9cision sur les taux et projections macro\u00e9conomiques",
@@ -81,8 +67,8 @@
       "note": "Variation hebdomadaire des stocks, compar\u00e9e \u00e0 la moyenne des ann\u00e9es pass\u00e9es.",
       "lien": "https://ir.eia.gov/ngs/ngs.html",
       "prochaines": [
-        "2026-12-10T15:30:00Z",
-        "2026-12-17T15:30:00Z"
+        "2026-12-17T15:30:00Z",
+        "2026-12-24T15:30:00Z"
       ]
     },
     {
