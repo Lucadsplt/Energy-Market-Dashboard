@@ -114,12 +114,24 @@
             </article>
 
             <article class="projet">
-                <header><h3>Interroger une base de données en langage naturel</h3><span>2026 à 2027</span></header>
+                <header><h3>Plateforme de formation individualisée par l'IA</h3><span>2026 à 2027</span></header>
                 <p class="projet-role">Mémoire scientifique Data Science et IA (ICAM Toulouse), pour un client industriel</p>
+                <p>Une application web qui suit des apprenants en formation (notes, temps, profil) et construit un parcours adapté à chacun.</p>
+                <h4>Trois usages de l'IA</h4>
                 <ul>
-                    <li>Assistant qui traduit une question posée en français en requête sur la base de données (text-to-SQL) et s'appuie sur des documents pour répondre (RAG).</li>
+                    <li><b>Estimer les temps :</b> un modèle de machine learning prédit la durée de chaque contenu selon le profil de l'apprenant. Il peut être réentraîné par formation, et il est comparé à une réponse naïve pour vérifier qu'il apporte quelque chose.</li>
+                    <li><b>Répondre à partir des documents (RAG) :</b> recherche par le sens et par les mots exacts dans les supports de cours, cloisonnée par formation. Si l'information n'y est pas, l'assistant le dit.</li>
+                    <li><b>Aider à apprendre :</b> un modèle de langage rédige conseils, quiz, cartes mentales, flashcards et fiches de révision.</li>
                 </ul>
-                <p class="projet-outils">Python, LLM, RAG, SQL</p>
+                <h4>Une piste étudiée</h4>
+                <p>Nous avons étudié pour le client un assistant « text-to-SQL », qui permettrait d'interroger la base de données en langage naturel. Cette piste n'a finalement pas été mise en place.</p>
+                <h4>Fiabilité et données</h4>
+                <ul>
+                    <li>Plus de 1 800 tests automatiques, lancés à chaque envoi de code.</li>
+                    <li>Sans l'accord de l'apprenant, ses données ne sont pas envoyées à l'IA.</li>
+                    <li>Si l'IA est en panne, l'application reste utilisable.</li>
+                </ul>
+                <p class="projet-outils">React, Django, PostgreSQL, Docker, Python, gRPC, ChromaDB, scikit-learn, ONNX, API de modèle de langage</p>
             </article>
 
             <article class="projet">
