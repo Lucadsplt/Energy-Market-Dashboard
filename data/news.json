@@ -2,6 +2,27 @@
   "articles": [
     {
       "source": "OilPrice",
+      "titre": "Five Oil Stocks to Watch as the 2027 Glut Forecasts Pile Up",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/Five-Oil-Stocks-to-Watch-as-the-2027-Glut-Forecasts-Pile-Up.html",
+      "date": "2026-12-10T23:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-10_9ry8bvgcd5.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Can Macron's Nuclear Push Keep France Ahead of China?",
+      "lien": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Can-Macrons-Nuclear-Push-Keep-France-Ahead-of-China.html",
+      "date": "2026-12-10T22:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-10_uunepqwktm.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Oil Drifts in Thin Trading",
+      "lien": "https://www.rigzone.com/news/wire/oil_drifts_in_thin_trading-10-dec-2026-185288-article/?rss=true",
+      "date": "2026-12-10T21:09:54+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Oil-Drifts-in-Thin-Trading-185288-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
       "titre": "Higher Costs Could Derail The Next U.S. LNG Expansion Wave",
       "lien": "https://oilprice.com/Energy/Crude-Oil/Higher-Costs-Could-Derail-The-Next-US-LNG-Expansion-Wave.html",
       "date": "2026-12-10T21:00:00+00:00",
