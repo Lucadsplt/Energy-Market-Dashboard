@@ -3,14 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio · Luca Desplat</title>
+    <title>Luca Desplat, portfolio</title>
+    <meta name="description" content="Portfolio de Luca Desplat, élève ingénieur à l'ICAM Toulouse : expériences, projets et CV.">
     <link rel="icon" type="image/png" href="assets/luceo-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css?v=14">
+    <link rel="stylesheet" href="css/style.css?v=23">
+    <link rel="stylesheet" href="css/portfolio.css?v=1">
 </head>
-<body>
+<body class="portfolio">
     <header class="topbar">
         <div class="topbar-inner">
             <a href="index.html" class="logo-lien" aria-label="Accueil Luceo"><img src="assets/luceo-logo.png" alt="Luceo" class="logo-img"></a>
@@ -21,15 +23,155 @@
         </div>
     </header>
 
-    <div class="intro">
-        <div>
-            <p class="intro-sur">Portfolio</p>
-            <h1>Luca Desplat</h1>
-        </div>
-    </div>
+    <main class="folio">
+        <section class="folio-tete">
+            <img src="assets/portfolio/photo.png" alt="Photo de Luca Desplat" class="folio-photo">
+            <div>
+                <h1>Luca Desplat</h1>
+                <p class="folio-accroche">Élève ingénieur à l'ICAM Toulouse et apprenti chargé d'affaires chez Spiecapag (VINCI Construction), sur des projets pétrole, gaz et hydrogène. Compétences en data science et analyse quantitative.</p>
+                <p class="folio-liens">
+                    <a class="bouton principal" href="assets/portfolio/CV-Luca-Desplat.pdf" target="_blank" rel="noopener">Voir le CV (PDF)</a>
+                    <a class="bouton" href="mailto:luca.desplatpro@gmail.com">E-mail</a>
+                    <a class="bouton" href="https://www.linkedin.com/in/luca-desplat" target="_blank" rel="noopener">LinkedIn</a>
+                    <a class="bouton" href="https://github.com/Lucadsplt" target="_blank" rel="noopener">GitHub</a>
+                </p>
+            </div>
+        </section>
 
-    <main class="contenu">
-        <!-- Page à remplir -->
+        <nav class="folio-sommaire" aria-label="Sommaire">
+            <a href="#projets">Projets</a>
+            <a href="#experience">Expérience</a>
+            <a href="#formation">Formation</a>
+            <a href="#engagements">Engagements</a>
+        </nav>
+
+        <section id="projets" class="folio-bloc">
+            <h2>Projets</h2>
+
+            <article class="projet">
+                <header><h3>Luceo, tableau de bord des marchés de l'énergie</h3><span>2026</span></header>
+                <p class="projet-role">Projet personnel</p>
+                <p>Un site qui suit le pétrole, le gaz, le GNL et l'électricité à partir de données publiques (FRED, Yahoo Finance, ENTSO-E, CFTC, IMF PortWatch, positions AIS des navires), mises à jour automatiquement.</p>
+                <ul>
+                    <li>Analyses de séries temporelles : simulation Monte-Carlo, VaR et backtest, écarts de prix, saisonnalité.</li>
+                    <li>Huit règles de trading testées avec des garde-fous (retard d'exécution, coûts, correction pour tests multiples). Aucune n'a démontré de pouvoir de prévision, et le site le dit.</li>
+                    <li>Utilisé pour préparer des positions sur le CME Trading Simulator.</li>
+                </ul>
+                <p class="projet-outils">Python, JavaScript, Chart.js, Leaflet, GitHub Actions</p>
+                <p class="projet-liens"><a href="dashboard.html">Ouvrir le tableau de bord</a> <a href="https://github.com/Lucadsplt/Energy-Market-Dashboard" target="_blank" rel="noopener">Code source</a></p>
+            </article>
+
+            <article class="projet">
+                <header><h3>Génération de profilés et lecture automatique de plans</h3><span>2026 à 2027</span></header>
+                <p class="projet-role">Mémoire scientifique Data Science et IA (ICAM Toulouse), pour un client industriel</p>
+                <ul>
+                    <li>Application web qui génère les combinaisons possibles de profilés et dessine leurs plans au format DXF.</li>
+                    <li>Détection automatique des différentes zones d'un plan par vision par ordinateur, pour éviter de les repérer à la main.</li>
+                </ul>
+                <p class="projet-outils">React, Django, PostgreSQL, Docker, YOLO, RAG</p>
+            </article>
+
+            <article class="projet">
+                <header><h3>Interroger une base de données en langage naturel</h3><span>2026 à 2027</span></header>
+                <p class="projet-role">Mémoire scientifique Data Science et IA (ICAM Toulouse), pour un client industriel</p>
+                <ul>
+                    <li>Assistant qui traduit une question posée en français en requête sur la base de données (text-to-SQL) et s'appuie sur des documents pour répondre (RAG).</li>
+                </ul>
+                <p class="projet-outils">Python, LLM, RAG, SQL</p>
+            </article>
+
+            <article class="projet">
+                <header><h3>Jumeau numérique d'une aile de drone en composite</h3><span>2025 à 2026</span></header>
+                <p class="projet-role">Chef de projet d'une équipe de 5 étudiants (ICAM, 4<sup>e</sup> année)</p>
+                <ul>
+                    <li>Modélisation par éléments finis d'un stratifié carbone/époxy.</li>
+                    <li>Développement en Python d'un outil d'optimisation de l'empilement des plis, selon le critère de Tsai-Hill.</li>
+                </ul>
+                <p class="projet-outils">Patran, Nastran, Python</p>
+            </article>
+
+            <article class="projet">
+                <header><h3>4L Trophy</h3><span>2026</span></header>
+                <p class="projet-role">Raid humanitaire étudiant au Maroc</p>
+                <p>49<sup>e</sup> sur 900 équipages.</p>
+            </article>
+        </section>
+
+        <section id="experience" class="folio-bloc">
+            <h2>Expérience</h2>
+
+            <article class="projet">
+                <header><h3>Spiecapag, VINCI Construction</h3><span>09/2024 à 2027</span></header>
+                <p class="projet-role">Apprenti chargé d'affaires, France (grand déplacement)</p>
+                <h4>Électrocompresseur gaz, Storengy Étrez</h4>
+                <ul>
+                    <li>Suivi de la construction et coordination des travaux sur site.</li>
+                    <li>Suivi financier et management des équipes du projet.</li>
+                    <li>Participation aux négociations techniques avec Technip Energies, maître d'œuvre.</li>
+                    <li>Suivi du soudage des tuyauteries et contrôle de la conformité des travaux.</li>
+                </ul>
+                <h4>Raccordement d'une station gaz, NaTran Fos-sur-Mer</h4>
+                <ul>
+                    <li>Gestion technique, organisationnelle et financière, suivi de la construction et dossier de fin de marché.</li>
+                    <li>Chiffrage, supply chain et suivi d'avancement.</li>
+                </ul>
+                <h4>Centre d'essai hydrogène, NaTran Fos-sur-Mer</h4>
+                <ul>
+                    <li>Gestion technique, organisationnelle et financière, suivi de la construction et dossier de fin de marché.</li>
+                </ul>
+            </article>
+
+            <article class="projet">
+                <header><h3>Ahlstrom</h3><span>05/2025 à 07/2025</span></header>
+                <p class="projet-role">Stage ingénieur Data et Qualité, Écosse</p>
+                <ul>
+                    <li>Programme Python d'analyse des données de production et rapport d'analyse.</li>
+                    <li>Travail en anglais avec l'ensemble des équipes.</li>
+                </ul>
+            </article>
+
+            <article class="projet">
+                <header><h3>Dalkia (EDF)</h3><span>05/2023 à 07/2023</span></header>
+                <p class="projet-role">Stage assistant ingénieur, Toulouse</p>
+                <ul>
+                    <li>Étude technico-financière d'une récupération solaire pour l'eau chaude d'un centre aquatique et du remplacement de ses pompes.</li>
+                    <li>Assistance au responsable d'unité opérationnelle et au responsable d'exploitation.</li>
+                </ul>
+            </article>
+        </section>
+
+        <section id="formation" class="folio-bloc">
+            <h2>Formation et compétences</h2>
+            <article class="projet">
+                <header><h3>Diplôme d'ingénieur, ICAM Toulouse</h3><span>2022 à 2027</span></header>
+                <p class="projet-role">Prépa intégrée puis cycle ingénieur</p>
+                <p class="projet-outils">Python, SQL, VBA, Power BI, MATLAB, Patran/Nastran, Ansys Fluent, CATIA, supply chain</p>
+            </article>
+            <article class="projet">
+                <header><h3>Formations suivies en plus</h3></header>
+                <ul>
+                    <li><b>Duke University</b> : pétrole et gaz, opérations industrielles et marchés financiers.</li>
+                    <li><b>IFP School (MOOC)</b> : hydrogène, transport et stockage.</li>
+                    <li><b>WR Training</b> : logistique du pétrole brut et des produits pétroliers.</li>
+                    <li><b>Arder Energy</b> : vente, marketing et trading du GNL.</li>
+                </ul>
+            </article>
+        </section>
+
+        <section id="engagements" class="folio-bloc">
+            <h2>Engagements et intérêts</h2>
+            <article class="projet">
+                <ul>
+                    <li><b>Bureau des Élèves de l'ICAM</b> : responsable sponsoring et vie étudiante.</li>
+                    <li><b>Délégué de promotion</b> : représentant de la promotion auprès de l'école.</li>
+                    <li><b>Bénévolat</b> : Linkee et Restos du Cœur.</li>
+                    <li><b>Langues</b> : français, anglais (C1), allemand (B1).</li>
+                    <li><b>Intérêts</b> : rugby, vélo de route, géopolitique, automobile.</li>
+                </ul>
+            </article>
+        </section>
     </main>
+
+    <footer class="pied">Luca Desplat, Toulouse</footer>
 </body>
 </html>

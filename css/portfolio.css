@@ -1,0 +1,39 @@
+/* ===== Page Portfolio ===== */
+body.portfolio { scroll-behavior: smooth; }
+.folio { max-width: 860px; margin: 0 auto; padding: 36px 20px 48px; }
+
+.folio-tete { display: flex; gap: 28px; align-items: flex-start; }
+.folio-photo { width: 132px; height: auto; border-radius: 6px; flex: none; }
+.folio-tete h1 { margin: 0 0 8px; font-family: "Fraunces", Georgia, serif; font-size: 40px; font-weight: 600; line-height: 1.1; }
+.folio-accroche { margin: 0 0 16px; max-width: 58ch; font-size: 16px; line-height: 1.6; color: var(--texte-doux); }
+.folio-liens { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; }
+.bouton { padding: 8px 14px; border: 1px solid var(--bordure); border-radius: 4px; background: #fff; color: var(--texte); font-size: 13px; font-weight: 500; text-decoration: none; }
+.bouton:hover { border-color: var(--texte); }
+.bouton.principal { background: var(--texte); border-color: var(--texte); color: #fff; }
+
+.folio-sommaire { display: flex; flex-wrap: wrap; gap: 20px; margin: 32px 0 0; padding: 12px 0; border-top: 1px solid var(--bordure); border-bottom: 1px solid var(--bordure); }
+.folio-sommaire a { color: var(--texte); font-size: 14px; text-decoration: none; }
+.folio-sommaire a:hover { text-decoration: underline; }
+
+.folio-bloc { margin-top: 40px; scroll-margin-top: 80px; }
+.folio-bloc > h2 { margin: 0 0 4px; font-family: "Fraunces", Georgia, serif; font-size: 24px; font-weight: 600; }
+.projet { padding: 20px 0; border-bottom: 1px solid var(--bordure); }
+.projet:last-child { border-bottom: 0; }
+.projet header { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+.projet h3 { margin: 0; font-size: 17px; font-weight: 600; }
+.projet header span { flex: none; font-size: 13px; color: var(--texte-doux); }
+.projet h4 { margin: 14px 0 0; font-size: 14px; font-weight: 600; }
+.projet p, .projet li { font-size: 14.5px; line-height: 1.65; }
+.projet p { margin: 8px 0 0; }
+.projet ul { margin: 8px 0 0; padding-left: 18px; }
+.projet .projet-role { margin-top: 2px; color: var(--texte-doux); font-size: 13px; }
+.projet .projet-outils { font-size: 13px; color: var(--texte-doux); }
+.projet-liens a { margin-right: 16px; color: var(--texte); font-weight: 500; }
+
+@media (max-width: 620px) {
+    .folio { padding: 22px 16px 36px; }
+    .folio-tete { flex-direction: column; gap: 16px; }
+    .folio-photo { width: 96px; }
+    .folio-tete h1 { font-size: 30px; }
+    .projet header { flex-direction: column; gap: 2px; }
+}
