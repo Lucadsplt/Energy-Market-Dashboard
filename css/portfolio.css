@@ -58,3 +58,18 @@ body.portfolio { scroll-behavior: smooth; }
 .galerie img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 4px; border: 1px solid var(--bordure); }
 .galerie figcaption { margin-top: 4px; font-size: 12px; color: var(--texte-doux); }
 @media (max-width: 620px) { .galerie { grid-template-columns: 1fr 1fr; } }
+
+/* schemas en etapes */
+.projet ol.flux { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; margin: 10px 0 4px; padding: 0; list-style: none; counter-reset: etape; }
+.projet ol.flux li { counter-increment: etape; padding: 10px 12px; border: 1px solid var(--bordure); border-top: 3px solid var(--texte); border-radius: 4px; background: #fff; font-size: 13px; line-height: 1.4; }
+.flux li b { display: block; margin-bottom: 2px; }
+.flux li b::before { content: counter(etape) ". "; }
+.flux li span { color: var(--texte-doux); }
+.cloison { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 10px; }
+.cloison > div { padding: 12px 14px; border: 1px solid var(--bordure); border-radius: 4px; background: #fff; }
+.projet .cloison p { margin: 8px 0 0; font-size: 13px; }
+.projet .cloison .cloison-titre { margin: 0; font-weight: 600; }
+.projet .cloison .oui, .projet .cloison .non { padding: 5px 10px; border-radius: 3px; font-weight: 600; }
+.projet .cloison .oui { background: #e3f1e9; color: #1a7f4b; }
+.projet .cloison .non { background: #eceeec; color: #5f6a64; }
+@media (max-width: 620px) { .cloison { grid-template-columns: 1fr; } }

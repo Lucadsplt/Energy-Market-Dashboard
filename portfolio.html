@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css?v=23">
-    <link rel="stylesheet" href="css/portfolio.css?v=3">
+    <link rel="stylesheet" href="css/portfolio.css?v=4">
 </head>
 <body class="portfolio">
     <header class="topbar">
@@ -107,6 +107,18 @@
                 <header><h3>Profilés aluminium : génération et correction automatique de plans</h3><span>2026 à 2027</span></header>
                 <p class="projet-role">Mémoire scientifique Data Science et IA (ICAM Toulouse), pour un client industriel, en binôme</p>
                 <p>Le projet a deux volets : générer les combinaisons possibles de profilés avec leurs plans, puis repérer et corriger automatiquement les erreurs de dessin sur des plans DXF de menuiserie aluminium.</p>
+                <h4>La chaîne complète visée</h4>
+                <ol class="flux">
+                    <li><b>Combiner</b><span>les profilés possibles (dormant, ouvrant…)</span></li>
+                    <li><b>Dessiner</b><span>la coupe de chaque combinaison en DXF</span></li>
+                    <li><b>Corriger</b><span>les erreurs de dessin avec l'IA</span></li>
+                    <li><b>Calculer</b><span>la performance thermique (coefficient Uf)</span></li>
+                </ol>
+                <h4>Génération des combinaisons</h4>
+                <ul>
+                    <li>Une fonction de combinaison a été créée dans le logiciel de configuration du client et fonctionne via son API.</li>
+                    <li>Les plans DXF sont générés par cette même API. La prise en compte du dormant est en cours.</li>
+                </ul>
                 <h4>La chaîne de correction</h4>
                 <ul>
                     <li><b>Préparer le plan :</b> nettoyage du fichier DXF et simplification des vitrages.</li>
@@ -114,6 +126,10 @@
                     <li><b>Proposer une correction :</b> un modèle vision-langage exécuté en local corrige la zone, guidé par une fiche propre à chaque type d'erreur et par des repères calculés sur la géométrie.</li>
                     <li><b>Vérifier :</b> un contrôle géométrique accepte ou refuse la correction. L'IA propose, le code décide.</li>
                 </ul>
+                <div class="figures">
+                    <figure><img src="assets/portfolio/plan-detection.png" alt="Détail d'un plan avec une erreur entourée par le modèle de détection" loading="lazy"><figcaption>Erreur repérée par le modèle : un double trait.</figcaption></figure>
+                    <figure><img src="assets/portfolio/plan-corrige.png" alt="Le même détail après correction, avec un trait simple" loading="lazy"><figcaption>Après correction : un seul trait.</figcaption></figure>
+                </div>
                 <h4>Où en est le projet</h4>
                 <ul>
                     <li>Deux types d'erreurs sont corrigés de façon fiable sur les plans de test, d'autres restent à fiabiliser ou à construire.</li>
@@ -125,14 +141,33 @@
 
             <article class="projet">
                 <header><h3>Plateforme de formation individualisée par l'IA</h3><span>2026 à 2027</span></header>
-                <p class="projet-role">Mémoire scientifique Data Science et IA (ICAM Toulouse), pour un client industriel</p>
+                <p class="projet-role">Mémoire scientifique Data Science et IA (ICAM Toulouse), pour un client industriel. Équipe de 4 ; mon rôle : DevOps et IA / machine learning</p>
                 <p>Une application web qui suit des apprenants en formation (notes, temps, profil) et construit un parcours adapté à chacun.</p>
+                <p>Le cahier des charges compte 61 fonctions. Chacune a son protocole de test, puis une validation par le client.</p>
+                <h4>Un modèle de prédiction par formation</h4>
+                <ol class="flux">
+                    <li><b>Anciens apprenants</b><span>fichier d'entraînement</span></li>
+                    <li><b>Lot</b><span>ceux qui ont atteint la cible</span></li>
+                    <li><b>Qualité des données</b><span>feu vert, orange ou rouge</span></li>
+                    <li><b>Modèle ONNX</b><span>un par formation, avec verdict de qualité</span></li>
+                    <li><b>Temps proposés</b><span>avec fiabilité et intervalle</span></li>
+                    <li><b>Réapprentissage</b><span>quand un nouveau lot est plein</span></li>
+                </ol>
+                <p class="projet-outils">L'utilisateur garde la décision. Sans historique, l'application part de temps standards.</p>
                 <h4>Trois usages de l'IA</h4>
                 <ul>
                     <li><b>Estimer les temps :</b> un modèle de machine learning prédit la durée de chaque contenu selon le profil de l'apprenant. Il peut être réentraîné par formation, et il est comparé à une réponse naïve pour vérifier qu'il apporte quelque chose.</li>
                     <li><b>Répondre à partir des documents (RAG) :</b> recherche par le sens et par les mots exacts dans les supports de cours, cloisonnée par formation. Si l'information n'y est pas, l'assistant le dit.</li>
                     <li><b>Aider à apprendre :</b> un modèle de langage rédige conseils, quiz, cartes mentales, flashcards et fiches de révision.</li>
                 </ul>
+                <h4>Un assistant qui ne mélange pas les formations</h4>
+                <div class="cloison">
+                    <div><p class="cloison-titre">Formation Ajusteur</p><p>Couple de serrage de la vis V12 ?</p><p class="oui">47 N.m</p><p>Pression d'essai du joint J9 ?</p><p class="non">Information introuvable</p></div>
+                    <div><p class="cloison-titre">Formation Étancheur</p><p>Pression d'essai du joint J9 ?</p><p class="oui">3,5 bars</p><p>Couple de serrage de la vis V12 ?</p><p class="non">Information introuvable</p></div>
+                </div>
+                <p class="projet-outils">Exemple de test : chaque assistant répond avec les documents de sa formation seulement.</p>
+                <h4>Difficulté rencontrée</h4>
+                <p>Le fonctionnement du modèle par formation restait à définir. Nous avons proposé des schémas au client et avancé sur d'autres fonctions en attendant. Le modèle est codé ; il lui faut maintenant des données réelles.</p>
                 <h4>Une piste étudiée</h4>
                 <p>Nous avons étudié pour le client un assistant « text-to-SQL », qui permettrait d'interroger la base de données en langage naturel. Cette piste n'a finalement pas été mise en place.</p>
                 <h4>Fiabilité et données</h4>
