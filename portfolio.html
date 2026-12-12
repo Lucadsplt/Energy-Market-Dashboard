@@ -104,13 +104,23 @@
             </article>
 
             <article class="projet">
-                <header><h3>Génération de profilés et lecture automatique de plans</h3><span>2026 à 2027</span></header>
-                <p class="projet-role">Mémoire scientifique Data Science et IA (ICAM Toulouse), pour un client industriel</p>
+                <header><h3>Profilés aluminium : génération et correction automatique de plans</h3><span>2026 à 2027</span></header>
+                <p class="projet-role">Mémoire scientifique Data Science et IA (ICAM Toulouse), pour un client industriel, en binôme</p>
+                <p>Le projet a deux volets : générer les combinaisons possibles de profilés avec leurs plans, puis repérer et corriger automatiquement les erreurs de dessin sur des plans DXF de menuiserie aluminium.</p>
+                <h4>La chaîne de correction</h4>
                 <ul>
-                    <li>Application web qui génère les combinaisons possibles de profilés et dessine leurs plans au format DXF.</li>
-                    <li>Détection automatique des différentes zones d'un plan par vision par ordinateur, pour éviter de les repérer à la main.</li>
+                    <li><b>Préparer le plan :</b> nettoyage du fichier DXF et simplification des vitrages.</li>
+                    <li><b>Repérer les erreurs :</b> un modèle de vision (YOLO) entoure les zones fautives, et l'utilisateur peut en tracer une à la main s'il en manque.</li>
+                    <li><b>Proposer une correction :</b> un modèle vision-langage exécuté en local corrige la zone, guidé par une fiche propre à chaque type d'erreur et par des repères calculés sur la géométrie.</li>
+                    <li><b>Vérifier :</b> un contrôle géométrique accepte ou refuse la correction. L'IA propose, le code décide.</li>
                 </ul>
-                <p class="projet-outils">React, Django, PostgreSQL, Docker, YOLO, RAG</p>
+                <h4>Où en est le projet</h4>
+                <ul>
+                    <li>Deux types d'erreurs sont corrigés de façon fiable sur les plans de test, d'autres restent à fiabiliser ou à construire.</li>
+                    <li>Une interface web permet d'importer un plan, de lancer la détection et de suivre les corrections une par une.</li>
+                    <li>Difficulté principale : le modèle ne donne pas deux fois la même réponse. Il a fallu lui fournir des repères exacts et réduire ce qu'il a à recopier.</li>
+                </ul>
+                <p class="projet-outils">Python, Django, YOLO, modèle vision-langage, RAG, Next.js, React, Docker</p>
             </article>
 
             <article class="projet">
