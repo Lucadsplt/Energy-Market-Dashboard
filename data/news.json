@@ -2,6 +2,13 @@
   "articles": [
     {
       "source": "OilPrice",
+      "titre": "The Harsh Economics Behind Venezuela’s Oil Comeback",
+      "lien": "https://oilprice.com/Energy/Energy-General/The-Harsh-Economics-Behind-Venezuelas-Oil-Comeback.html",
+      "date": "2026-12-11T23:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-11_m29lycxrxc.jpg"
+    },
+    {
+      "source": "OilPrice",
       "titre": "Will America's New Permitting Law Actually Lower Your Power Bill?",
       "lien": "https://oilprice.com/Energy/Energy-General/Will-Americas-New-Permitting-Law-Actually-Lower-Your-Power-Bill.html",
       "date": "2026-12-11T22:00:00+00:00",
