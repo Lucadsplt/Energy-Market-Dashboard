@@ -75,3 +75,18 @@ body.portfolio { scroll-behavior: smooth; }
 @media (max-width: 620px) { .cloison { grid-template-columns: 1fr; } }
 
 .preuve { margin-left: 6px; color: var(--texte); font-size: 13px; white-space: nowrap; }
+
+/* projets repliables : nom, annee et role, detail au clic */
+.projets-aide { margin: 0 0 4px; font-size: 13px; color: var(--texte-doux); }
+.projet.repliable { padding: 0; }
+.repliable summary { display: grid; grid-template-columns: 16px 1fr auto; column-gap: 12px; align-items: baseline; padding: 16px 0; cursor: pointer; list-style: none; }
+.repliable summary::-webkit-details-marker { display: none; }
+.repliable summary::before { content: ""; grid-row: 1; width: 7px; height: 7px; border-right: 2px solid var(--texte); border-bottom: 2px solid var(--texte); transform: rotate(-45deg); transition: transform .15s; align-self: center; }
+.repliable details[open] > summary::before { transform: rotate(45deg); }
+.repliable summary h3 { grid-column: 2; }
+.repliable .projet-an { grid-column: 3; font-size: 13px; color: var(--texte-doux); }
+.repliable summary .projet-role { grid-column: 2 / -1; margin-top: 2px; line-height: 1.5; }
+.repliable summary:hover h3 { text-decoration: underline; }
+.repliable summary:focus-visible { outline: 2px solid var(--texte); outline-offset: 2px; }
+.projet-detail { padding: 0 0 20px 28px; }
+@media (max-width: 620px) { .projet-detail { padding-left: 0; } }
