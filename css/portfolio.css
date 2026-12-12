@@ -44,3 +44,17 @@ body.portfolio { scroll-behavior: smooth; }
 .figures img { display: block; width: 100%; height: auto; border: 1px solid var(--bordure); border-radius: 4px; background: #fff; }
 .figures figcaption { margin-top: 6px; font-size: 12.5px; line-height: 1.45; color: var(--texte-doux); }
 @media (max-width: 620px) { .figures { grid-template-columns: 1fr; } }
+
+/* petits onglets sans JavaScript : deux boutons radio */
+.onglets { margin-top: 12px; }
+.onglets input { position: absolute; opacity: 0; pointer-events: none; }
+.onglets label { display: inline-block; margin-right: 18px; padding: 6px 0; border-bottom: 2px solid transparent; font-size: 14px; color: var(--texte-doux); cursor: pointer; }
+.onglets input:checked + label { border-bottom-color: var(--texte); color: var(--texte); font-weight: 600; }
+.onglets input:focus-visible + label { outline: 2px solid var(--texte); outline-offset: 2px; }
+.volet-projet, .volet-photos { display: none; border-top: 1px solid var(--bordure); }
+#trophy-projet:checked ~ .volet-projet, #trophy-photos:checked ~ .volet-photos { display: block; }
+.galerie { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 14px; }
+.galerie figure { margin: 0; }
+.galerie img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 4px; border: 1px solid var(--bordure); }
+.galerie figcaption { margin-top: 4px; font-size: 12px; color: var(--texte-doux); }
+@media (max-width: 620px) { .galerie { grid-template-columns: 1fr 1fr; } }
