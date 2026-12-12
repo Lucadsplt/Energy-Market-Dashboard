@@ -73,3 +73,5 @@ body.portfolio { scroll-behavior: smooth; }
 .projet .cloison .oui { background: #e3f1e9; color: #1a7f4b; }
 .projet .cloison .non { background: #eceeec; color: #5f6a64; }
 @media (max-width: 620px) { .cloison { grid-template-columns: 1fr; } }
+
+.preuve { margin-left: 6px; color: var(--texte); font-size: 13px; white-space: nowrap; }
