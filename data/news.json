@@ -2,6 +2,34 @@
   "articles": [
     {
       "source": "OilPrice",
+      "titre": "China and Europe Lead a Global Push for Electrification",
+      "lien": "https://oilprice.com/Energy/Energy-General/China-and-Europe-Lead-a-Global-Push-for-Electrification.html",
+      "date": "2026-12-12T20:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-11_2typdh0wus.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "64% of Britons Say New Data Centers Would Hurt the Environment",
+      "lien": "https://oilprice.com/Energy/Energy-General/64-of-Britons-Say-New-Data-Centers-Would-Hurt-the-Environment.html",
+      "date": "2026-12-12T18:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-11_tqudvzazsh.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Spain’s Shift to the Right Could Transform Its Energy Future",
+      "lien": "https://oilprice.com/Energy/Energy-General/Spains-Shift-to-the-Right-Could-Transform-Its-Energy-Future.html",
+      "date": "2026-12-12T16:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-11_jfvgxkhmrk.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "IEA Sees Russian Refining at Decades Low",
+      "lien": "https://www.rigzone.com/news/wire/iea_sees_russian_refining_at_decades_low-12-dec-2026-185295-article/?rss=true",
+      "date": "2026-12-12T12:00:00+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/IEA-Sees-Russian-Refining-at-Decades-Low-185295-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
       "titre": "The Harsh Economics Behind Venezuela’s Oil Comeback",
       "lien": "https://oilprice.com/Energy/Energy-General/The-Harsh-Economics-Behind-Venezuelas-Oil-Comeback.html",
       "date": "2026-12-11T23:00:00+00:00",
