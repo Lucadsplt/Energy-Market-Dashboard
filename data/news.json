@@ -2,6 +2,34 @@
   "articles": [
     {
       "source": "OilPrice",
+      "titre": "Britain’s Energy Storage Push Risks Deepening Dependence on China",
+      "lien": "https://oilprice.com/Energy/Energy-General/Britains-Energy-Storage-Push-Risks-Deepening-Dependence-on-China.html",
+      "date": "2026-12-13T20:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-11_xup0ruijnl.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Germany’s Renewable Energy Boom Enters a Critical New Phase",
+      "lien": "https://oilprice.com/Energy/Energy-General/Germanys-Renewable-Energy-Boom-Enters-a-Critical-New-Phase.html",
+      "date": "2026-12-13T16:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-11_j6durhbcxv.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Hawaiian Electric Gets Up To $3B DOE Infrastructure Loan",
+      "lien": "https://www.rigzone.com/news/hawaiian_electric_gets_up_to_3b_doe_infrastructure_loan-13-dec-2026-185294-article/?rss=true",
+      "date": "2026-12-13T11:00:00+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Hawaiian-Electric-Gets-Up-To-3B-DOE-Infrastructure-Loan-185294-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Airlines Face 18% Higher Fuel Spending as Cheap Hedges Expire",
+      "lien": "https://oilprice.com/Energy/Energy-General/Airlines-Face-18-Higher-Fuel-Spending-as-Cheap-Hedges-Expire.html",
+      "date": "2026-12-13T00:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-11_lxpykiim98.jpg"
+    },
+    {
+      "source": "OilPrice",
       "titre": "China and Europe Lead a Global Push for Electrification",
       "lien": "https://oilprice.com/Energy/Energy-General/China-and-Europe-Lead-a-Global-Push-for-Electrification.html",
       "date": "2026-12-12T20:00:00+00:00",
