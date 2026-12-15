@@ -2,6 +2,230 @@
   "articles": [
     {
       "source": "OilPrice",
+      "titre": "Trinidad Is Feeding Its LNG Plant and Starving Its Chemical Industry",
+      "lien": "https://oilprice.com/Energy/Natural-Gas/Trinidad-Is-Feeding-Its-LNG-Plant-and-Starving-Its-Chemical-Industry.html",
+      "date": "2026-12-15T00:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-14_bopfwuyjq8.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "China’s Shale Oil Bet Pays Off",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/Chinas-Shale-Oil-Bet-Pays-Off.html",
+      "date": "2026-12-14T23:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-14_qcolkxsitj.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "5 Energy Stocks to Watch as Holiday Trading Thins and Gulf Risks Linger",
+      "lien": "https://oilprice.com/Energy/Energy-General/5-Energy-Stocks-to-Watch-as-Holiday-Trading-Thins-and-Gulf-Risks-Linger.html",
+      "date": "2026-12-14T22:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-14_yux8sjzvig.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Oil Rises as Supply Risks Cloud Surplus Outlook",
+      "lien": "https://www.rigzone.com/news/wire/oil_rises_as_supply_risks_cloud_surplus_outlook-14-dec-2026-185311-article/?rss=true",
+      "date": "2026-12-14T21:04:42+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Oil-Rises-as-Supply-Risks-Cloud-Surplus-Outlook-185311-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Who Owns Serica, the £2.8 Billon Buyer of BP’s North Sea Business?",
+      "lien": "https://oilprice.com/Energy/Energy-General/Who-Owns-Serica-the-28-Billon-Buyer-of-BPs-North-Sea-Business.html",
+      "date": "2026-12-14T21:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-14_y6w5h8fdsr.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "China Shale Oil Production to Top 10MM Tons 'Soon', CCTV Says",
+      "lien": "https://www.rigzone.com/news/wire/china_shale_oil_production_to_top_10mm_tons_soon_cctv_says-14-dec-2026-185306-article/?rss=true",
+      "date": "2026-12-14T20:00:00+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/China-Shale-Oil-Production-to-Top-10MM-Tons-Soon-CCTV-Says-185306-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Iraq’s Kirkuk-Ceyhan Pipeline Faces Fresh Disruption",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/Iraqs-Kirkuk-Ceyhan-Pipeline-Faces-Fresh-Disruption.html",
+      "date": "2026-12-14T19:29:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-14_z2exnymouh.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "bp, SOCAR reach agreements for US gas production",
+      "lien": "https://www.ogj.com/drilling-production/news/55424963/bp-socar-reach-agreements-for-us-gas-production",
+      "date": "2026-12-14T19:25:52+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Dr. Copper Is Flashing a Global Recession Warning",
+      "lien": "https://oilprice.com/Metals/Commodities/Dr-Copper-Is-Flashing-a-Global-Recession-Warning.html",
+      "date": "2026-12-14T19:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-14_flvrtuc4ia.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Trump Wants China to Refine American Oil",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Trump-Wants-China-to-Refine-American-Oil.html",
+      "date": "2026-12-14T18:54:43+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-14_9zqtqufxgu.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Serica Energy to acquire bp North Sea business for up to $3.6 billion",
+      "lien": "https://www.ogj.com/general-interest/companies/news/55424867/serica-energy-to-acquire-bp-north-sea-business-for-up-to-36-billion",
+      "date": "2026-12-14T18:35:21+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/12/6b20107939b1c11a0a01a91c-bp.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Has the U.S. Really Stopped Iranian Oil, Or Is It Just Repeating 2018?",
+      "lien": "https://oilprice.com/Energy/Energy-General/Has-the-US-Really-Stopped-Iranian-Oil-Or-Is-It-Just-Repeating-2018.html",
+      "date": "2026-12-14T18:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-14_inhrrfxuqd.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "India’s Midwest Energy to Boost Domestic Rare Earth Output",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Midwest-Energy-to-Boost-Domestic-Rare-Earth-Output.html",
+      "date": "2026-12-14T17:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-14_j9onoptcmq.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Perenco to acquire TotalEnergies’ interest in Yanga-Sendji fields",
+      "lien": "https://www.ogj.com/general-interest/companies/news/55424901/perenco-to-acquire-totalenergies-interest-in-yanga-sendji-fields",
+      "date": "2026-12-14T17:23:23+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Oil markets face fragile surplus in 2027 amid persistent Gulf supply risks",
+      "lien": "https://www.ogj.com/general-interest/economics-markets/news/55424884/oil-markets-face-fragile-surplus-in-2027-amid-persistent-gulf-supply-risks",
+      "date": "2026-12-14T17:18:21+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/12/6b20153e3e5d0b0e2b1e36d0-webinar_image.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "UK Fuel Retailers Under Fire Over Wartime Pump Prices",
+      "lien": "https://oilprice.com/Energy/Energy-General/UK-Fuel-Retailers-Under-Fire-Over-Wartime-Pump-Prices.html",
+      "date": "2026-12-14T17:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-14_wrljudqjsx.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Phillips 66 boosts 2027 spending for pipeline, refining works",
+      "lien": "https://www.ogj.com/general-interest/companies/news/55424891/phillips-66-boosts-2027-spending-for-pipeline-refining-works",
+      "date": "2026-12-14T16:40:45+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/12/6b2017a264c606c63c873f08-phillips_66_co.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "UK Says Russia Targeted Its Energy Sector in Cyber Attack in June",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/UK-Says-Russia-Targeted-Its-Energy-Sector-in-Cyber-Attack-in-June.html",
+      "date": "2026-12-14T16:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-14_lecbjim73v.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Baker Hughes to Sell Subsea Business to Expro for $3.5B, Retain 47 Pct",
+      "lien": "https://www.rigzone.com/news/baker_hughes_to_sell_subsea_business_to_expro_for_35b_retain_47_pct-14-dec-2026-185310-article/?rss=true",
+      "date": "2026-12-14T16:07:33+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Baker-Hughes-to-Sell-Subsea-Business-to-Expro-for-35B-Retain-47-Pct-185310-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "OECD Oil Stocks Keep Draining as US Emergency Reserve Falls",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/OECD-Oil-Stocks-Keep-Draining-as-US-Emergency-Reserve-Falls.html",
+      "date": "2026-12-14T16:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-14_wlmgofkac9.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Kazakhstan's gas surplus depends on whose books you read",
+      "lien": "https://www.ogj.com/members/article/55423184/kazakhstans-gas-surplus-depends-on-whose-books-you-read",
+      "date": "2026-12-14T15:57:49+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/12/6b1fe2d5ec832303706c8773-261214kazakhstan158332548__bogdan_zhorov_dreamstim.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "QatarEnergy Cuts India's Biggest LNG Contract by a Third for 2027",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/QatarEnergy-Cuts-Indias-Biggest-LNG-Contract-by-a-Third-for-2027.html",
+      "date": "2026-12-14T15:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-14_kfiax41jrf.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Kistos Completes Acquisition of 30 Percent Abbey-Baker Gas Stake",
+      "lien": "https://www.rigzone.com/news/kistos_completes_acquisition_of_30_percent_abbeybaker_gas_stake-14-dec-2026-185309-article/?rss=true",
+      "date": "2026-12-14T15:28:42+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Kistos-Completes-Acquisition-of-30-Percent-AbbeyBaker-Gas-Stake-185309-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "North America Adds Rigs Again",
+      "lien": "https://www.rigzone.com/news/north_america_adds_rigs_again-14-dec-2026-185308-article/?rss=true",
+      "date": "2026-12-14T15:23:20+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/North-America-Adds-Rigs-Again-185308-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Colombia, Venezuela to Revive Idle Gas Deal",
+      "lien": "https://www.rigzone.com/news/wire/colombia_venezuela_to_revive_idle_gas_deal-14-dec-2026-185307-article/?rss=true",
+      "date": "2026-12-14T15:19:16+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Colombia-Venezuela-to-Revive-Idle-Gas-Deal-185307-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Four Key Talking Points for Trump and Xi at the G20",
+      "lien": "https://oilprice.com/Geopolitics/Asia/Four-Key-Talking-Points-for-Trump-and-Xi-at-the-G20.html",
+      "date": "2026-12-14T15:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-13_b2a4elpurt.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Indian Solar Industry Wants Imports Extended To Avoid Shortage",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Indian-Solar-Industry-Wants-Imports-Extended-To-Avoid-Shortage.html",
+      "date": "2026-12-14T14:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-14_gegetwcdp5.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Ithaca Picks Former Eni Executive to Lead Next Phase of Expansion",
+      "lien": "https://www.rigzone.com/news/ithaca_picks_former_eni_executive_to_lead_next_phase_of_expansion-14-dec-2026-185305-article/?rss=true",
+      "date": "2026-12-14T13:51:49+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Ithaca-Picks-Former-Eni-Executive-to-Lead-Next-Phase-of-Expansion-185305-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "USA Oil, Gas Workforce Hits Fresh 2026 Low",
+      "lien": "https://www.rigzone.com/news/usa_oil_gas_workforce_hits_fresh_2026_low-14-dec-2026-185304-article/?rss=true",
+      "date": "2026-12-14T12:54:05+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/USA-Oil-Gas-Workforce-Hits-Fresh-2026-Low-185304-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "BP Agrees North Sea Sale to Serica, US Gas Partnership with SOCAR",
+      "lien": "https://www.rigzone.com/news/bp_agrees_north_sea_sale_to_serica_us_gas_partnership_with_socar-14-dec-2026-185302-article/?rss=true",
+      "date": "2026-12-14T10:33:10+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/BP-Agrees-North-Sea-Sale-to-Serica-US-Gas-Partnership-with-SOCAR-185302-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Analyst Looks Beyond Headline Crude Prices",
+      "lien": "https://www.rigzone.com/news/analyst_looks_beyond_headline_crude_prices-14-dec-2026-185303-article/?rss=true",
+      "date": "2026-12-14T10:29:44+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Analyst-Looks-Beyond-Headline-Crude-Prices-185303-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Iraq to Remain with OPEC",
+      "lien": "https://www.rigzone.com/news/wire/iraq_to_remain_with_opec-14-dec-2026-185301-article/?rss=true",
+      "date": "2026-12-14T08:10:06+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Iraq-to-Remain-with-OPEC-185301-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
       "titre": "Britain’s Energy Storage Push Risks Deepening Dependence on China",
       "lien": "https://oilprice.com/Energy/Energy-General/Britains-Energy-Storage-Push-Risks-Deepening-Dependence-on-China.html",
       "date": "2026-12-13T20:00:00+00:00",
@@ -15427,13 +15651,6 @@
       "lien": "https://www.ogj.com/general-interest/companies/news/55405540/posco-international-to-acquire-chords-marcellus-gas-assets-for-550-million",
       "date": "2026-09-16T16:31:26+00:00",
       "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/09/6aaac6f32a1a98549d55a3c8-chord_pennsylvania.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
-    },
-    {
-      "source": "EIA",
-      "titre": "Corpus Christi LNG expansion makes facility the second-largest in the United States",
-      "lien": "https://www.eia.gov/todayinenergy/detail.php?id=68144",
-      "date": "2026-09-15T14:00:00+00:00",
-      "image": null
     },
     {
       "source": "EIA",
