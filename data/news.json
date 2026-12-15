@@ -2,6 +2,13 @@
   "articles": [
     {
       "source": "OilPrice",
+      "titre": "China’s Oil Demand Has Peaked, but Its Crude Imports Haven’t",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/Chinas-Oil-Demand-Has-Peaked-but-Its-Crude-Imports-Havent.html",
+      "date": "2026-12-15T01:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-14_ab76sqnagd.jpg"
+    },
+    {
+      "source": "OilPrice",
       "titre": "Trinidad Is Feeding Its LNG Plant and Starving Its Chemical Industry",
       "lien": "https://oilprice.com/Energy/Natural-Gas/Trinidad-Is-Feeding-Its-LNG-Plant-and-Starving-Its-Chemical-Industry.html",
       "date": "2026-12-15T00:00:00+00:00",
