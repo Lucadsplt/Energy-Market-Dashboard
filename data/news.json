@@ -2,6 +2,34 @@
   "articles": [
     {
       "source": "OilPrice",
+      "titre": "Dallas Fed: America's Oil Patch Is No Longer Chasing Higher Prices",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/Americas-Oil-Patch-Is-No-Longer-Chasing-Higher-Prices.html",
+      "date": "2026-12-16T17:35:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-16_xcsw1siq9n.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Iron Ore Hits a Four-Year Low With a Bigger Surplus Coming in 2027",
+      "lien": "https://oilprice.com/Metals/Commodities/Iron-Ore-Hits-a-Four-Year-Low-With-a-Bigger-Surplus-Coming-in-2027.html",
+      "date": "2026-12-16T17:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-16_f4znaev1gc.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Argentina's Shale Boom Leaves Its Refineries Short of Heavy Crude",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Argentinas-Shale-Boom-Leaves-Its-Refineries-Short-of-Heavy-Crude.html",
+      "date": "2026-12-16T17:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-16_nfu09byodf.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "G20 Summit Exposes Deep Divisions Between Trump and Europe Over Russia",
+      "lien": "https://oilprice.com/Geopolitics/Europe/G20-Summit-Exposes-Deep-Divisions-Between-Trump-and-Europe-Over-Russia.html",
+      "date": "2026-12-16T17:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-15_qb5ezdhk7b.jpg"
+    },
+    {
+      "source": "OilPrice",
       "titre": "Canadian Oil and Gas M&A Hits Highest Level Since 2014",
       "lien": "https://oilprice.com/Latest-Energy-News/World-News/Canadian-Oil-and-Gas-MA-Hits-Highest-Level-Since-2014.html",
       "date": "2026-12-16T16:30:00+00:00",
@@ -22,11 +50,25 @@
       "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-16_f4pybh82sw.jpg"
     },
     {
+      "source": "Rigzone",
+      "titre": "Tanzania Gas Venture Inks Deal to Supply Mini-LNG Plant",
+      "lien": "https://www.rigzone.com/news/tanzania_gas_venture_inks_deal_to_supply_minilng_plant-16-dec-2026-185331-article/?rss=true",
+      "date": "2026-12-16T15:24:31+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Tanzania-Gas-Venture-Inks-Deal-to-Supply-MiniLNG-Plant-185331-1200x628.png"
+    },
+    {
       "source": "Oil & Gas Journal",
       "titre": "OGJ Crack Spread",
       "lien": "https://www.ogj.com/industry-statistics/oil-gas-journal/document/17298996/ogj-crack-spread",
       "date": "2026-12-16T15:21:28+00:00",
       "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Another $8 per MMBtu January Cannot be Dismissed",
+      "lien": "https://www.rigzone.com/news/another_8_per_mmbtu_january_cannot_be_dismissed-16-dec-2026-185332-article/?rss=true",
+      "date": "2026-12-16T15:19:55+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Another-8-per-MMBtu-January-Cannot-be-Dismissed-185332-1200x628.png"
     },
     {
       "source": "Rigzone",
