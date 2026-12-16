@@ -2,6 +2,167 @@
   "articles": [
     {
       "source": "OilPrice",
+      "titre": "Canadian Oil and Gas M&A Hits Highest Level Since 2014",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Canadian-Oil-and-Gas-MA-Hits-Highest-Level-Since-2014.html",
+      "date": "2026-12-16T16:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-16_grx5zincuv.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "US Oil Inventory Rise Falters",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Inventory-Rise-Falters.html",
+      "date": "2026-12-16T15:45:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-16_mfw3hvi8cm.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "India’s Crude Oil Imports Slump 16% to Three-Month Low",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Crude-Oil-Imports-Slump-16-to-Three-Month-Low.html",
+      "date": "2026-12-16T15:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-16_f4pybh82sw.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "OGJ Crack Spread",
+      "lien": "https://www.ogj.com/industry-statistics/oil-gas-journal/document/17298996/ogj-crack-spread",
+      "date": "2026-12-16T15:21:28+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "USA, Mideast Oil States Discuss Unlocking Sanctioned Tankers",
+      "lien": "https://www.rigzone.com/news/wire/usa_mideast_oil_states_discuss_unlocking_sanctioned_tankers-16-dec-2026-185329-article/?rss=true",
+      "date": "2026-12-16T15:08:50+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/USA-Mideast-Oil-States-Discuss-Unlocking-Sanctioned-Tankers-185329-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "BP Shares Sink as New CEO Unveils Major Strategic Overhaul",
+      "lien": "https://oilprice.com/Energy/Energy-General/BP-Shares-Sink-as-New-CEO-Unveils-Major-Strategic-Overhaul.html",
+      "date": "2026-12-16T15:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-15_kt7jpxr09f.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Europe's Gas Price Drops Below €70 for First Time Since September",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Europes-Gas-Price-Drops-Below-70-for-First-Time-Since-September.html",
+      "date": "2026-12-16T14:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-16_rqmvlme0ax.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "TotalEnergies, Sembcorp Partner to Offer LNG Bunkering in Singapore",
+      "lien": "https://www.rigzone.com/news/totalenergies_sembcorp_partner_to_offer_lng_bunkering_in_singapore-16-dec-2026-185328-article/?rss=true",
+      "date": "2026-12-16T14:19:02+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/TotalEnergies-Sembcorp-Partner-to-Offer-LNG-Bunkering-in-Singapore-185328-1200x628.png"
+    },
+    {
+      "source": "IFPEN",
+      "titre": "Sous-sol : six organismes de recherche français s’allient pour développer une capacité souveraine de simulation numérique",
+      "lien": "https://www.ifpenergiesnouvelles.fr/article/sous-sol-six-organismes-recherche-francais-sallient-developper-capacite-souveraine-simulation-numerique",
+      "date": "2026-12-16T13:38:18+00:00",
+      "image": null
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Rebounding Gulf Exports Keep Oil Prices Near 4-Month Low",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Rebounding-Gulf-Exports-Keep-Oil-Prices-Near-4-Month-Low.html",
+      "date": "2026-12-16T13:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-16_ubur30vkoz.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "NNPC Advances Refinery Partnership, Revives $12B Olokola LNG",
+      "lien": "https://www.rigzone.com/news/nnpc_advances_refinery_partnership_revives_12b_olokola_lng-16-dec-2026-185327-article/?rss=true",
+      "date": "2026-12-16T13:28:49+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/NNPC-Advances-Refinery-Partnership-Revives-12B-Olokola-LNG-185327-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Analysts Examine Gulf Security, Petrodollar Mechanism",
+      "lien": "https://www.rigzone.com/news/analysts_examine_gulf_security_petrodollar_mechanism-16-dec-2026-185326-article/?rss=true",
+      "date": "2026-12-16T12:47:01+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Analysts-Examine-Gulf-Security-Petrodollar-Mechanism-185326-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "High LNG Prices Keep Asia Hooked on Coal",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/High-LNG-Prices-Keeps-Asia-Hooked-on-Coal.html",
+      "date": "2026-12-16T12:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-16_5z1kvswemd.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "East Anglia THREE Starts Supplying UK Grid",
+      "lien": "https://www.rigzone.com/news/east_anglia_three_starts_supplying_uk_grid-16-dec-2026-185325-article/?rss=true",
+      "date": "2026-12-16T11:30:46+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/East-Anglia-THREE-Starts-Supplying-UK-Grid-185325-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Asian Coal Prices Hit Three-Year High as China’s Cold Snap Boosts Demand",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Asian-Coal-Prices-Hit-Three-Year-High-as-Chinas-Cold-Snap-Boosts-Demand.html",
+      "date": "2026-12-16T11:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-16_rtu1n4ycva.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "'We Are Changing BP', CEO Says",
+      "lien": "https://www.rigzone.com/news/we_are_changing_bp_ceo_says-16-dec-2026-185324-article/?rss=true",
+      "date": "2026-12-16T11:17:20+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/We-Are-Changing-BP-CEO-Says-185324-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Goldman Sachs Predicts Global Energy Investment Boom After Hormuz Crisis",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/1-Goldman-Sachs-Predicts-Global-Energy-Investment-Boom-After-Hormuz-Crisis.html",
+      "date": "2026-12-16T10:20:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-16_jpniqv6t7w.jpg"
+    },
+    {
+      "source": "IFPEN",
+      "titre": "Jean Paul Prates, ancien dirigeant de Petrobras, partage sa vision avec la promotion 2027 d'IFP School",
+      "lien": "https://www.ifpenergiesnouvelles.fr/article/jean-paul-prates-ancien-dirigeant-petrobras-partage-sa-vision-promotion-2027-difp-school",
+      "date": "2026-12-16T09:43:41+00:00",
+      "image": null
+    },
+    {
+      "source": "IFPEN",
+      "titre": "IFP School dans le top 3 du classement HappyAtSchool® 2027",
+      "lien": "https://www.ifpenergiesnouvelles.fr/article/ifp-school-top-3-du-classement-happyatschoolr-2027",
+      "date": "2026-12-16T09:32:15+00:00",
+      "image": null
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Russia Finds New Buyers for Diesel Rejected by the U.S.",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Finds-New-Buyers-for-Diesel-Rejected-by-the-US.html",
+      "date": "2026-12-16T09:20:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-16_vtoenbfcmm.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "BP Plots Buybacks Restart",
+      "lien": "https://www.rigzone.com/news/wire/bp_plots_buybacks_restart-16-dec-2026-185323-article/?rss=true",
+      "date": "2026-12-16T09:15:16+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/BP-Plots-Buybacks-Restart-185323-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Japan’s Crude Oil Import Prices Soar 82% to Record High",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Japans-Crude-Oil-Import-Prices-Soar-82-to-Record-High.html",
+      "date": "2026-12-16T07:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-16_kcncbaud4w.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Oil Prices Recover After Surprise U.S. Crude Inventory Draw",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Recover-After-Surprise-US-Crude-Inventory-Draw.html",
+      "date": "2026-12-16T05:45:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-15_whm8tkp1jp.jpg"
+    },
+    {
+      "source": "OilPrice",
       "titre": "Soaring LNG Prices Are Forcing South Korea to Rethink Its Coal Exit",
       "lien": "https://oilprice.com/Energy/Energy-General/Soaring-LNG-Prices-Are-Forcing-South-Korea-to-Rethink-Its-Coal-Exit.html",
       "date": "2026-12-16T01:00:00+00:00",
@@ -15798,34 +15959,6 @@
       "lien": "https://www.ogj.com/general-interest/companies/news/55405949/bkv-completes-barnett-shale-asset-acquisition",
       "date": "2026-09-17T19:45:29+00:00",
       "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "Vitesse acquires interest in Chevron-operated DJ basin assets",
-      "lien": "https://www.ogj.com/general-interest/companies/news/55405882/vitesse-acquires-interest-in-chevron-operated-denver-julesburg-basin-assets",
-      "date": "2026-09-17T15:47:50+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/09/6aac0b9429700e4b8b04c7d8-241022id_201464859__ruhuntn_dreamstime.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "California Resources unloads Uinta assets",
-      "lien": "https://www.ogj.com/general-interest/companies/news/55405856/california-resources-unloads-uinta-assets",
-      "date": "2026-09-17T15:14:58+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/09/6aac01c18760e9722da0709d-crc_uinta_map.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "US natural gas storage",
-      "lien": "https://www.ogj.com/industry-statistics/oil-gas-journal/document/17298988/us-natural-gas-storage",
-      "date": "2026-09-17T14:52:41+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
-    },
-    {
-      "source": "IFPEN",
-      "titre": "Les rapports annuels des Carnot IFPEN 2025 sont disponibles !",
-      "lien": "https://www.ifpenergiesnouvelles.fr/article/les-rapports-annuels-des-carnot-ifpen-2025-sont-disponibles",
-      "date": "2026-09-17T12:29:09+00:00",
-      "image": null
     },
     {
       "source": "EIA",
