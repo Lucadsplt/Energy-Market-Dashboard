@@ -2,6 +2,209 @@
   "articles": [
     {
       "source": "OilPrice",
+      "titre": "Soaring LNG Prices Are Forcing South Korea to Rethink Its Coal Exit",
+      "lien": "https://oilprice.com/Energy/Energy-General/Soaring-LNG-Prices-Are-Forcing-South-Korea-to-Rethink-Its-Coal-Exit.html",
+      "date": "2026-12-16T01:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-15_5avjdtjrg1.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "BP’s Record Earnings Expose the Cost of Its Energy Transition Gamble",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/BPs-Record-Earnings-Expose-the-Cost-of-Its-Energy-Transition-Gamble.html",
+      "date": "2026-12-16T00:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-15_ot0huydirv.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Potential Gas Data Error Could Make U.S. Natural Gas Market Look Tighter",
+      "lien": "https://oilprice.com/Energy/Natural-Gas/Potential-Gas-Data-Error-Could-Make-US-Natural-Gas-Market-Look-Tighter.html",
+      "date": "2026-12-15T23:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-15_fqha8ictkg.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "US Crude Oil Inventories Drop Despite Expected Build",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/US-Crude-Oil-Inventories-Drop-Despite-Expected-Build.html",
+      "date": "2026-12-15T21:58:31+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-15_raqxsbcpve.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "UCLA Study Upends an Assumption About Lithium-Metal Batteries",
+      "lien": "https://oilprice.com/Energy/Energy-General/UCLA-Study-Upends-an-Assumption-About-Lithium-Metal-Batteries.html",
+      "date": "2026-12-15T21:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-15_zfmo7xagru.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Oil Slides as Glut Fears Eclipse Tanker Attacks",
+      "lien": "https://www.rigzone.com/news/wire/oil_slides_as_glut_fears_eclipse_tanker_attacks-15-dec-2026-185322-article/?rss=true",
+      "date": "2026-12-15T20:55:01+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Oil-Slides-as-Glut-Fears-Eclipse-Tanker-Attacks-185322-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Inside Saudi Arabia’s Plan to Make the Strait of Hormuz Obsolete",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/Inside-Saudi-Arabias-Plan-to-Make-the-Strait-of-Hormuz-Obsolete.html",
+      "date": "2026-12-15T20:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-15_6e9zac7y1o.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Russian Crude at Sea Hits Record 155 Million Barrels",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Russian-Crude-at-Sea-Hits-Record-155-Million-Barrels.html",
+      "date": "2026-12-15T20:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-15_lkj7zd9usg.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Qatar Appears to Restart Nearly All Operable LNG Output Units",
+      "lien": "https://www.rigzone.com/news/wire/qatar_appears_to_restart_nearly_all_operable_lng_output_units-15-dec-2026-185318-article/?rss=true",
+      "date": "2026-12-15T20:00:00+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Qatar-Appears-to-Restart-Nearly-All-Operable-LNG-Output-Units-185318-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Russia’s Fuel Dominance in Tajikistan Is Beginning to Crack",
+      "lien": "https://oilprice.com/Energy/Energy-General/Russias-Fuel-Dominance-in-Tajikistan-Is-Beginning-to-Crack.html",
+      "date": "2026-12-15T19:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-15_tfmi8ojmsz.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "ExxonMobil Guyana awards umbilical contract for Longtail",
+      "lien": "https://www.ogj.com/exploration-development/news/55425331/exxonmobil-guyana-awards-umbilical-contract-for-longtail",
+      "date": "2026-12-15T18:37:41+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Europe's Solar Boom Stalls After a Decade of Growth",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Europes-Solar-Boom-Stalls-After-a-Decade-of-Growth.html",
+      "date": "2026-12-15T18:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-15_n1oifmckls.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Qatar LNG recovery, strong European imports improve gas supply outlook",
+      "lien": "https://www.ogj.com/general-interest/economics-markets/news/55425289/qatar-lng-recovery-strong-european-imports-improve-gas-supply-outlook",
+      "date": "2026-12-15T18:27:45+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/12/6b2184e235ff0a7e8c47ed49-qatarenergy_lng_processing_train_at_ras_laffan.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Mild Weather and U.S. LNG Send European Gas Prices Tumbling",
+      "lien": "https://oilprice.com/Energy/Natural-Gas/Mild-Weather-and-US-LNG-Send-European-Gas-Prices-Tumbling.html",
+      "date": "2026-12-15T18:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-15_ceh1ksyxfr.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Neuquén opens bidding for 10 Vaca Muerta dry gas blocks",
+      "lien": "https://www.ogj.com/general-interest/news/55425226/neuquen-opens-bidding-for-10-vaca-muerta-dry-gas-blocks",
+      "date": "2026-12-15T17:28:15+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/12/6b21526004382c03d9d12673-ronda022026licitacionvacamuertagas2.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Phillips 66 Raises Budget as Western Gateway Advances",
+      "lien": "https://www.rigzone.com/news/phillips_66_raises_budget_as_western_gateway_advances-15-dec-2026-185321-article/?rss=true",
+      "date": "2026-12-15T17:04:03+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Phillips-66-Raises-Budget-as-Western-Gateway-Advances-185321-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "UK Hits Russia With New Sanctions Over Energy Cyberattack",
+      "lien": "https://oilprice.com/Energy/Energy-General/UK-Hits-Russia-With-New-Sanctions-Over-Energy-Cyberattack.html",
+      "date": "2026-12-15T17:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-15_dnqcx18p9q.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "China’s Massive Oil Stock Build May Not Be Sustainable",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Chinas-Massive-Oil-Stock-Build-May-Not-Be-Sustainable.html",
+      "date": "2026-12-15T16:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-15_hpmmkzzprv.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Brent Buckles Under the Weight of 2027 Oversupply Fears",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/Brent-Buckles-Under-the-Weight-of-2027-Oversupply-Fears.html",
+      "date": "2026-12-15T16:14:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-15_kajs3vepuc.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Qatar Restarts All Undamaged LNG Production Units",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Qatar-Restarts-All-Undamaged-LNG-Production-Units.html",
+      "date": "2026-12-15T15:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-15_nti96m4qav.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "USA to Take Bigger Slice of Crude Oil Output Pie in 2026",
+      "lien": "https://www.rigzone.com/news/usa_to_take_bigger_slice_of_crude_oil_output_pie_in_2026-15-dec-2026-185320-article/?rss=true",
+      "date": "2026-12-15T15:29:04+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/USA-to-Take-Bigger-Slice-of-Crude-Oil-Output-Pie-in-2026-185320-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Uniper Secures 7-Year Energy Storage Toll with Flower",
+      "lien": "https://www.rigzone.com/news/uniper_secures_7year_energy_storage_toll_with_flower-15-dec-2026-185319-article/?rss=true",
+      "date": "2026-12-15T15:15:53+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Uniper-Secures-7Year-Energy-Storage-Toll-with-Flower-185319-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Energy and Tech Deals Drive Eurasian Investment Push at Miami G20",
+      "lien": "https://oilprice.com/Energy/Energy-General/Energy-and-Tech-Deals-Drive-Eurasian-Investment-Push-at-Miami-G20.html",
+      "date": "2026-12-15T15:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-15_f6isc2knob.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Europe Headed for Record Monthly LNG Imports",
+      "lien": "https://www.rigzone.com/news/wire/europe_headed_for_record_monthly_lng_imports-15-dec-2026-185317-article/?rss=true",
+      "date": "2026-12-15T14:38:01+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Europe-Headed-for-Record-Monthly-LNG-Imports-185317-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "TotalEnergies Lifts Casa dos Ventos Stake as Data Center Power Demand Grows",
+      "lien": "https://www.rigzone.com/news/totalenergies_lifts_casa_dos_ventos_stake_as_data_center_power_demand_grows-15-dec-2026-185316-article/?rss=true",
+      "date": "2026-12-15T13:36:44+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/TotalEnergies-Lifts-Casa-dos-Ventos-Stake-as-Data-Center-Power-Demand-Grows-185316-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "November Sees Biggest Ever Monthly Oil Price Drop",
+      "lien": "https://www.rigzone.com/news/november_sees_biggest_ever_monthly_oil_price_drop-15-dec-2026-185315-article/?rss=true",
+      "date": "2026-12-15T13:08:49+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/November-Sees-Biggest-Ever-Monthly-Oil-Price-Drop-185315-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "SEACOR Marine to Go Private in $502MM Britoil Takeover",
+      "lien": "https://www.rigzone.com/news/seacor_marine_to_go_private_in_502mm_britoil_takeover-15-dec-2026-185314-article/?rss=true",
+      "date": "2026-12-15T11:18:26+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/SEACOR-Marine-to-Go-Private-in-502MM-Britoil-Takeover-185314-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "UK Oil Regulator Announces Leadership Changes",
+      "lien": "https://www.rigzone.com/news/uk_oil_regulator_announces_leadership_changes-15-dec-2026-185313-article/?rss=true",
+      "date": "2026-12-15T10:10:10+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/UK-Oil-Regulator-Announces-Leadership-Changes-185313-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Qatar LNG Tanker Damaged after Hormuz Strike",
+      "lien": "https://www.rigzone.com/news/wire/qatar_lng_tanker_damaged_after_hormuz_strike-15-dec-2026-185312-article/?rss=true",
+      "date": "2026-12-15T09:28:40+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Qatar-LNG-Tanker-Damaged-after-Hormuz-Strike-185312-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
       "titre": "China’s Oil Demand Has Peaked, but Its Crude Imports Haven’t",
       "lien": "https://oilprice.com/Energy/Crude-Oil/Chinas-Oil-Demand-Has-Peaked-but-Its-Crude-Imports-Havent.html",
       "date": "2026-12-15T01:00:00+00:00",
@@ -15623,41 +15826,6 @@
       "lien": "https://www.ifpenergiesnouvelles.fr/article/les-rapports-annuels-des-carnot-ifpen-2025-sont-disponibles",
       "date": "2026-09-17T12:29:09+00:00",
       "image": null
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "EIA: US crude inventories down 600,000 bbl",
-      "lien": "https://www.ogj.com/general-interest/economics-markets/news/55405589/eia-us-crude-inventories-down-600000-bbl",
-      "date": "2026-09-16T17:57:23+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/09/6aaad87a29700e4b8b03401f-ogjrecapsept_16_2026.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "Continental Resources, PDVSA sign MoU for potential Venezuela oil development",
-      "lien": "https://www.ogj.com/general-interest/companies/news/55405564/continental-resources-pdvsa-sign-mou-for-potential-venezuela-oil-development",
-      "date": "2026-09-16T17:17:50+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/09/6aaacee783fb501dc66765f1-260903venezuelan_flag_8_stars_no_coat_of_arms_id_2.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "OGJ Crack Spread",
-      "lien": "https://www.ogj.com/industry-statistics/oil-gas-journal/document/17298996/ogj-crack-spread",
-      "date": "2026-09-16T16:38:22+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "Crude and Product Stocks",
-      "lien": "https://www.ogj.com/industry-statistics/oil-gas-journal/document/17298997/crude-and-product-stocks",
-      "date": "2026-09-16T16:37:51+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "POSCO to acquire Chord's Marcellus gas assets for $550 million",
-      "lien": "https://www.ogj.com/general-interest/companies/news/55405540/posco-international-to-acquire-chords-marcellus-gas-assets-for-550-million",
-      "date": "2026-09-16T16:31:26+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/09/6aaac6f32a1a98549d55a3c8-chord_pennsylvania.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
     },
     {
       "source": "EIA",
