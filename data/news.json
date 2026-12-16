@@ -2,6 +2,83 @@
   "articles": [
     {
       "source": "OilPrice",
+      "titre": "Oil Glut Forecasts Face a Major Wild Card in 2027",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/Oil-Glut-Forecasts-Face-a-Major-Wild-Card-in-2027.html",
+      "date": "2026-12-16T23:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-16_xspiuqgthw.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Cenovus names Soini COO, upstream, as Dahlin plans retirement",
+      "lien": "https://www.ogj.com/general-interest/personnel-moves-promotions/news/55425776/cenovus-names-soini-coo-upstream-as-dahlin-plans-retirement",
+      "date": "2026-12-16T22:41:20+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/12/6b231241d50a9f05c8425995-cenovus_coo_upstream.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "EIA: US crude oil inventories down 2.1 million bbl",
+      "lien": "https://www.ogj.com/general-interest/economics-markets/news/55425734/eia-us-crude-oil-inventories-down-21-million-bbl",
+      "date": "2026-12-16T20:50:41+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/12/6b22f98fd50a9f05c841e9e7-ogj_recap_december_11_2026.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Oil Rises on Oversold Signals and Supply Risk",
+      "lien": "https://www.rigzone.com/news/wire/oil_rises_on_oversold_signals_and_supply_risk-16-dec-2026-185333-article/?rss=true",
+      "date": "2026-12-16T20:43:12+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Oil-Rises-on-Oversold-Signals-and-Supply-Risk-185333-1200x628.png"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Outlook turns down in Dallas Fed quarterly survey",
+      "lien": "https://www.ogj.com/general-interest/companies/news/55425695/outlook-turns-down-in-dallas-fed-quarterly-survey",
+      "date": "2026-12-16T20:33:20+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/12/6b22f536d50a9f05c841d91d-250916id_45475064__benjaminlately_dreamstime.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Woodside names Cassulo EVP, COO international",
+      "lien": "https://www.ogj.com/general-interest/personnel-moves-promotions/news/55425702/woodside-names-cassulo-evp-coo-international",
+      "date": "2026-12-16T20:02:55+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Oman Pitches AI Investors Cheap Power Outside Hormuz",
+      "lien": "https://oilprice.com/Energy/Natural-Gas/Oman-Pitches-AI-Investors-Cheap-Power-Outside-Hormuz.html",
+      "date": "2026-12-16T20:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-16_uqj0iowxhl.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Oil Jumps as Drones Hit Tankers Off Iraq for a Second Day",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Jumps-as-Drones-Hit-Tankers-Off-Iraq-for-a-Second-Day.html",
+      "date": "2026-12-16T20:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-16_cnmroqwbea.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Chevron, Exxon Move Closer to Regaining Iraq Foothold",
+      "lien": "https://www.rigzone.com/news/wire/chevron_exxon_move_closer_to_regaining_iraq_foothold-16-dec-2026-185330-article/?rss=true",
+      "date": "2026-12-16T20:00:00+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Chevron-Exxon-Move-Closer-to-Regaining-Iraq-Foothold-185330-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "China’s $40 Billion Push Into Central Asia Reaches Outer Space",
+      "lien": "https://oilprice.com/Geopolitics/Asia/Chinas-40-Billion-Push-Into-Central-Asia-Reaches-Outer-Space.html",
+      "date": "2026-12-16T19:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-16_2opa1dxfyb.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Goldman Sachs sees accelerated energy infrastructure investment following Hormuz disruptions",
+      "lien": "https://www.ogj.com/general-interest/economics-markets/news/55425587/goldman-sachs-sees-accelerated-energy-infrastructure-investment-following-hormuz-disruptions",
+      "date": "2026-12-16T18:50:44+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/12/6b22ce691ac76d52ec5dce32-260310361613260__daniil_peshkov_dreamstime.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
+    },
+    {
+      "source": "OilPrice",
       "titre": "Dallas Fed: America's Oil Patch Is No Longer Chasing Higher Prices",
       "lien": "https://oilprice.com/Energy/Crude-Oil/Americas-Oil-Patch-Is-No-Longer-Chasing-Higher-Prices.html",
       "date": "2026-12-16T17:35:00+00:00",
@@ -15994,13 +16071,6 @@
       "lien": "https://www.eia.gov/todayinenergy/detail.php?id=68164",
       "date": "2026-09-18T14:00:00+00:00",
       "image": null
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "BKV completes Barnett shale asset acquisition",
-      "lien": "https://www.ogj.com/general-interest/companies/news/55405949/bkv-completes-barnett-shale-asset-acquisition",
-      "date": "2026-09-17T19:45:29+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
     },
     {
       "source": "EIA",
