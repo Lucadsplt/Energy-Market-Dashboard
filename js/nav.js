@@ -4,6 +4,7 @@ const TITRES = {
     petrole:     ["Brent et WTI", "Pétrole"],
     gaz:         ["TTF et Henry Hub", "Gaz"],
     electricite: ["France et Allemagne", "Électricité"],
+    meteo:       ["Météo et consommation en France", "Météo"],
     news:        ["Pétrole, gaz, électricité", "Actualités"],
     maritime:    ["Pétroliers et détroits stratégiques", "Trafic maritime"],
     strategies:  ["Règles testées sur le pétrole et le gaz. Outil d'étude, pas un conseil en investissement", "Stratégies"],

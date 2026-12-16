@@ -725,3 +725,8 @@ body { background: var(--fond); color: var(--texte); font-size: 14px; }
 .badge.imp-haute { background: #f6e3e0; color: #a93226; }
 .badge.imp-moyenne { background: #fbeed3; color: #946200; }
 .badge.imp-faible { background: #eceeec; color: #5f6a64; }
+
+/* tableau de fiabilite de la page Meteo : quatre colonnes qui tiennent dans la largeur */
+#table-fiabilite { min-width: 0; width: 100%; table-layout: fixed; }
+#table-fiabilite th, #table-fiabilite td { white-space: normal; text-align: right; overflow-wrap: anywhere; }
+#table-fiabilite th:first-child, #table-fiabilite td:first-child { text-align: left; }

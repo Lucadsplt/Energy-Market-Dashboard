@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
-    <link rel="stylesheet" href="css/style.css?v=23">
+    <link rel="stylesheet" href="css/style.css?v=24">
     <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1"></script>
 </head>
 <body>
@@ -22,6 +22,7 @@
                 <a href="#" class="nav-link" data-cible="petrole">Pétrole</a>
                 <a href="#" class="nav-link" data-cible="gaz">Gaz</a>
                 <a href="#" class="nav-link" data-cible="electricite">Électricité</a>
+                <a href="#" class="nav-link" data-cible="meteo">Météo</a>
                 <a href="#" class="nav-link" data-cible="news">News</a>
                 <a href="#" class="nav-link" data-cible="maritime">Trafic maritime</a>
                 <a href="#" class="nav-link" data-cible="strategies">Stratégies</a>
@@ -63,6 +64,39 @@
                         <p class="legende-marche">Contrat à terme : le prix d'une livraison dans environ un mois, coté en continu. Spot : le prix du baril physique (FRED), publié avec une semaine de retard. Les analyses du site utilisent le spot.</p>
                     </div>
                 </div>
+            </div>
+        </section>
+
+        <!-- ========== MÉTÉO ========== -->
+        <section id="meteo" class="onglet" data-volets>
+            <nav class="sous-nav" aria-label="Sections de la page Météo">
+                <button type="button" data-volet="prevision">Prévision</button>
+                <button type="button" data-volet="fiabilite">Fiabilité du modèle</button>
+            </nav>
+
+            <div class="volet" data-volet="prevision">
+                <p class="volet-intro" id="meteo-lecture">Chargement…</p>
+                <article class="carte"><h2>Température moyenne en France <small>8 grandes villes, °C</small></h2>
+                    <div class="chart-box"><canvas id="graphique-temperature"></canvas></div></article>
+                <div class="grille-2">
+                    <article class="carte"><h2>Consommation de gaz attendue <small>GWh par jour</small></h2>
+                        <div class="chart-box"><canvas id="graphique-conso-gaz"></canvas></div></article>
+                    <article class="carte"><h2>Consommation d'électricité attendue <small>GWh par jour</small></h2>
+                        <div class="chart-box"><canvas id="graphique-conso-elec"></canvas></div></article>
+                </div>
+                <p class="note" id="meteo-fraicheur"></p>
+                <p class="note">La météo prévue perd en précision au-delà d'une semaine environ. Cet onglet prévoit une consommation, pas un prix. Météo : <a href="https://open-meteo.com/" target="_blank" rel="noopener">Weather data by Open-Meteo.com</a> (CC BY 4.0). Consommation : <a href="https://odre.opendatasoft.com/explore/dataset/consommation-quotidienne-brute/" target="_blank" rel="noopener">ODRÉ</a> (Licence Ouverte).</p>
+            </div>
+
+            <div class="volet" data-volet="fiabilite">
+                <p class="volet-intro">La dernière année de données rejouée comme en conditions réelles : chaque mois, le modèle est réentraîné avec les seules données alors publiées. <span id="fiabilite-periode"></span></p>
+                <article class="carte"><h2>Erreur du modèle</h2>
+                    <div class="defile"><table class="table-strat" id="table-fiabilite"></table></div></article>
+                <article class="carte"><h2>Gaz : réel et modèle <small>GWh par jour</small></h2>
+                    <div class="chart-box"><canvas id="graphique-fiabilite-gaz"></canvas></div></article>
+                <article class="carte"><h2>Électricité : réel et modèle <small>GWh par jour</small></h2>
+                    <div class="chart-box"><canvas id="graphique-fiabilite-elec"></canvas></div></article>
+                <p class="note">Ces erreurs sont mesurées avec les températures réellement observées : avec une température prévue, l'erreur est plus grande. Le modèle est une régression linéaire (besoin de chauffage et de climatisation, jour de la semaine, jours fériés, saison), recalée sur le niveau des 12 derniers mois. Ce recalage a été choisi après comparaison de quelques variantes sur cette même année, ce qui rend le chiffre un peu optimiste.</p>
             </div>
         </section>
 
@@ -452,7 +486,7 @@
 
     <footer class="pied">Luceo. Données : ENTSO-E, FRED, Yahoo Finance, <span id="maj-site">mises à jour automatiques</span></footer>
 
-    <script src="js/nav.js?v=20"></script>
+    <script src="js/nav.js?v=21"></script>
     <script src="js/charts.js?v=14"></script>
     <script src="js/risk.js?v=12"></script>
     <script src="js/oil_analysis.js?v=3"></script>
@@ -466,6 +500,7 @@
     <script src="js/maritime.js?v=11"></script>
     <script src="js/strategies.js?v=3"></script>
     <script src="js/agenda.js?v=2"></script>
+    <script src="js/meteo.js?v=1"></script>
     <script src="js/volets.js?v=2"></script>
 </body>
 </html>

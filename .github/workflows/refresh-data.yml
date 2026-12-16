@@ -46,6 +46,7 @@ jobs:
             pipeline/analysis/oil_analysis.py
             pipeline/analysis/gas_analysis.py
             pipeline/analysis/elec_analysis.py
+            pipeline/analysis/meteo_analysis.py
             pipeline/sources/news_source.py
             pipeline/analysis/maritime_analysis.py
             pipeline/analysis/strategies_oil.py

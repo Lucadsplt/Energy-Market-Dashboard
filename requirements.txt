@@ -1,6 +1,7 @@
 entsoe-py
 fredapi
 yfinance
+numpy
 pandas
 python-dotenv
 feedparser
