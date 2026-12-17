@@ -1,11 +1,144 @@
 {
   "articles": [
     {
+      "source": "Oil & Gas Journal",
+      "titre": "US natural gas storage",
+      "lien": "https://www.ogj.com/industry-statistics/oil-gas-journal/document/17298988/us-natural-gas-storage",
+      "date": "2026-12-17T19:12:54+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "U.S. Nuclear Technology Gains Ground in Central Asia",
+      "lien": "https://oilprice.com/Alternative-Energy/Nuclear-Power/US-Nuclear-Technology-Gains-Ground-in-Central-Asia.html",
+      "date": "2026-12-17T19:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-17_mbcbctylje.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Britain Reverses Course on Carbon Capture, Redirects $26 Billion to Housing",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Britain-Reverses-Course-on-Carbon-Capture-Redirects-26-Billion-to-Housing.html",
+      "date": "2026-12-17T18:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-17_xvnarwspqm.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Oil prices rise on renewed tanker attacks",
+      "lien": "https://www.ogj.com/general-interest/economics-markets/news/55425950/oil-prices-rise-on-renewed-tanker-attacks",
+      "date": "2026-12-17T18:28:29+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/12/6b2429b74984716e4131c723-261217id_451104570__2026__sergey_tolmachyov__dream.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "EU expands sanctions on Russian energy sector, shadow fleet",
+      "lien": "https://www.ogj.com/general-interest/economics-markets/news/55425938/eu-expands-sanctions-on-russian-energy-sector-shadow-fleet",
+      "date": "2026-12-17T18:17:40+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/12/6b2426e168b7ef518b7a2d25-id_86713706__marian_vejcik__dreamstime.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "America’s AI Ambitions Depend on Winning the Nuclear Energy Race",
+      "lien": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Americas-AI-Ambitions-Depend-on-Winning-the-Nuclear-Energy-Race.html",
+      "date": "2026-12-17T18:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-17_xpmeotqyz0.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "EU Targets 735 Shadow Fleet Vessels in New Russia Sanctions Package",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/EU-Targets-735-Shadow-Fleet-Vessels-in-New-Russia-Sanctions-Package.html",
+      "date": "2026-12-17T17:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-17_rgfiylxi6b.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "The Nuclear Startup Betting Lasers Can Make Uranium Enrichment Cheaper",
+      "lien": "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Nuclear-Startup-Betting-Lasers-Can-Make-Uranium-Enrichment-Cheaper.html",
+      "date": "2026-12-17T17:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-17_a2z6jmg1rk.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "IEA: India's Coal Demand to Top 1.6 Billion Tons by 2031",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/IEA-Indias-Coal-Demand-to-Top-16-Billion-Tons-by-2031.html",
+      "date": "2026-12-17T16:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-17_sqd0auhbl1.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Sanctioned Tanker Exits Hormuz With Transponders Switched On",
+      "lien": "https://www.rigzone.com/news/wire/sanctioned_tanker_exits_hormuz_with_transponders_switched_on-17-dec-2026-185344-article/?rss=true",
+      "date": "2026-12-17T16:28:01+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Sanctioned-Tanker-Exits-Hormuz-With-Transponders-Switched-On-185344-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Bank of England Holds at 4% but Says a February Hike Is Possible",
+      "lien": "https://oilprice.com/Finance/the-Economy/Bank-of-England-Holds-at-4-but-Says-a-February-Hike-Is-Possible.html",
+      "date": "2026-12-17T16:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-17_5ehiv429hc.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "China-U.S. to Keep Working to Extend Trade Truce",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/China-US-to-Keep-Working-to-Extend-Trade-Truce.html",
+      "date": "2026-12-17T15:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-17_571p9oujk3.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Woodside, Aboriginal Corporation Sign Benefits Agreement",
+      "lien": "https://www.rigzone.com/news/woodside_aboriginal_corporation_sign_benefits_agreement-17-dec-2026-185341-article/?rss=true",
+      "date": "2026-12-17T15:25:47+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Woodside-Aboriginal-Corporation-Sign-Benefits-Agreement-185341-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Iraq Oil Marketing Chief Leaves",
+      "lien": "https://www.rigzone.com/news/wire/iraq_oil_marketing_chief_leaves-17-dec-2026-185340-article/?rss=true",
+      "date": "2026-12-17T15:22:02+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Iraq-Oil-Marketing-Chief-Leaves-185340-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Deadly Russian Missile Strikes Overshadow Record Ukraine Prisoner Exchange",
+      "lien": "https://oilprice.com/Geopolitics/Europe/Deadly-Russian-Missile-Strikes-Overshadow-Record-Ukraine-Prisoner-Exchange.html",
+      "date": "2026-12-17T15:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-17_vtc3aw7skx.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Crude and Product Stocks",
+      "lien": "https://www.ogj.com/industry-statistics/oil-gas-journal/document/17298997/crude-and-product-stocks",
+      "date": "2026-12-17T14:34:45+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "EU Gas Bills Could Hit a Record High in 2027, IEEFA Says",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/EU-Gas-Bills-Could-Hit-a-Record-High-in-2027-IEEFA-Says.html",
+      "date": "2026-12-17T14:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-17_zkexcvty5h.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "OneSubsea to Supply Umbilicals for Longtail",
+      "lien": "https://www.rigzone.com/news/onesubsea_to_supply_umbilicals_for_longtail-17-dec-2026-185339-article/?rss=true",
+      "date": "2026-12-17T14:21:07+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/OneSubsea-to-Supply-Umbilicals-for-Longtail-185339-1200x628.png"
+    },
+    {
       "source": "EIA",
       "titre": "Global seaborne diesel exports recovered in October",
       "lien": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
       "date": "2026-12-17T14:00:00+00:00",
       "image": "https://www.eia.gov/todayinenergy/images/2026.12.17/main.png?1797516750"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Papua LNG Reaches FID",
+      "lien": "https://www.rigzone.com/news/papua_lng_reaches_fid-17-dec-2026-185338-article/?rss=true",
+      "date": "2026-12-17T13:42:09+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Papua-LNG-Reaches-FID-185338-1200x628.png"
     },
     {
       "source": "OilPrice",
@@ -69,6 +202,13 @@
       "lien": "https://www.rigzone.com/news/wire/mideast_oil_flows_show_resilience_amid_rising_attacks-17-dec-2026-185334-article/?rss=true",
       "date": "2026-12-17T07:34:13+00:00",
       "image": "https://images.rigzone.com/images/news/articles/Mideast-Oil-Flows-Show-Resilience-amid-Rising-Attacks-185334-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Iran Widens Tanker Attacks",
+      "lien": "https://www.rigzone.com/news/wire/iran_widens_tanker_attacks-17-dec-2026-185334-article/?rss=true",
+      "date": "2026-12-17T07:34:13+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Iran-Widens-Tanker-Attacks-185334-1200x628.png"
     },
     {
       "source": "OilPrice",
@@ -16134,41 +16274,6 @@
       "lien": "https://www.rigzone.com/news/wire/oil_falls_as_supply_fears_ease-18-sep-2026-184657-article/?rss=true",
       "date": "2026-09-18T20:23:56+00:00",
       "image": "https://images.rigzone.com/images/news/articles/Oil-Falls-as-Supply-Fears-Ease-184657-1200x628.png"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "Editorial: Let’s make a deal",
-      "lien": "https://www.ogj.com/general-interest/blog/55405372/editorial-lets-make-a-deal-venezuela-trump-oil",
-      "date": "2026-09-18T19:10:22+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/09/6aad8c808760e9722da26a44-260216155057826__ruletkka_dreamstime.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "Petrobras lets composite pipe contract for Brazilian post-salt cluster",
-      "lien": "https://www.ogj.com/general-interest/news/55405571/petrobras-lets-composite-pipe-contract-for-brazilian-post-salt-cluster",
-      "date": "2026-09-18T18:14:45+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/09/6aad800483fb501dc66ad0e2-strohm.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "US sanctions bill targets Russian energy but gives Trump broad discretion",
-      "lien": "https://www.ogj.com/general-interest/government/news/55406236/us-sanctions-bill-targets-russian-energy-but-gives-trump-broad-discretion",
-      "date": "2026-09-18T17:09:44+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/09/6aad6fb08760e9722da24084-251023_32895968__kashamalasha_dreamstime.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "Denarius, Çan2 Termik back Venezuela oil field redevelopment",
-      "lien": "https://www.ogj.com/general-interest/news/55406232/denarius-can2-termik-back-venezuela-oil-field-redevelopment",
-      "date": "2026-09-18T17:00:27+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Port Arthur LNG to Supply Petrobras for 20 Years",
-      "lien": "https://www.rigzone.com/news/port_arthur_lng_to_supply_petrobras_for_20_years-18-sep-2026-184656-article/?rss=true",
-      "date": "2026-09-18T15:16:03+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Port-Arthur-LNG-to-Supply-Petrobras-for-20-Years-184656-1200x628.png"
     },
     {
       "source": "EIA",
