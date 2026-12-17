@@ -1,6 +1,55 @@
 {
   "articles": [
     {
+      "source": "OilPrice",
+      "titre": "Britain’s Five-Day Gas Buffer Leaves It Exposed to a Winter Energy Shock",
+      "lien": "https://oilprice.com/Energy/Natural-Gas/Britains-Five-Day-Gas-Buffer-Leaves-It-Exposed-to-a-Winter-Energy-Shock.html",
+      "date": "2026-12-17T23:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-17_azomyejic1.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Oil Surges as Iran Intensifies Attacks",
+      "lien": "https://www.rigzone.com/news/wire/oil_surges_as_iran_intensifies_attacks-17-dec-2026-185345-article/?rss=true",
+      "date": "2026-12-17T22:13:24+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Oil-Surges-as-Iran-Intensifies-Attacks-185345-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "AI Cuts Fusion Plasma Analysis From Hours to Seconds",
+      "lien": "https://oilprice.com/Alternative-Energy/Nuclear-Power/AI-Cuts-Fusion-Plasma-Analysis-From-Hours-to-Seconds.html",
+      "date": "2026-12-17T22:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-16_tsqj7mazdz.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Asia Set to Drive Coal Consumption to Record High in 2027",
+      "lien": "https://oilprice.com/Energy/Coal/Asia-Set-to-Drive-Coal-Consumption-to-Record-High-in-2027.html",
+      "date": "2026-12-17T21:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-17_ms3wiycc5o.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "France’s €84 Billion Nuclear Bet Comes With a Catch",
+      "lien": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Frances-84-Billion-Nuclear-Bet-Comes-With-a-Catch.html",
+      "date": "2026-12-17T20:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-17_qyub3ltipm.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Russia’s Refineries Run at Half Capacity as Fuel Shortages Deepen",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Refineries-Run-at-Half-Capacity-as-Fuel-Shortages-Deepen.html",
+      "date": "2026-12-17T20:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-17_2ucnyqocx8.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "ADNOC Announces Sponsorship of Emirati Racing Driver",
+      "lien": "https://www.rigzone.com/news/adnoc_announces_sponsorship_of_emirati_racing_driver-17-dec-2026-185343-article/?rss=true",
+      "date": "2026-12-17T20:00:00+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/ADNOC-Announces-Sponsorship-of-Emirati-Racing-Driver-185343-1200x628.png"
+    },
+    {
       "source": "Oil & Gas Journal",
       "titre": "US natural gas storage",
       "lien": "https://www.ogj.com/industry-statistics/oil-gas-journal/document/17298988/us-natural-gas-storage",
@@ -16260,20 +16309,6 @@
       "lien": "https://www.rigzone.com/news/wire/mitsui_osk_to_sell_older_oil_tankers_as_prices_surge-19-sep-2026-184654-article/?rss=true",
       "date": "2026-09-19T12:00:00+00:00",
       "image": "https://images.rigzone.com/images/news/articles/Mitsui-OSK-to-Sell-Older-Oil-Tankers-as-Prices-Surge-184654-1200x628.png"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "Oil prices slip on technicals and easing of supply",
-      "lien": "https://www.ogj.com/general-interest/economics-markets/article/55406323/oil-prices-slip-on-technicals-and-easing-of-supply",
-      "date": "2026-09-18T20:46:46+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Oil Falls as Supply Fears Ease",
-      "lien": "https://www.rigzone.com/news/wire/oil_falls_as_supply_fears_ease-18-sep-2026-184657-article/?rss=true",
-      "date": "2026-09-18T20:23:56+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Oil-Falls-as-Supply-Fears-Ease-184657-1200x628.png"
     },
     {
       "source": "EIA",
