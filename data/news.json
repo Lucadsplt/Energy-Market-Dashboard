@@ -1,6 +1,83 @@
 {
   "articles": [
     {
+      "source": "Rigzone",
+      "titre": "Recovering Refinery Throughput to Boost Brent Demand",
+      "lien": "https://www.rigzone.com/news/recovering_refinery_throughput_to_boost_brent_demand-17-dec-2026-185336-article/?rss=true",
+      "date": "2026-12-17T11:27:25+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Recovering-Refinery-Throughput-to-Boost-Brent-Demand-185336-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Iraq Inks Preliminary Terms for Major Fields with Chevron, ExxonMobil",
+      "lien": "https://www.rigzone.com/news/iraq_inks_preliminary_terms_for_major_fields_with_chevron_exxonmobil-17-dec-2026-185335-article/?rss=true",
+      "date": "2026-12-17T11:08:14+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Iraq-Inks-Preliminary-Terms-for-Major-Fields-with-Chevron-ExxonMobil-185335-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "China’s Carbon Emissions Set for First Drop in a Decade as Oil Demand Slumps",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Chinas-Carbon-Emissions-Set-for-First-Drop-in-a-Decade-as-Oil-Demand-Slumps.html",
+      "date": "2026-12-17T11:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-17_xlqot80pwd.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Soaring LNG Prices Push Global Coal Demand Toward Another Record High",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Soaring-LNG-Prices-Push-Global-Coal-Demand-Toward-Another-Record-High.html",
+      "date": "2026-12-17T09:45:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-17_s1aweap6rb.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "U.S. LNG Attracts Another Japanese Energy Giant",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/US-LNG-Attracts-Another-Japanese-Energy-Giant.html",
+      "date": "2026-12-17T08:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-17_uyajn1d7gs.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Mideast Oil Flows Show Resilience amid Rising Attacks",
+      "lien": "https://www.rigzone.com/news/wire/mideast_oil_flows_show_resilience_amid_rising_attacks-17-dec-2026-185334-article/?rss=true",
+      "date": "2026-12-17T07:34:13+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Mideast-Oil-Flows-Show-Resilience-amid-Rising-Attacks-185334-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "India’s Reliance Joins $7.5 Billion Oil Project in Venezuela",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Reliance-Joins-75-Billion-Oil-Project-in-Venezuela.html",
+      "date": "2026-12-17T07:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-17_wsfz6kjut3.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Oil Prices Rise as Tanker Attacks Overshadow Glut Fears",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Tanker-Attacks-Overshadow-Glut-Fears.html",
+      "date": "2026-12-17T05:40:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-16_6wgjmkqxpw.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Doubling Oil Exports Could Add 837,000 Jobs and Boost Canada’s GDP by 7.3%",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/Doubling-Oil-Exports-Could-Add-837000-Jobs-and-Boost-Canadas-GDP-by-73.html",
+      "date": "2026-12-17T01:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-16_hvumup0kn6.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Six Weeks That Will Decide Namibia's Oil Future",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/Six-Weeks-That-Will-Decide-Namibias-Oil-Future.html",
+      "date": "2026-12-17T00:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-16_01dlp64yn5.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Why China’s $4bn Push Into the World’s Largest Gas Field Isn’t Paying Off",
+      "lien": "https://oilprice.com/Energy/Natural-Gas/Why-Chinas-4bn-Push-Into-the-Worlds-Largest-Gas-Field-Isnt-Paying-Off.html",
+      "date": "2026-12-17T00:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-16_gv7ok6aulo.jpg"
+    },
+    {
       "source": "OilPrice",
       "titre": "Oil Glut Forecasts Face a Major Wild Card in 2027",
       "lien": "https://oilprice.com/Energy/Crude-Oil/Oil-Glut-Forecasts-Face-a-Major-Wild-Card-in-2027.html",
