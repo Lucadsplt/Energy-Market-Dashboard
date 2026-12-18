@@ -1,6 +1,62 @@
 {
   "articles": [
     {
+      "source": "OilPrice",
+      "titre": "Houthis Claim Attacks on Two Saudi Oil Refineries",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html",
+      "date": "2026-12-18T21:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-18_zg0okzexy6.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "On-going attacks resurrect the risk premium in oil prices",
+      "lien": "https://www.ogj.com/general-interest/economics-markets/article/55426367/on-going-attacks-resurrect-the-risk-premium-in-oil-prices",
+      "date": "2026-12-18T21:22:40+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Oil Posts Biggest Weekly Gain in Two Months",
+      "lien": "https://www.rigzone.com/news/wire/oil_posts_biggest_weekly_gain_in_two_months-18-dec-2026-185357-article/?rss=true",
+      "date": "2026-12-18T20:33:00+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Oil-Posts-Biggest-Weekly-Gain-in-Two-Months-185357-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "The Question Man’s Uncomfortable Truths About the Future of Energy",
+      "lien": "https://oilprice.com/Energy/Energy-General/The-Question-Mans-Uncomfortable-Truths-About-the-Future-of-Energy.html",
+      "date": "2026-12-18T20:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-18_hlyseojucn.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Wright Says China Oil Deal Would Only Involve Private Business",
+      "lien": "https://www.rigzone.com/news/wire/wright_says_china_oil_deal_would_only_involve_private_business-18-dec-2026-185354-article/?rss=true",
+      "date": "2026-12-18T20:00:00+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Wright-Says-China-Oil-Deal-Would-Only-Involve-Private-Business-185354-1200x628.png"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "BLM Utah oil, gas lease sale generates $32.5 million",
+      "lien": "https://www.ogj.com/general-interest/government/news/55426284/blm-utah-oil-gas-lease-sale-generates-325-million",
+      "date": "2026-12-18T19:09:42+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "U.S. Oil Drilling Continues to Increase",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Drilling-Continues-to-Increase.html",
+      "date": "2026-12-18T19:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-18_rcevujpyzx.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "China Is Breaking Russia’s Grip on Central Asia’s Arms Market",
+      "lien": "https://oilprice.com/Geopolitics/Asia/China-Is-Breaking-Russias-Grip-on-Central-Asias-Arms-Market.html",
+      "date": "2026-12-18T19:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-18_hs60o2krzf.jpg"
+    },
+    {
       "source": "Oil & Gas Journal",
       "titre": "NGL, EMG plan Permian basin power and water JV",
       "lien": "https://www.ogj.com/general-interest/news/55425948/ngl-emg-plan-permian-basin-power-and-water-jv",
