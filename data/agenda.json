@@ -1,21 +1,7 @@
 {
-  "genere": "2026-12-17T12:15:18Z",
+  "genere": "2026-12-18T11:54:01Z",
   "verifie_le": "2026-12-09",
   "evenements": [
-    {
-      "quand": "2026-12-17T13:15:00Z",
-      "titre": "BCE : d\u00e9cision sur les taux et projections macro\u00e9conomiques",
-      "type": "banque_centrale",
-      "marches": [
-        "petrole",
-        "gaz"
-      ],
-      "importance": "moyenne",
-      "statut": "confirme",
-      "note": "R\u00e9union des 16 et 17 d\u00e9cembre, avec les projections des \u00e9quipes de la BCE.",
-      "source": "Banque centrale europ\u00e9enne",
-      "lien": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
-    },
     {
       "quand": "2027-01-27T19:00:00Z",
       "titre": "Fed (FOMC) : d\u00e9cision sur les taux, premi\u00e8re r\u00e9union de 2027",
@@ -67,8 +53,8 @@
       "note": "Variation hebdomadaire des stocks, compar\u00e9e \u00e0 la moyenne des ann\u00e9es pass\u00e9es.",
       "lien": "https://ir.eia.gov/ngs/ngs.html",
       "prochaines": [
-        "2026-12-17T15:30:00Z",
-        "2026-12-24T15:30:00Z"
+        "2026-12-24T15:30:00Z",
+        "2026-12-31T15:30:00Z"
       ]
     },
     {
