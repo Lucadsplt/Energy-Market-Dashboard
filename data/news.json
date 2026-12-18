@@ -1,6 +1,104 @@
 {
   "articles": [
     {
+      "source": "Oil & Gas Journal",
+      "titre": "NGL, EMG plan Permian basin power and water JV",
+      "lien": "https://www.ogj.com/general-interest/news/55425948/ngl-emg-plan-permian-basin-power-and-water-jv",
+      "date": "2026-12-18T17:31:22+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Iran's Factories Lose Power as Gas Shortages Worsen",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Irans-Factories-Lose-Power-as-Gas-Shortages-Worsen.html",
+      "date": "2026-12-18T17:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-18_zukxvbl6r9.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "The Kremlin’s €7 Billion Disinformation Empire Is Growing",
+      "lien": "https://oilprice.com/Energy/Energy-General/The-Kremlins-7-Billion-Disinformation-Empire-Is-Growing.html",
+      "date": "2026-12-18T17:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-18_pkwxlbfqxm.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Russia’s Subsidies for Fuel Producers Double to Record High",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Subsidies-for-Fuel-Producers-Double-to-Record-High.html",
+      "date": "2026-12-18T16:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-18_rcmzpuqt0i.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Iran’s Escalation Threatens to Send Oil Prices Even Higher",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/Irans-Escalation-Threatens-to-Send-Oil-Prices-Even-Higher.html",
+      "date": "2026-12-18T16:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-18_2rj8jdgksz.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Maurel & Prom Seals $1.3B Acquisition of Gran Tierra Assets",
+      "lien": "https://www.rigzone.com/news/maurel_prom_seals_13b_acquisition_of_gran_tierra_assets-18-dec-2026-185356-article/?rss=true",
+      "date": "2026-12-18T15:53:26+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Maurel-Prom-Seals-13B-Acquisition-of-Gran-Tierra-Assets-185356-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Angola’s Oil Production Dips Below Government Target",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Angolas-Oil-Production-Dips-Below-Government-Target.html",
+      "date": "2026-12-18T15:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-18_cw8fmjaahh.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "USA Crude Oil Stocks Drop Over 2MM Barrels Week on Week",
+      "lien": "https://www.rigzone.com/news/usa_crude_oil_stocks_drop_over_2mm_barrels_week_on_week-18-dec-2026-185355-article/?rss=true",
+      "date": "2026-12-18T15:17:48+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/USA-Crude-Oil-Stocks-Drop-Over-2MM-Barrels-Week-on-Week-185355-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Why Cheaper Oil Won’t Bring Down Your Electricity Bill",
+      "lien": "https://oilprice.com/Energy/Energy-General/Why-Cheaper-Oil-Wont-Bring-Down-Your-Electricity-Bill.html",
+      "date": "2026-12-18T15:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-18_hnjssuwd6h.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Oil Pipeline Cos Push to Overhaul Contracting Rules",
+      "lien": "https://www.rigzone.com/news/wire/oil_pipeline_cos_push_to_overhaul_contracting_rules-18-dec-2026-185351-article/?rss=true",
+      "date": "2026-12-18T14:45:55+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Oil-Pipeline-Cos-Push-to-Overhaul-Contracting-Rules-185351-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Cyber Attack Hits Orlen’s Operations in Three European Countries",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Cyber-Attack-Hits-Orlens-Operations-in-Three-European-Countries.html",
+      "date": "2026-12-18T14:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-18_12ldups3xi.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "South Bow aims for sole ownership of Grand Rapids Pipeline system through PetroChina deal",
+      "lien": "https://www.ogj.com/general-interest/news/55426139/south-bow-aims-for-sole-ownership-of-grand-rapids-pipeline-system-through-petrochina-deal",
+      "date": "2026-12-18T14:17:47+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Repsol, Reliance, ONGC Target 210,000 Bpd at Venezuela's Carabobo",
+      "lien": "https://www.rigzone.com/news/repsol_reliance_ongc_target_210000_bpd_at_venezuelas_carabobo-18-dec-2026-185350-article/?rss=true",
+      "date": "2026-12-18T14:11:30+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Repsol-Reliance-ONGC-Target-210000-Bpd-at-Venezuelas-Carabobo-185350-1200x628.png"
+    },
+    {
+      "source": "EIA",
+      "titre": "Operators plan to increase nuclear capacity by 1 gigawatt by 2034 from planned uprates",
+      "lien": "https://www.eia.gov/todayinenergy/detail.php?id=68644",
+      "date": "2026-12-18T14:00:00+00:00",
+      "image": "https://www.eia.gov/todayinenergy/images/2026.12.18/main.png?1797619673"
+    },
+    {
       "source": "OilPrice",
       "titre": "China and India Want Escape Clauses in 2027 Gulf Oil Contracts",
       "lien": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html",
