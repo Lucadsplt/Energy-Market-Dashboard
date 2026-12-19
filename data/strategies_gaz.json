@@ -2091,11 +2091,11 @@
         },
         {
           "jours": 2,
-          "sharpe": -0.23
+          "sharpe": -0.24
         },
         {
           "jours": 3,
-          "sharpe": -0.18
+          "sharpe": -0.19
         },
         {
           "jours": 5,
@@ -2355,7 +2355,7 @@
       "actif": "\u00c9cart JKM \u2212 TTF",
       "regle": "M\u00eame principe sur l'arbitrage du GNL entre l'Asie et l'Europe.",
       "metriques": {
-        "annualise_pct": 13.6,
+        "annualise_pct": 13.7,
         "volatilite_pct": 25.4,
         "sharpe": 0.62,
         "max_drawdown_pct": -45.7,
@@ -2363,9 +2363,9 @@
         "jours_en_position_pct": 19
       },
       "metriques_sans_retard": {
-        "annualise_pct": 15.4,
+        "annualise_pct": 15.5,
         "volatilite_pct": 26.2,
-        "sharpe": 0.67,
+        "sharpe": 0.68,
         "max_drawdown_pct": -45.6,
         "trades": 41,
         "jours_en_position_pct": 19
@@ -2373,7 +2373,7 @@
       "retard": [
         {
           "jours": 0,
-          "sharpe": 0.67
+          "sharpe": 0.68
         },
         {
           "jours": 1,
@@ -2381,7 +2381,7 @@
         },
         {
           "jours": 2,
-          "sharpe": 0.43
+          "sharpe": 0.44
         },
         {
           "jours": 3,
@@ -2399,10 +2399,10 @@
         },
         {
           "nom": "2022\u20132026",
-          "sharpe": 0.81
+          "sharpe": 0.82
         }
       ],
-      "p_valeur": 0.009,
+      "p_valeur": 0.011,
       "verdict": "demontre",
       "explication": "Probabilit\u00e9 de hasard sous le seuil corrig\u00e9, r\u00e9sultat positif sur les deux sous-p\u00e9riodes et qui tient avec 3 jours de retard.",
       "courbe": {
@@ -2630,11 +2630,11 @@
           269.2,
           285.1,
           292.4,
-          319.3
+          321.9
         ]
       },
       "etat": {
-        "libelle": "Vendeur d'\u00e9cart : z-score de -1.0, on parie sur sa baisse",
+        "libelle": "Vendeur d'\u00e9cart : z-score de -1.2, on parie sur sa baisse",
         "depuis": "2026-12-14",
         "position": -1.0
       }

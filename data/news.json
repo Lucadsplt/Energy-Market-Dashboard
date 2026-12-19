@@ -2,6 +2,13 @@
   "articles": [
     {
       "source": "OilPrice",
+      "titre": "Can Elon Musk Really Launch Millions of Data Centers into Space?",
+      "lien": "https://oilprice.com/Energy/Energy-General/Can-Elon-Musk-Really-Launch-Millions-of-Data-Centers-into-Space.html",
+      "date": "2026-12-18T23:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-18_gyqssltuyo.jpg"
+    },
+    {
+      "source": "OilPrice",
       "titre": "Houthis Claim Attacks on Two Saudi Oil Refineries",
       "lien": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html",
       "date": "2026-12-18T21:30:00+00:00",
@@ -16561,13 +16568,6 @@
       "lien": "https://www.ifpenergiesnouvelles.fr/article/tableau-bord-marches-petroliers",
       "date": "2026-09-21T06:09:04+00:00",
       "image": null
-    },
-    {
-      "source": "Rigzone",
-      "titre": "European Commission Approves Grants for 3 Cross-Border RE Projects",
-      "lien": "https://www.rigzone.com/news/european_commission_approves_grants_for_3_crossborder_re_projects-20-sep-2026-184655-article/?rss=true",
-      "date": "2026-09-20T11:00:00+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/European-Commission-Approves-Grants-for-3-CrossBorder-RE-Projects-184655-1200x628.png"
     },
     {
       "source": "EIA",
