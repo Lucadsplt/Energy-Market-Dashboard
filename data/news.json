@@ -1,6 +1,55 @@
 {
   "articles": [
     {
+      "source": "Rigzone",
+      "titre": "EU Releases Around $3B Modernization Fund for Clean Energy",
+      "lien": "https://www.rigzone.com/news/eu_releases_around_3b_modernization_fund_for_clean_energy-20-dec-2026-185352-article/?rss=true",
+      "date": "2026-12-20T11:00:00+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/EU-Releases-Around-3B-Modernization-Fund-for-Clean-Energy-185352-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Germany May Need 50 New Power Plants to Keep the Lights On",
+      "lien": "https://oilprice.com/Energy/Energy-General/Germany-May-Need-50-New-Power-Plants-to-Keep-the-Lights-On.html",
+      "date": "2026-12-20T00:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-18_4bjmslsg7r.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "The AI Boom Is Fueling a New Copper Rush in Latin America",
+      "lien": "https://oilprice.com/Energy/Energy-General/The-AI-Boom-Is-Fueling-a-New-Copper-Rush-in-Latin-America.html",
+      "date": "2026-12-19T22:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-17_vk2pnsdc5h.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "MIT Is Testing Additives That Could Stretch U.S. Uranium Fuel Further",
+      "lien": "https://oilprice.com/Alternative-Energy/Nuclear-Power/MIT-Is-Testing-Additives-That-Could-Stretch-US-Uranium-Fuel-Further.html",
+      "date": "2026-12-19T20:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-18_0pbrwlfcia.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Sunlight Recycling Trick Could Dent China's Metals Grip",
+      "lien": "https://oilprice.com/Energy/Energy-General/Sunlight-Recycling-Trick-Could-Dent-Chinas-Metals-Grip.html",
+      "date": "2026-12-19T18:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-18_nyzcmscywe.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Australia’s Largest Untapped Gas Resource Faces a Funding Crunch",
+      "lien": "https://oilprice.com/Energy/Energy-General/Australias-Largest-Untapped-Gas-Resource-Faces-a-Funding-Crunch.html",
+      "date": "2026-12-19T16:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-17_liujk90bvz.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "EU Forces Board Another Russian Shadow Fleet Tanker",
+      "lien": "https://www.rigzone.com/news/wire/eu_forces_board_another_russian_shadow_fleet_tanker-19-dec-2026-185353-article/?rss=true",
+      "date": "2026-12-19T12:00:00+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/EU-Forces-Board-Another-Russian-Shadow-Fleet-Tanker-185353-1200x628.png"
+    },
+    {
       "source": "OilPrice",
       "titre": "Can Elon Musk Really Launch Millions of Data Centers into Space?",
       "lien": "https://oilprice.com/Energy/Energy-General/Can-Elon-Musk-Really-Launch-Millions-of-Data-Centers-into-Space.html",
@@ -16519,55 +16568,6 @@
       "lien": "https://oilprice.com/Latest-Energy-News/World-News/Trafigura-Launches-Volare-Shipping-to-Cash-In-on-Record-Tanker-Rates.html",
       "date": "2026-09-21T12:30:00+00:00",
       "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-21_46lhpx92us.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Norway's Arctic Oil Pitch Falls Flat in Brussels",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Norways-Arctic-Oil-Pitch-Falls-Flat-in-Brussels.html",
-      "date": "2026-09-21T11:30:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-21_4bcvyxkf1p.jpg"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Naftogaz Secures Polish Deals for Energy Supply to Ukraine",
-      "lien": "https://www.rigzone.com/news/naftogaz_secures_polish_deals_for_energy_supply_to_ukraine-21-sep-2026-184661-article/?rss=true",
-      "date": "2026-09-21T11:15:32+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Naftogaz-Secures-Polish-Deals-for-Energy-Supply-to-Ukraine-184661-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Has the Oil Market Changed Forever?",
-      "lien": "https://www.rigzone.com/news/has_the_oil_market_changed_forever-21-sep-2026-184660-article/?rss=true",
-      "date": "2026-09-21T10:33:37+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Has-the-Oil-Market-Changed-Forever-184660-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "BP to Further Sell Down Browse Project Stake to Osaka Gas",
-      "lien": "https://www.rigzone.com/news/bp_to_further_sell_down_browse_project_stake_to_osaka_gas-21-sep-2026-184659-article/?rss=true",
-      "date": "2026-09-21T08:59:10+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/BP-to-Further-Sell-Down-Browse-Project-Stake-to-Osaka-Gas-184659-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "JPM Analysts No Longer Have USA-Iran Conflict Baseline",
-      "lien": "https://www.rigzone.com/news/jpm_analysts_no_longer_have_usairan_conflict_baseline-21-sep-2026-184650-article/?rss=true",
-      "date": "2026-09-21T08:28:48+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/JPM-Analysts-No-Longer-Have-USAIran-Conflict-Baseline-184650-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Moscow Refinery Hit in Major Drone Attack by Ukraine",
-      "lien": "https://www.rigzone.com/news/wire/moscow_refinery_hit_in_major_drone_attack_by_ukraine-21-sep-2026-184658-article/?rss=true",
-      "date": "2026-09-21T08:18:18+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Moscow-Refinery-Hit-in-Major-Drone-Attack-by-Ukraine-184658-1200x628.png"
-    },
-    {
-      "source": "IFPEN",
-      "titre": "Tableau de bord - Marchés pétroliers",
-      "lien": "https://www.ifpenergiesnouvelles.fr/article/tableau-bord-marches-petroliers",
-      "date": "2026-09-21T06:09:04+00:00",
-      "image": null
     },
     {
       "source": "EIA",
