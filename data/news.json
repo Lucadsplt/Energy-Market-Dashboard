@@ -1,11 +1,74 @@
 {
   "articles": [
     {
+      "source": "Oil & Gas Journal",
+      "titre": "FERC approves gas pipeline projects, moves to implement permitting law",
+      "lien": "https://www.ogj.com/general-interest/government/news/55426520/ferc-approves-gas-pipeline-projects-moves-to-implement-permitting-law",
+      "date": "2026-12-21T16:43:47+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Russia’s LNG Output Remains Flat at 32.9 Million Tons as EU Ban Looms",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Russias-LNG-Output-Remains-Flat-at-329-Million-Tons-as-EU-Ban-Looms.html",
+      "date": "2026-12-21T16:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-21_g4xwot7juo.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "The $500 Billion U.S.-India Deal Targeting China’s Rare Earth Dominance",
+      "lien": "https://oilprice.com/Geopolitics/Asia/The-500-Billion-US-India-Deal-Targeting-Chinas-Rare-Earth-Dominance.html",
+      "date": "2026-12-21T16:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-21_yiom75xo6z.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Hess Midstream to become Rockcrest Infrastructure, trade under RKST ticker",
+      "lien": "https://www.ogj.com/general-interest/news/55426489/hess-midstream-to-become-rockcrest-infrastructure-trade-under-rkst-ticker",
+      "date": "2026-12-21T15:55:04+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Australia’s Gas Earnings to Top Gold Exports as LNG Prices Soar",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Australias-Gas-Earnings-to-Top-Gold-Exports-as-LNG-Prices-Soar.html",
+      "date": "2026-12-21T15:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-21_gt15cj0yji.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "China Becomes Even More Dependent on USA Ethane",
+      "lien": "https://www.rigzone.com/news/wire/china_becomes_even_more_dependent_on_usa_ethane-21-dec-2026-185363-article/?rss=true",
+      "date": "2026-12-21T15:24:29+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/China-Becomes-Even-More-Dependent-on-USA-Ethane-185363-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Ukraine Hits Crimea Bridge as Russia Pounds Power Grid Ahead of Holiday Truce",
+      "lien": "https://oilprice.com/Geopolitics/Europe/Ukraine-Hits-Crimea-Bridge-as-Russia-Pounds-Power-Grid-Ahead-of-Holiday-Truce.html",
+      "date": "2026-12-21T15:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-20_xpi73u0axh.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "TotalEnergies Bolsters US LNG Foothold with New NextDecade Deal",
+      "lien": "https://www.rigzone.com/news/totalenergies_bolsters_us_lng_foothold_with_new_nextdecade_deal-21-dec-2026-185362-article/?rss=true",
+      "date": "2026-12-21T14:34:48+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/TotalEnergies-Bolsters-US-LNG-Foothold-with-New-NextDecade-Deal-185362-1200x628.png"
+    },
+    {
       "source": "OilPrice",
       "titre": "Libyan Firm Boasts More Oil and Gas at Al-Khair Field",
       "lien": "https://oilprice.com/Latest-Energy-News/World-News/Libyan-Firm-Boasts-More-Oil-and-Gas-at-Al-Khair-Field.html",
       "date": "2026-12-21T14:00:00+00:00",
       "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-21_nbxtjqs9jn.jpg"
+    },
+    {
+      "source": "EIA",
+      "titre": "EU natural gas storage levels are the lowest since 2012",
+      "lien": "https://www.eia.gov/todayinenergy/detail.php?id=68645",
+      "date": "2026-12-21T14:00:00+00:00",
+      "image": null
     },
     {
       "source": "OilPrice",
@@ -16400,27 +16463,6 @@
       "lien": "https://oilprice.com/Metals/Commodities/Beijing-Tightens-Rare-Earth-Flow-Ahead-Of-Washington-Summit-With-Trump.html",
       "date": "2026-09-22T17:00:00+00:00",
       "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-22_lhorboge6d.jpg"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "ESENTIA to acquire Guadalajara-Manzanillo natural gas pipeline system",
-      "lien": "https://www.ogj.com/pipelines-transportation/pipelines/news/55406850/esentia-to-acquire-guadalajara-manzanillo-natural-gas-pipeline-system",
-      "date": "2026-09-22T15:56:25+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/09/6ab29c2fceb39a7769fe24f7-tcenergymexico.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "US DOE to Award $99MM to Geothermal Innovation, Exploration Projects",
-      "lien": "https://www.rigzone.com/news/us_doe_to_award_99mm_to_geothermal_innovation_exploration_projects-22-sep-2026-184677-article/?rss=true",
-      "date": "2026-09-22T14:43:11+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/US-DOE-to-Award-99MM-to-Geothermal-Innovation-Exploration-Projects-184677-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Global Upstream M&A Activity Set to Exceed 2025 Total",
-      "lien": "https://www.rigzone.com/news/global_upstream_ma_activity_set_to_exceed_2025_total-22-sep-2026-184676-article/?rss=true",
-      "date": "2026-09-22T14:36:20+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Global-Upstream-MA-Activity-Set-to-Exceed-2025-Total-184676-1200x628.png"
     },
     {
       "source": "EIA",
