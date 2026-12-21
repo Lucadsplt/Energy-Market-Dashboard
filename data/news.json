@@ -1,6 +1,97 @@
 {
   "articles": [
     {
+      "source": "OilPrice",
+      "titre": "Saudi Arabia Overtakes Russia as China’s Top Oil Supplier in November",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/Saudi-Arabia-Overtakes-Russia-as-Chinas-Top-Oil-Supplier-in-November.html",
+      "date": "2026-12-21T23:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-21_bpqhikbois.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "BAAJA Cuts Federal Red Tape, but Solar's Real Bottleneck Is Local",
+      "lien": "https://oilprice.com/Alternative-Energy/Solar-Energy/BAAJA-Cuts-Federal-Red-Tape-but-Solars-Real-Bottleneck-Is-Local.html",
+      "date": "2026-12-21T22:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-21_rpy7imttkn.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Big Oil Resists Spending Spree Despite Record 2026 Windfall",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/Big-Oil-Resists-Spending-Spree-Despite-Record-2026-Windfall.html",
+      "date": "2026-12-21T21:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-21_scxmzpg92g.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Oil Extends Gains as Supply Risks Mount",
+      "lien": "https://www.rigzone.com/news/wire/oil_extends_gains_as_supply_risks_mount-21-dec-2026-185368-article/?rss=true",
+      "date": "2026-12-21T20:25:35+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Oil-Extends-Gains-as-Supply-Risks-Mount-185368-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Can NABEP’s Oil Expansion Help Revive Venezuela?",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/Venezuelas-Oil-Revival-Raises-Questions-Over-Who-Really-Benefits.html",
+      "date": "2026-12-21T20:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-21_gun0xjeyb6.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Refinery Attacks Push Russia Oil Output to 23 Year Low",
+      "lien": "https://www.rigzone.com/news/wire/refinery_attacks_push_russia_oil_output_to_23_year_low-21-dec-2026-185364-article/?rss=true",
+      "date": "2026-12-21T20:00:00+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Refinery-Attacks-Push-Russia-Oil-Output-to-23-Year-Low-185364-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Saudi Arabia Pumps More Crude Than in January but Exports Less",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/Saudi-Arabia-Pumps-More-Crude-Than-in-January-but-Exports-Less.html",
+      "date": "2026-12-21T19:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-21_uglfoiohf7.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Central Asia Faces a Winter Fuel Crisis as Supplies Run Short",
+      "lien": "https://oilprice.com/Energy/Energy-General/Central-Asia-Faces-a-Winter-Fuel-Crisis-as-Supplies-Run-Short.html",
+      "date": "2026-12-21T19:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-20_ql5lakwojh.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "ExxonMobil Wins Brazil's First Bacalhau Cargo Since Shutdown",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/ExxonMobil-Wins-Brazils-First-Bacalhau-Cargo-Since-Shutdown.html",
+      "date": "2026-12-21T18:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-21_atnbhiinto.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Why Colombia Cannot Bomb Its Way Out of the Cocaine Crisis",
+      "lien": "https://oilprice.com/Geopolitics/South-America/Why-Colombia-Cannot-Bomb-Its-Way-Out-of-the-Cocaine-Crisis.html",
+      "date": "2026-12-21T18:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-20_omyrtuu6ht.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Washington Moves Against Cuba's Solar Supply",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Washington-Moves-Against-Cubas-Solar-Supply.html",
+      "date": "2026-12-21T17:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-21_rhzw1t7vas.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "The US Microreactor Race Heats Up With $465 Million in Fresh Funding",
+      "lien": "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-US-Microreactor-Race-Heats-Up-With-465-Million-in-Fresh-Funding.html",
+      "date": "2026-12-21T17:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-20_3hs4xzayqt.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Tamboran Resources names Kokoski COO",
+      "lien": "https://www.ogj.com/general-interest/personnel-moves-promotions/news/55426503/tamboran-resources-names-kokoski-coo",
+      "date": "2026-12-21T16:50:23+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
+    },
+    {
       "source": "Oil & Gas Journal",
       "titre": "FERC approves gas pipeline projects, moves to implement permitting law",
       "lien": "https://www.ogj.com/general-interest/government/news/55426520/ferc-approves-gas-pipeline-projects-moves-to-implement-permitting-law",
@@ -15,6 +106,13 @@
       "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-21_g4xwot7juo.jpg"
     },
     {
+      "source": "Rigzone",
+      "titre": "Drilling Completed for Romania's Neptun Deep Gas Project",
+      "lien": "https://www.rigzone.com/news/drilling_completed_for_romanias_neptun_deep_gas_project-21-dec-2026-185367-article/?rss=true",
+      "date": "2026-12-21T16:17:07+00:00",
+      "image": "https://images.rigzone.com/images/rz-facebook.jpg"
+    },
+    {
       "source": "OilPrice",
       "titre": "The $500 Billion U.S.-India Deal Targeting China’s Rare Earth Dominance",
       "lien": "https://oilprice.com/Geopolitics/Asia/The-500-Billion-US-India-Deal-Targeting-Chinas-Rare-Earth-Dominance.html",
@@ -27,6 +125,20 @@
       "lien": "https://www.ogj.com/general-interest/news/55426489/hess-midstream-to-become-rockcrest-infrastructure-trade-under-rkst-ticker",
       "date": "2026-12-21T15:55:04+00:00",
       "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Equinor Eyes 2027 Investment Decision on Amended Wisting Project",
+      "lien": "https://www.rigzone.com/news/equinor_eyes_2027_investment_decision_on_amended_wisting_project-21-dec-2026-185366-article/?rss=true",
+      "date": "2026-12-21T15:49:55+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Equinor-Eyes-2027-Investment-Decision-on-Amended-Wisting-Project-185366-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "North America Cuts Almost 20 Rigs Week on Week",
+      "lien": "https://www.rigzone.com/news/north_america_cuts_almost_20_rigs_week_on_week-21-dec-2026-185365-article/?rss=true",
+      "date": "2026-12-21T15:35:24+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/North-America-Cuts-Almost-20-Rigs-Week-on-Week-185365-1200x628.png"
     },
     {
       "source": "OilPrice",
@@ -16386,83 +16498,6 @@
       "lien": "https://oilprice.com/Energy/Natural-Gas/Washington-Needs-This-LNG-Deal-More-Than-Beijing-Does.html",
       "date": "2026-09-23T00:00:00+00:00",
       "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-22_ezc8swf4mt.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Trump Proposes $5 Billion Fund to Rebuild Gulf Energy Infrastructure",
-      "lien": "https://oilprice.com/Energy/Energy-General/Trump-Proposes-5-Billion-Fund-to-Rebuild-Gulf-Energy-Infrastructure.html",
-      "date": "2026-09-22T23:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-22_0mfci79se3.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Is China’s Secret Power Advantage About To Trigger An 89% Crash In U.S. AI Stock",
-      "lien": "https://oilprice.com/Energy/Energy-General/Is-Chinas-Secret-Power-Advantage-About-To-Trigger-An-89-Crash-In-US-AI-Stock.html",
-      "date": "2026-09-22T22:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-22_17lzokhjke.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "US Gasoline, Distillate Inventories Continue to Fall as Crude Stocks Hold",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/US-Gasoline-Distillate-Inventories-Continue-to-Fall-as-Crude-Stocks-Hold.html",
-      "date": "2026-09-22T21:08:45+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-22_qvryr3u7wo.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Global Energy Demand Set to Jump 60% by 2060 as Developing Nations Power Up",
-      "lien": "https://oilprice.com/Energy/Energy-General/Global-Energy-Demand-Set-to-Jump-60-by-2060-as-Developing-Nations-Power-Up.html",
-      "date": "2026-09-22T21:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-22_24wdfttvvr.jpg"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Oil Dips as Saudi Pipeline Restarts",
-      "lien": "https://www.rigzone.com/news/wire/oil_dips_as_saudi_pipeline_restarts-22-sep-2026-184678-article/?rss=true",
-      "date": "2026-09-22T20:09:57+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Oil-Dips-as-Saudi-Pipeline-Restarts-184678-1200x628.png"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Norway’s Liquids Output Rebounds by Nearly 100,000 Bpd—but Still Trails 2025",
-      "lien": "https://oilprice.com/Energy/Crude-Oil/Norways-Liquids-Output-Rebounds-by-Nearly-100000-Bpdbut-Still-Trails-2025.html",
-      "date": "2026-09-22T20:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-22_6vm7bbmrij.jpg"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Macron Urges EU to Relax Diesel Rules",
-      "lien": "https://www.rigzone.com/news/wire/macron_urges_eu_to_relax_diesel_rules-22-sep-2026-184675-article/?rss=true",
-      "date": "2026-09-22T20:00:00+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Macron-Urges-EU-to-Relax-Diesel-Rules-184675-1200x628.png"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "The U.S. Has More Leverage in Iraq Than It Thinks",
-      "lien": "https://oilprice.com/Geopolitics/Middle-East/The-US-Has-More-Leverage-in-Iraq-Than-It-Thinks.html",
-      "date": "2026-09-22T19:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-22_q9tsunbf1l.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Nuclear Safety Brings America Into Russia's Uzbek Energy Project",
-      "lien": "https://oilprice.com/Energy/Energy-General/Nuclear-Safety-Brings-America-Into-Russias-Uzbek-Energy-Project.html",
-      "date": "2026-09-22T18:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-21_n5e0vpgz2f.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "India’s Russian Oil Imports Slide as Refiners Hunt for Alternatives",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Russian-Oil-Imports-Slide-as-Refiners-Hunt-for-Alternatives.html",
-      "date": "2026-09-22T17:30:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-22_zy0riqwm69.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Beijing Tightens Rare Earth Flow Ahead Of Washington Summit With Trump",
-      "lien": "https://oilprice.com/Metals/Commodities/Beijing-Tightens-Rare-Earth-Flow-Ahead-Of-Washington-Summit-With-Trump.html",
-      "date": "2026-09-22T17:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-22_lhorboge6d.jpg"
     },
     {
       "source": "EIA",
