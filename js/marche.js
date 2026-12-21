@@ -6,6 +6,8 @@ const MOIS_ABR = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "ao
 
 // ---------- Petits utilitaires ----------
 const lireJson = nom => fetch(`data/${nom}.json`, { cache: "no-cache" }).then(r => (r.ok ? r.json() : null)).catch(() => null);
+// Relevé horaire des navires (Open Waters AIS), publié sur la branche live-data
+const URL_AIS = "https://raw.githubusercontent.com/Lucadsplt/Energy-Market-Dashboard/live-data/tankers.json";
 const sansVide = serie => serie.filter(v => v !== null && v !== undefined);
 const fr = (x, d = 2) => Number(x).toFixed(d).replace(".", ",");
 const signe = x => (x > 0 ? "+" : x < 0 ? "−" : "");
@@ -167,27 +169,29 @@ function afficherSignaux({ live, oa, ga, mar }) {
         el.addEventListener("click", () => afficherOnglet(el.dataset.aller)));
 }
 
-function afficherFraicheur({ live, oil, gas, elec, mar, meta }) {
+function afficherFraicheur({ live, oil, gas, elec, mar, ais, meta }) {
     const dernierJour = (donnees, cle) => courte(donnees.dates[donnees.series[cle].map(v => v !== null).lastIndexOf(true)]);
     const lignes = [];
     if (live) lignes.push(["Contrats à terme pétrole (Yahoo)", heureLocale(live.brent.heure_utc) + ", différé"]);
     if (oil) lignes.push(["Pétrole spot (FRED)", "au " + dernierJour(oil, "brent") + ", retard ~1 sem."]);
     if (gas) lignes.push(["Gaz et GNL (Yahoo)", "au " + dernierJour(gas, "ttf")]);
     if (elec) lignes.push(["Électricité (ENTSO-E)", courte(elec.dates[elec.dates.length - 1])]);
-    if (mar) lignes.push(["Trafic maritime (FMI)", "au " + courte(mar.derniere_date)]);
+    if (mar) lignes.push(["Détroits (FMI PortWatch)", "au " + courte(mar.derniere_date) + ", hebdomadaire"]);
+    if (ais) lignes.push(["Positions des navires (AIS)", heureLocale(ais.releve_utc)]);
     if (meta) lignes.push(["Dernière mise à jour du site", heureLocale(meta.maj)]);
     document.getElementById("fraicheur").innerHTML =
         lignes.map(([nom, valeur]) => `<div class="ligne-fraicheur"><span>${nom}</span><span>${valeur}</span></div>`).join("");
 }
 
 window.addEventListener("load", () => {
-    Promise.all(["oil_live", "oil", "gas", "electricity", "oil_analysis", "gas_analysis", "maritime", "meta"].map(lireJson))
-        .then(([live, oil, gas, elec, oa, ga, mar, meta]) => {
+    const lireAis = fetch(URL_AIS, { cache: "no-cache" }).then(r => (r.ok ? r.json() : null)).catch(() => null);
+    Promise.all([...["oil_live", "oil", "gas", "electricity", "oil_analysis", "gas_analysis", "maritime", "meta"].map(lireJson), lireAis])
+        .then(([live, oil, gas, elec, oa, ga, mar, meta, ais]) => {
             const lignes = construireLignes({ live, oil, gas, elec });
             afficherTableau(lignes);
             afficherBandeau(lignes);
             afficherSignaux({ live, oa, ga, mar });
-            afficherFraicheur({ live, oil, gas, elec, mar, meta });
+            afficherFraicheur({ live, oil, gas, elec, mar, ais, meta });
         })
         .catch(e => console.error("Page Marchés :", e));
 });
