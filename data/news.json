@@ -2,6 +2,34 @@
   "articles": [
     {
       "source": "OilPrice",
+      "titre": "Japan Redraws Fukushima Cleanup Plan as 2051 Deadline Wobbles",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Japan-Redraws-Fukushima-Cleanup-Plan-as-2051-Deadline-Wobbles.html",
+      "date": "2026-12-22T14:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-22_k9u08grwvb.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Nigeria to Start Building Refined Oil Stocks as Buffers Thin Out",
+      "lien": "https://www.rigzone.com/news/nigeria_to_start_building_refined_oil_stocks_as_buffers_thin_out-22-dec-2026-185373-article/?rss=true",
+      "date": "2026-12-22T13:50:45+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Nigeria-to-Start-Building-Refined-Oil-Stocks-as-Buffers-Thin-Out-185373-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Russia Launches Production at Giant Arctic Gas Field",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Launches-Production-at-Giant-Arctic-Gas-Field.html",
+      "date": "2026-12-22T13:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-22_zsvyxsvke9.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Where Could Oil Price Go Without OPEC+?",
+      "lien": "https://www.rigzone.com/news/where_could_oil_price_go_without_opec-22-dec-2026-185372-article/?rss=true",
+      "date": "2026-12-22T12:48:07+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Where-Could-Oil-Price-Go-Without-OPEC-185372-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
       "titre": "QatarEnergy Signs LNG Supply Deal with South Korea’s KOGAS",
       "lien": "https://oilprice.com/Latest-Energy-News/World-News/QatarEnergy-Signs-LNG-Supply-Deal-with-South-Koreas-KOGAS.html",
       "date": "2026-12-22T12:30:00+00:00",
@@ -16470,34 +16498,6 @@
       "lien": "https://oilprice.com/Latest-Energy-News/World-News/Glencore-Joins-Project-Vault-With-500-Million-Cobalt-Commitment.html",
       "date": "2026-09-23T15:30:00+00:00",
       "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-23_obeq0u7lfb.jpg"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Shell Exits BP's Na Kika Platform in US Gulf",
-      "lien": "https://www.rigzone.com/news/shell_exits_bps_na_kika_platform_in_us_gulf-23-sep-2026-184688-article/?rss=true",
-      "date": "2026-09-23T14:52:04+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Shell-Exits-BPs-Na-Kika-Platform-in-US-Gulf-184688-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "EIA Raises USA Oil Production Forecasts for 2026, 2027",
-      "lien": "https://www.rigzone.com/news/eia_raises_usa_oil_production_forecasts_for_2026_2027-23-sep-2026-184687-article/?rss=true",
-      "date": "2026-09-23T14:30:42+00:00",
-      "image": "https://images.rigzone.com/images/rz-facebook.jpg"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Czechia's MND Set to Expand Production Activities in Ukraine",
-      "lien": "https://www.rigzone.com/news/czechias_mnd_set_to_expand_production_activities_in_ukraine-23-sep-2026-184686-article/?rss=true",
-      "date": "2026-09-23T13:59:45+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Czechias-MND-Set-to-Expand-Production-Activities-in-Ukraine-184686-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Imperial Oil Chief Calls for Alberta to Reject Separatism",
-      "lien": "https://www.rigzone.com/news/wire/imperial_oil_chief_calls_for_alberta_to_reject_separatism-23-sep-2026-184684-article/?rss=true",
-      "date": "2026-09-23T13:25:57+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Imperial-Oil-Chief-Calls-for-Alberta-to-Reject-Separatism-184684-1200x628.png"
     },
     {
       "source": "EIA",
