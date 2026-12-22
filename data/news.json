@@ -2,6 +2,83 @@
   "articles": [
     {
       "source": "OilPrice",
+      "titre": "QatarEnergy Signs LNG Supply Deal with South Korea’s KOGAS",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/QatarEnergy-Signs-LNG-Supply-Deal-with-South-Koreas-KOGAS.html",
+      "date": "2026-12-22T12:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-22_di812sb6l9.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Oil's $90 Battle Raises Uncomfortable Demand Question",
+      "lien": "https://www.rigzone.com/news/oils_90_battle_raises_uncomfortable_demand_question-22-dec-2026-185371-article/?rss=true",
+      "date": "2026-12-22T11:35:50+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Oils-90-Battle-Raises-Uncomfortable-Demand-Question-185371-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "European Gas Prices Near Four-Month Low as U.S. LNG Floods In",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Near-Four-Month-Low-as-US-LNG-Floods-In.html",
+      "date": "2026-12-22T11:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-22_jtykl9xw8m.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "QatarEnergy Inks New Deal to Supply LNG to South Korea",
+      "lien": "https://www.rigzone.com/news/qatarenergy_inks_new_deal_to_supply_lng_to_south_korea-22-dec-2026-185370-article/?rss=true",
+      "date": "2026-12-22T10:25:37+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/QatarEnergy-Inks-New-Deal-to-Supply-LNG-to-South-Korea-185370-1200x628.png"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Oil and Gas in 2026: OGJ editors on markets, investment, AI, and more",
+      "lien": "https://www.ogj.com/general-interest/podcast/55424123/oil-and-gas-in-2026-ogj-editors-on-markets-investment-ai-and-more",
+      "date": "2026-12-22T10:00:00+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/12/6b21cd5604382c03d9d2f0fe-261215418200560__valio84sl__dreamstime.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
+      "date": "2026-12-22T09:45:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-22_xljkhywrq5.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "EVs Close In on 25% of Europe’s New Car Market",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/EVs-Close-In-on-25-of-Europes-New-Car-Market.html",
+      "date": "2026-12-22T08:45:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-22_nxpmr18bhv.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "RBC Challenges 2027 Oil Glut Forecasts and Warns of $120 Crude",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/RBC-Challenges-2027-Oil-Glut-Forecasts-and-Warns-of-120-Crude.html",
+      "date": "2026-12-22T07:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-22_fuu57eahqe.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "China in Talks to Help Secure $20B Argentina LNG Financing",
+      "lien": "https://www.rigzone.com/news/wire/china_in_talks_to_help_secure_20b_argentina_lng_financing-22-dec-2026-185369-article/?rss=true",
+      "date": "2026-12-22T07:22:09+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/China-in-Talks-to-Help-Secure-20B-Argentina-LNG-Financing-185369-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Oil Prices Slip as Saudi Crude Exports Hit an Eight-Month High",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Saudi-Crude-Exports-Hit-an-Eight-Month-High.html",
+      "date": "2026-12-22T05:50:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-21_zp7pa98ner.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "China Ships 505 Kilograms of Gallium to a U.S. Market That Needs 20 Tons",
+      "lien": "https://oilprice.com/Metals/Commodities/China-Ships-505-Kilograms-of-Gallium-to-a-US-Market-That-Needs-20-Tons.html",
+      "date": "2026-12-22T00:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-21_dmccvhqjjr.jpg"
+    },
+    {
+      "source": "OilPrice",
       "titre": "Saudi Arabia Overtakes Russia as China’s Top Oil Supplier in November",
       "lien": "https://oilprice.com/Energy/Crude-Oil/Saudi-Arabia-Overtakes-Russia-as-Chinas-Top-Oil-Supplier-in-November.html",
       "date": "2026-12-21T23:00:00+00:00",
@@ -16421,83 +16498,6 @@
       "lien": "https://www.rigzone.com/news/wire/imperial_oil_chief_calls_for_alberta_to_reject_separatism-23-sep-2026-184684-article/?rss=true",
       "date": "2026-09-23T13:25:57+00:00",
       "image": "https://images.rigzone.com/images/news/articles/Imperial-Oil-Chief-Calls-for-Alberta-to-Reject-Separatism-184684-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "TotalEnergies Approves New Upstream Project for Nigeria LNG",
-      "lien": "https://www.rigzone.com/news/totalenergies_approves_new_upstream_project_for_nigeria_lng-23-sep-2026-184683-article/?rss=true",
-      "date": "2026-09-23T13:17:16+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/TotalEnergies-Approves-New-Upstream-Project-for-Nigeria-LNG-184683-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "USA-Iran Conflict Changes Definition of Available Barrel",
-      "lien": "https://www.rigzone.com/news/usairan_conflict_changes_definition_of_available_barrel-23-sep-2026-184682-article/?rss=true",
-      "date": "2026-09-23T11:28:33+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/USAIran-Conflict-Changes-Definition-of-Available-Barrel-184682-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "European Commission Proposes Energy Efficiency Rating for Data Centers",
-      "lien": "https://www.rigzone.com/news/european_commission_proposes_energy_efficiency_rating_for_data_centers-23-sep-2026-184681-article/?rss=true",
-      "date": "2026-09-23T11:13:38+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/European-Commission-Proposes-Energy-Efficiency-Rating-for-Data-Centers-184681-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "A Critical Week for Oil",
-      "lien": "https://www.rigzone.com/news/a_critical_week_for_oil-23-sep-2026-184680-article/?rss=true",
-      "date": "2026-09-23T10:22:35+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/A-Critical-Week-for-Oil-184680-1200x628.png"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Oil Set for Longest Losing Streak Since August 2025",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Set-for-Longest-Losing-Streak-Since-August-2025.html",
-      "date": "2026-09-23T10:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-23_hqjvcuwbdn.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "$100 Brent Keeping China's Oil Buying in Check, Goldman Says",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/100-Brent-Keeping-Chinas-Oil-Buying-in-Check-Goldman-Says.html",
-      "date": "2026-09-23T09:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-23_8potnbkz14.jpg"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Engineers India to Deliver $16B Kenya Refinery",
-      "lien": "https://www.rigzone.com/news/wire/engineers_india_to_deliver_16b_kenya_refinery-23-sep-2026-184679-article/?rss=true",
-      "date": "2026-09-23T08:29:08+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Engineers-India-to-Deliver-16B-Kenya-Refinery-184679-1200x628.png"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Michigan Judge Tosses State's Antitrust Suit Against Big Oil",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Michigan-Judge-Tosses-States-Antitrust-Suit-Against-Big-Oil.html",
-      "date": "2026-09-23T08:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-23_r1lra9jcew.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "South Korea Aims to Cut Middle East Crude Reliance to 50% by 2035",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/South-Korea-Aims-to-Cut-Middle-East-Crude-Reliance-to-50-by-2035.html",
-      "date": "2026-09-23T06:29:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-23_5xk3ilheze.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Trump Backs Diesel Export Ban as Prices Hit Record Highs",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Trump-Backs-Diesel-Export-Ban-as-Prices-Hit-Record-Highs.html",
-      "date": "2026-09-23T05:35:19+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-23_wyonl9ch0g.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Washington Needs This LNG Deal More Than Beijing Does",
-      "lien": "https://oilprice.com/Energy/Natural-Gas/Washington-Needs-This-LNG-Deal-More-Than-Beijing-Does.html",
-      "date": "2026-09-23T00:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-22_ezc8swf4mt.jpg"
     },
     {
       "source": "EIA",
