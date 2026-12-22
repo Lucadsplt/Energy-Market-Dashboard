@@ -2,6 +2,118 @@
   "articles": [
     {
       "source": "OilPrice",
+      "titre": "Iraq’s Oil Smuggling Crackdown Could Make or Break Its Prime Minister",
+      "lien": "https://oilprice.com/Geopolitics/Middle-East/Iraqs-Oil-Smuggling-Crackdown-Could-Make-or-Break-Its-Prime-Minister.html",
+      "date": "2026-12-22T20:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-22_kfr1qzwsng.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "bp signs agreement to explore deepwater offshore Gabon",
+      "lien": "https://www.ogj.com/exploration-development/news/55426844/bp-signs-agreement-to-explore-deepwater-offshore-gabon",
+      "date": "2026-12-22T19:22:43+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Perenco discovers oil in Cuu Long basin",
+      "lien": "https://www.ogj.com/drilling-production/news/55426854/perenco-discovers-oil-in-cuu-long-basin",
+      "date": "2026-12-22T19:21:19+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Shell starts well program in northeastern Venezuela",
+      "lien": "https://www.ogj.com/drilling-production/news/55426849/shell-starts-well-program-in-northeastern-venezuela",
+      "date": "2026-12-22T19:18:00+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "American Nuclear Giant Eyes 680 MW Power Plant in Uzbekistan",
+      "lien": "https://oilprice.com/Alternative-Energy/Nuclear-Power/American-Nuclear-Giant-Eyes-680-MW-Power-Plant-in-Uzbekistan.html",
+      "date": "2026-12-22T19:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-22_goeji8pfoz.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Nigeria Bets $2.5 Billion on Turning Wasted Gas Into Exports",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-Bets-25-Billion-on-Turning-Wasted-Gas-Into-Exports.html",
+      "date": "2026-12-22T18:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-22_5wmlcdyuor.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Rubio Suggests the Iran War Is Becoming the New Normal for Global Oil Markets",
+      "lien": "https://oilprice.com/Energy/Energy-General/Rubio-Suggests-the-Iran-War-Is-Becoming-the-New-Normal-for-Global-Oil-Markets.html",
+      "date": "2026-12-22T18:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-22_1lvrmancip.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Shell Ditches More Renewable Energy Assets",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Shell-Ditches-More-Renewable-Energy-Assets.html",
+      "date": "2026-12-22T17:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-22_w5kjuytlwo.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Brent Surges to $94 in Pre-Christmas Rally",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/Brent-Surges-to-94-in-Pre-Christmas-Rally.html",
+      "date": "2026-12-22T16:39:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-22_jm5wxifjvt.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "France Urges Fuel Retailers to Maintain Discounts until End of February",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/France-Urges-Fuel-Retailers-to-Maintain-Discounts-until-End-of-February.html",
+      "date": "2026-12-22T16:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-22_ee4bgcqvh8.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Delek US, PBF Energy Refineries Bag $26MM in Defense Production Funding",
+      "lien": "https://www.rigzone.com/news/delek_us_pbf_energy_refineries_bag_26mm_in_defense_production_funding-22-dec-2026-185378-article/?rss=true",
+      "date": "2026-12-22T16:05:50+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Delek-US-PBF-Energy-Refineries-Bag-26MM-in-Defense-Production-Funding-185378-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Norway’s Oil Production Plunges Nearly 9% as Europe Heads Into Peak Winter",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/Norways-Oil-Production-Plunges-Nearly-9-as-Europe-Heads-Into-Peak-Winter.html",
+      "date": "2026-12-22T16:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-22_580z7pvwxi.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Big Tech Emissions Soar on Growing AI Demand",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Big-Tech-Emissions-Soar-on-Growing-AI-Demand.html",
+      "date": "2026-12-22T15:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-22_b18j9kgxhe.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "U.S. Intelligence Links Russia to Deadly Blasts at Major European TNT Plant",
+      "lien": "https://oilprice.com/Geopolitics/Europe/US-Intelligence-Links-Russia-to-Deadly-Blasts-at-Major-European-TNT-Plant.html",
+      "date": "2026-12-22T15:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-22_qxjiyk9l53.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Saudi Port Attacked as Houthis Step Up Strikes",
+      "lien": "https://www.rigzone.com/news/wire/saudi_port_attacked_as_houthis_step_up_strikes-22-dec-2026-185375-article/?rss=true",
+      "date": "2026-12-22T14:55:38+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Saudi-Port-Attacked-as-Houthis-Step-Up-Strikes-185375-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "USA Aims to Boost Refining by 40K Barrels a Day",
+      "lien": "https://www.rigzone.com/news/wire/usa_aims_to_boost_refining_by_40k_barrels_a_day-22-dec-2026-185374-article/?rss=true",
+      "date": "2026-12-22T14:47:42+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/USA-Aims-to-Boost-Refining-by-40K-Barrels-a-Day-185374-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
       "titre": "Japan Redraws Fukushima Cleanup Plan as 2051 Deadline Wobbles",
       "lien": "https://oilprice.com/Latest-Energy-News/World-News/Japan-Redraws-Fukushima-Cleanup-Plan-as-2051-Deadline-Wobbles.html",
       "date": "2026-12-22T14:30:00+00:00",
@@ -16344,160 +16456,6 @@
       "lien": "https://oilprice.com/Energy/Energy-General/Chinas-Newest-Power-Plant-Swaps-Steam-for-Supercritical-CO2.html",
       "date": "2026-09-23T21:00:00+00:00",
       "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-23_l06sfnxzia.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Hormuz Workarounds Keep Gulf Oil Flowing—at a Steep Cost",
-      "lien": "https://oilprice.com/Energy/Crude-Oil/Hormuz-Workarounds-Keep-Gulf-Oil-Flowingat-a-Steep-Cost.html",
-      "date": "2026-09-23T20:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-23_7tumpjjtgv.jpg"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Trump Fuel Export Ban Threat Sends European Diesel Soaring",
-      "lien": "https://www.rigzone.com/news/wire/trump_fuel_export_ban_threat_sends_european_diesel_soaring-23-sep-2026-184685-article/?rss=true",
-      "date": "2026-09-23T20:00:00+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Trump-Fuel-Export-Ban-Threat-Sends-European-Diesel-Soaring-184685-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Oil Rises as Diesel Export Talk Swirls",
-      "lien": "https://www.rigzone.com/news/wire/oil_rises_as_diesel_export_talk_swirls-23-sep-2026-184689-article/?rss=true",
-      "date": "2026-09-23T19:58:50+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Oil-Rises-as-Diesel-Export-Talk-Swirls-184689-1200x628.png"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Hormuz Supply Crisis to Change LNG Market Forever",
-      "lien": "https://oilprice.com/Energy/Natural-Gas/Hormuz-Supply-Crisis-to-Change-LNG-Market-Forever.html",
-      "date": "2026-09-23T19:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-23_wlshzkngxz.jpg"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "OQEP lets contract for Bisat field expansion project in Oman",
-      "lien": "https://www.ogj.com/general-interest/news/55407259/oqep-lets-contract-for-bisat-field-expansion-project-in-oman",
-      "date": "2026-09-23T18:07:07+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/09/6ab40a152428f02de6af9a6f-oq_image_9232026.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Uzbekistan Eyes Caspian and Black Sea Ports to Break Out of Central Asia",
-      "lien": "https://oilprice.com/Geopolitics/International/Uzbekistan-Eyes-Caspian-and-Black-Sea-Ports-to-Break-Out-of-Central-Asia.html",
-      "date": "2026-09-23T18:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-23_lh5v8zytgy.jpg"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "Petrobras completes composite pipe JIP",
-      "lien": "https://www.ogj.com/general-interest/news/55407236/petrobras-completes-composite-pipe-jip",
-      "date": "2026-09-23T17:57:06+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "US LNG exports on track to top 120 million tonnes in 2026, Energy Secretary says",
-      "lien": "https://www.ogj.com/general-interest/economics-markets/news/55407251/us-lng-exports-on-track-to-top-120-million-tonnes-in-2026-energy-secretary-says",
-      "date": "2026-09-23T17:44:10+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/09/6ab408cdceb39a7769015ae3-hs0otefxgaau3t1.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Imperial Oil Becomes First Major Alberta Energy Company to Oppose Separatism",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Imperial-Oil-Becomes-First-Major-Alberta-Energy-Company-to-Oppose-Separatism.html",
-      "date": "2026-09-23T17:30:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-23_j3vt6qlijz.jpg"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "Perenco Brazil, Porto do Açu advance Campos basin platform electrification project",
-      "lien": "https://www.ogj.com/general-interest/news/55407263/perenco-brazil-porto-do-acu-advance-campos-basin-platform-electrification-project",
-      "date": "2026-09-23T17:26:10+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "U.S. Energy Secretary: Blunt Tool of Banning Diesel Exports Doesn't Work",
-      "lien": "https://oilprice.com/Energy/Energy-General/US-Energy-Secretary-Blunt-Tool-of-Banning-Diesel-Exports-Doesnt-Work.html",
-      "date": "2026-09-23T17:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-23_6rwlem5oys.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Dangote's Kenya Refinery Project Launches This Week at Up to $20B",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Dangotes-Kenya-Refinery-Project-Launches-This-Week-at-Up-to-20B.html",
-      "date": "2026-09-23T16:30:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-23_j7ualzbnro.jpg"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "World Crude Prices",
-      "lien": "https://www.ogj.com/industry-statistics/oil-gas-journal/document/17298977/world-crude-prices",
-      "date": "2026-09-23T16:28:15+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "US Crude Prices",
-      "lien": "https://www.ogj.com/industry-statistics/oil-gas-journal/document/17298987/us-crude-prices",
-      "date": "2026-09-23T16:27:47+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "Petrodata Rig Count",
-      "lien": "https://www.ogj.com/drilling-production/document/17298979/petrodata-rig-count",
-      "date": "2026-09-23T16:27:16+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "Refined Product Prices",
-      "lien": "https://www.ogj.com/industry-statistics/oil-gas-journal/document/17298971/refined-product-prices",
-      "date": "2026-09-23T16:26:43+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "OGJ Gasoline Prices",
-      "lien": "https://www.ogj.com/industry-statistics/oil-gas-journal/document/17298972/ogj-gasoline-prices",
-      "date": "2026-09-23T16:25:12+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "Crude Imports by Country of Origin",
-      "lien": "https://www.ogj.com/industry-statistics/oil-gas-journal/document/55269585/crude-imports-by-country-of-origin",
-      "date": "2026-09-23T16:24:35+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "Exports of Crude and Products",
-      "lien": "https://www.ogj.com/industry-statistics/oil-gas-journal/document/17298976/exports-of-crude-and-products",
-      "date": "2026-09-23T16:22:55+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "Imports of Crude and Products",
-      "lien": "https://www.ogj.com/industry-statistics/oil-gas-journal/document/17298985/imports-of-crude-and-products",
-      "date": "2026-09-23T16:19:24+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "EIA: US crude oil inventories up 3 million bbl",
-      "lien": "https://www.ogj.com/general-interest/economics-markets/news/55407207/eia-us-crude-oil-inventories-up-3-million-bbl",
-      "date": "2026-09-23T16:05:02+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/09/6ab3f8a329700e4b8b12fb9f-ogjrecapsept_23_2026.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Glencore Joins Project Vault With $500 Million Cobalt Commitment",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Glencore-Joins-Project-Vault-With-500-Million-Cobalt-Commitment.html",
-      "date": "2026-09-23T15:30:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-23_obeq0u7lfb.jpg"
     },
     {
       "source": "EIA",
