@@ -1,11 +1,46 @@
 {
   "articles": [
     {
+      "source": "Rigzone",
+      "titre": "Shell to Exit Silicon Ranch, Completes Sprng Energy Sale",
+      "lien": "https://www.rigzone.com/news/shell_to_exit_silicon_ranch_completes_sprng_energy_sale-23-dec-2026-185391-article/?rss=true",
+      "date": "2026-12-23T14:49:23+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Shell-to-Exit-Silicon-Ranch-Completes-Sprng-Energy-Sale-185391-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Iran's Oil Blockade Could Reignite the War, DBS Warns",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Irans-Oil-Blockade-Could-Reignite-the-War-DBS-Warns.html",
+      "date": "2026-12-23T14:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-23_lbf589bkxo.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Oil, Gas Cos Rue Volatility, Uncertainty",
+      "lien": "https://www.rigzone.com/news/oil_gas_cos_rue_volatility_uncertainty-23-dec-2026-185388-article/?rss=true",
+      "date": "2026-12-23T13:08:42+00:00",
+      "image": "https://images.rigzone.com/images/rz-facebook.jpg"
+    },
+    {
       "source": "OilPrice",
       "titre": "Goldman: Middle East Oil Exports Hold Up Despite Hormuz Slowdown",
       "lien": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Middle-East-Oil-Exports-Hold-Up-Despite-Hormuz-Slowdown.html",
       "date": "2026-12-23T13:00:00+00:00",
       "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-23_14i0hzbeqb.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Mideast LNG Export Recovery Hinges on Aging Fleet",
+      "lien": "https://www.rigzone.com/news/wire/mideast_lng_export_recovery_hinges_on_aging_fleet-23-dec-2026-185384-article/?rss=true",
+      "date": "2026-12-23T12:46:22+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Mideast-LNG-Export-Recovery-Hinges-on-Aging-Fleet-185384-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "SLB Starts Well Support Program for Shell in Venezuela",
+      "lien": "https://www.rigzone.com/news/slb_starts_well_support_program_for_shell_in_venezuela-23-dec-2026-185383-article/?rss=true",
+      "date": "2026-12-23T12:15:06+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/SLB-Starts-Well-Support-Program-for-Shell-in-Venezuela-185383-1200x628.png"
     },
     {
       "source": "OilPrice",
@@ -16449,34 +16484,6 @@
       "lien": "https://www.ogj.com/general-interest/personnel-moves-promotions/news/55407518/eog-appoints-hibbard-to-succeed-janssen-as-cfo",
       "date": "2026-09-24T15:35:21+00:00",
       "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/09/6ab542d3477a5f5eccaa2436-eog_2.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Exus Repowers 2 Pennsylvania Wind Farms",
-      "lien": "https://www.rigzone.com/news/exus_repowers_2_pennsylvania_wind_farms-24-sep-2026-184699-article/?rss=true",
-      "date": "2026-09-24T14:45:05+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Exus-Repowers-2-Pennsylvania-Wind-Farms-184699-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "USA Crude Oil Stocks Rise Week on Week",
-      "lien": "https://www.rigzone.com/news/usa_crude_oil_stocks_rise_week_on_week-24-sep-2026-184698-article/?rss=true",
-      "date": "2026-09-24T14:27:13+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/USA-Crude-Oil-Stocks-Rise-Week-on-Week-184698-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "ProPetro to Supply 230 MW to Targa",
-      "lien": "https://www.rigzone.com/news/propetro_to_supply_230_mw_to_targa-24-sep-2026-184697-article/?rss=true",
-      "date": "2026-09-24T13:41:09+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/ProPetro-to-Supply-230-MW-to-Targa-184697-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Saudis Ease Asia Oil Crunch",
-      "lien": "https://www.rigzone.com/news/wire/saudis_ease_asia_oil_crunch-24-sep-2026-184695-article/?rss=true",
-      "date": "2026-09-24T13:07:29+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Saudis-Ease-Asia-Oil-Crunch-184695-1200x628.png"
     },
     {
       "source": "EIA",
