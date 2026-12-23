@@ -1,6 +1,160 @@
 {
   "articles": [
     {
+      "source": "OilPrice",
+      "titre": "China Eyes Rare Earth Export Ban as U.S. Chip War Escalates",
+      "lien": "https://oilprice.com/Energy/Energy-General/China-Eyes-Rare-Earth-Export-Ban-as-US-Chip-War-Escalates.html",
+      "date": "2026-12-23T20:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-23_bpvoqlykcu.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Trump Taps Agen as New Comms Chief",
+      "lien": "https://www.rigzone.com/news/wire/trump_taps_agen_as_new_comms_chief-23-dec-2026-185390-article/?rss=true",
+      "date": "2026-12-23T20:00:00+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Trump-Taps-Agen-as-New-Comms-Chief-185390-1200x628.png"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "World Crude Prices",
+      "lien": "https://www.ogj.com/industry-statistics/oil-gas-journal/document/17298977/world-crude-prices",
+      "date": "2026-12-23T19:23:36+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "US Crude Prices",
+      "lien": "https://www.ogj.com/industry-statistics/oil-gas-journal/document/17298987/us-crude-prices",
+      "date": "2026-12-23T19:23:03+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Petrodata Rig Count",
+      "lien": "https://www.ogj.com/drilling-production/document/17298979/petrodata-rig-count",
+      "date": "2026-12-23T19:22:31+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Refined Product Prices",
+      "lien": "https://www.ogj.com/industry-statistics/oil-gas-journal/document/17298971/refined-product-prices",
+      "date": "2026-12-23T19:22:00+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "OGJ Gasoline Prices",
+      "lien": "https://www.ogj.com/industry-statistics/oil-gas-journal/document/17298972/ogj-gasoline-prices",
+      "date": "2026-12-23T19:20:03+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Crude Imports by Country of Origin",
+      "lien": "https://www.ogj.com/industry-statistics/oil-gas-journal/document/55269585/crude-imports-by-country-of-origin",
+      "date": "2026-12-23T19:19:24+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Exports of Crude and Products",
+      "lien": "https://www.ogj.com/industry-statistics/oil-gas-journal/document/17298976/exports-of-crude-and-products",
+      "date": "2026-12-23T19:18:51+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Imports of Crude and Products",
+      "lien": "https://www.ogj.com/industry-statistics/oil-gas-journal/document/17298985/imports-of-crude-and-products",
+      "date": "2026-12-23T19:17:17+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "China Makes New Inroads Into Central Asia’s Energy and Mining Sectors",
+      "lien": "https://oilprice.com/Energy/Energy-General/China-Makes-New-Inroads-Into-Central-Asias-Energy-and-Mining-Sectors.html",
+      "date": "2026-12-23T19:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-22_flj4i62rsk.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Russia’s Oil Revenue Heads for Six-Year Low Despite Price Surge",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Oil-Revenue-Heads-for-Six-Year-Low-Despite-Price-Surge.html",
+      "date": "2026-12-23T19:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-23_cd6zbv9rlk.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "U.S. Oil Rig Count Continues to Creep Up",
+      "lien": "https://oilprice.com/Energy/Energy-General/US-Oil-Rig-Count-Continues-to-Creep-Up.html",
+      "date": "2026-12-23T18:53:10+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-23_xegoyz8jlb.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Petrobras lets FPSO contract for Albacora field revitalization",
+      "lien": "https://www.ogj.com/general-interest/news/55427059/petrobras-lets-fpso-contract-for-albacora-field-revitalization",
+      "date": "2026-12-23T18:49:53+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "EIA: US crude oil inventories up 800,000 bbl",
+      "lien": "https://www.ogj.com/general-interest/economics-markets/news/55427056/eia-us-crude-oil-inventories-up-800000-bbl",
+      "date": "2026-12-23T18:27:38+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/12/6b2c12874b3816ea38238fe4-ogjrecapdecember182026.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Germany's Chemical Industry Braces for a Tougher 2027",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Germanys-Chemical-Industry-Braces-for-a-Tougher-2027.html",
+      "date": "2026-12-23T17:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-23_zpi5yxgutl.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "EIA Shows US Petroleum Inventories Resume Their Climb",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/EIA-Shows-US-Petroleum-Inventories-Resume-Their-Climb.html",
+      "date": "2026-12-23T17:05:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-23_xyd9tk0bvy.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "PJM Watchdog Wants Data Center Hookups Stopped Immediately",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/PJM-Watchdog-Wants-Data-Center-Hookups-Stopped-Immediately.html",
+      "date": "2026-12-23T16:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-23_otdcmj4nlc.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Shell Joins BP in the Push to Develop Venezuela’s Offshore Gas Wealth",
+      "lien": "https://oilprice.com/Energy/Natural-Gas/Shell-Joins-BP-in-the-Push-to-Develop-Venezuelas-Offshore-Gas-Wealth.html",
+      "date": "2026-12-23T16:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-23_nkmod3gnu8.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "China Weighs Rare Earth Export Ban to Counter U.S. Chip Bill",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/China-Weighs-Rare-Earth-Export-Ban-to-Counter-US-Chip-Bill.html",
+      "date": "2026-12-23T15:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-23_5wuqsgpokc.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "ADNOC, TAQA Achieve First Water at Treatment Plant",
+      "lien": "https://www.rigzone.com/news/adnoc_taqa_achieve_first_water_at_treatment_plant-23-dec-2026-185392-article/?rss=true",
+      "date": "2026-12-23T15:04:26+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/ADNOC-TAQA-Achieve-First-Water-at-Treatment-Plant-185392-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Suspected Russian Drone Attack Puts Serbia’s Ties With Moscow at Risk",
+      "lien": "https://oilprice.com/Geopolitics/Europe/Suspected-Russian-Drone-Attack-Puts-Serbias-Ties-With-Moscow-at-Risk.html",
+      "date": "2026-12-23T15:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-22_myjfjyhwnr.jpg"
+    },
+    {
       "source": "Rigzone",
       "titre": "Shell to Exit Silicon Ranch, Completes Sprng Energy Sale",
       "lien": "https://www.rigzone.com/news/shell_to_exit_silicon_ranch_completes_sprng_energy_sale-23-dec-2026-185391-article/?rss=true",
@@ -16400,90 +16554,6 @@
       "lien": "https://oilprice.com/Energy/Energy-General/Can-the-World-Hit-35-Electrification-by-2035.html",
       "date": "2026-09-24T21:00:00+00:00",
       "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-24_zpkh4gr05p.jpg"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Crude Gains on Tight Supply Signals",
-      "lien": "https://www.rigzone.com/news/wire/crude_gains_on_tight_supply_signals-24-sep-2026-184700-article/?rss=true",
-      "date": "2026-09-24T20:14:10+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Crude-Gains-on-Tight-Supply-Signals-184700-1200x628.png"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Global Biofuels Output Could Surge 70% Amid Energy Crisis",
-      "lien": "https://oilprice.com/Alternative-Energy/Biofuels/Global-Biofuels-Output-Could-Surge-70-Amid-Energy-Crisis.html",
-      "date": "2026-09-24T20:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-24_cl2qtuzi9w.jpg"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Trump Backs Argentina LNG Project",
-      "lien": "https://www.rigzone.com/news/wire/trump_backs_argentina_lng_project-24-sep-2026-184696-article/?rss=true",
-      "date": "2026-09-24T20:00:00+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Trump-Backs-Argentina-LNG-Project-184696-1200x628.png"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Italy Returns to Nuclear After 40-Year Hiatus",
-      "lien": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Italy-Returns-to-Nuclear-After-40-Year-Hiatus.html",
-      "date": "2026-09-24T19:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-24_xpumc0j1fo.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Saudi Oil Export Costs Surge as Red Sea Risks Mount",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Saudi-Oil-Export-Costs-Surge-as-Red-Sea-Risks-Mount.html",
-      "date": "2026-09-24T18:30:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-24_uqsren0tgh.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Why Are Diesel Prices So High?",
-      "lien": "https://oilprice.com/Energy/Energy-General/Why-Are-Diesel-Prices-So-High.html",
-      "date": "2026-09-24T18:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-24_sl21nw4cx3.jpg"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "Turkish Petroleum extends contract for Sakarya Phase 3 commissioning",
-      "lien": "https://www.ogj.com/general-interest/news/55407608/turkish-petroleum-extends-contract-for-sakarya-phase-3-commissioning",
-      "date": "2026-09-24T17:37:42+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "CNOOC UK renews offshore EPC agreement",
-      "lien": "https://www.ogj.com/general-interest/news/55407611/cnooc-uk-renews-offshore-epc-agreement",
-      "date": "2026-09-24T17:34:58+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/09/6ab55b2ac5b86efbad298807-cnnoc_image_9242026.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Vitol Scoops Up 25 Million Barrels of Discounted Iraqi Crude",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Vitol-Scoops-Up-25-Million-Barrels-of-Discounted-Iraqi-Crude.html",
-      "date": "2026-09-24T17:30:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-24_uihgnvkp6a.jpg"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "Oil prices rise as US-Iran breakthrough hopes fade",
-      "lien": "https://www.ogj.com/general-interest/economics-markets/news/55407590/oil-rises-as-us-iran-breakthrough-hopes-fade",
-      "date": "2026-09-24T17:20:44+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/09/6ab55bb509c618441cc5c1e0-260206_157237874__engdao_wichitpunya_dreamstime.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Iran Warns U.S. Strikes Could Push War Into Indian Ocean",
-      "lien": "https://oilprice.com/Energy/Energy-General/Iran-Warns-US-Strikes-Could-Push-War-Into-Indian-Ocean.html",
-      "date": "2026-09-24T17:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-24_hdyrc9wter.jpg"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "EOG appoints Hibbard to succeed Janssen as CFO",
-      "lien": "https://www.ogj.com/general-interest/personnel-moves-promotions/news/55407518/eog-appoints-hibbard-to-succeed-janssen-as-cfo",
-      "date": "2026-09-24T15:35:21+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/09/6ab542d3477a5f5eccaa2436-eog_2.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
     },
     {
       "source": "EIA",
