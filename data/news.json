@@ -2,6 +2,118 @@
   "articles": [
     {
       "source": "OilPrice",
+      "titre": "Goldman: Middle East Oil Exports Hold Up Despite Hormuz Slowdown",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Middle-East-Oil-Exports-Hold-Up-Despite-Hormuz-Slowdown.html",
+      "date": "2026-12-23T13:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-23_14i0hzbeqb.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "European Gas Prices Jump as Two LNG Tankers Are Hit Near Hormuz",
+      "lien": "https://oilprice.com/Energy/Energy-General/European-Gas-Prices-Jump-as-Two-LNG-Tankers-Are-Hit-Near-Hormuz.html",
+      "date": "2026-12-23T12:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-23_q5oetzfplu.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Oil Drops as Trump Turns Softer on Iran",
+      "lien": "https://www.rigzone.com/news/oil_drops_as_trump_turns_softer_on_iran-23-dec-2026-185382-article/?rss=true",
+      "date": "2026-12-23T11:22:02+00:00",
+      "image": null
+    },
+    {
+      "source": "Rigzone",
+      "titre": "BP, Gabon Sign Preliminary Deal for Deepwater Exploration",
+      "lien": "https://www.rigzone.com/news/bp_gabon_sign_preliminary_deal_for_deepwater_exploration-23-dec-2026-185381-article/?rss=true",
+      "date": "2026-12-23T10:37:55+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/BP-Gabon-Sign-Preliminary-Deal-for-Deepwater-Exploration-185381-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html",
+      "date": "2026-12-23T10:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-23_waqv0dt7dl.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "IEA Chief Warns Iran War Will Reshape Global Energy for 25 Years",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/IEA-Chief-Warns-Iran-War-Will-Reshape-Global-Energy-for-25-Years.html",
+      "date": "2026-12-23T08:40:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-23_ozi2cdwuns.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Nigeria Goes Ahead with $2.5B, 1.5MMtpa Floating LNG Project",
+      "lien": "https://www.rigzone.com/news/wire/nigeria_goes_ahead_with_25b_15mmtpa_floating_lng_project-23-dec-2026-185380-article/?rss=true",
+      "date": "2026-12-23T08:18:12+00:00",
+      "image": null
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Woodside Ships First LNG From $12.5 Billion Scarborough Project",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Woodside-Ships-First-LNG-From-125-Billion-Scarborough-Project.html",
+      "date": "2026-12-23T07:35:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-23_19rqsu4xg7.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Oil Prices Fall as Trump Signals No Immediate Strikes on Iran",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Fall-as-Trump-Signals-No-Immediate-Strikes-on-Iran.html",
+      "date": "2026-12-23T05:38:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-22_uxi0cmlelv.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Industry Surveys Point To Higher Oil for Longer",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/Industry-Surveys-Point-To-Higher-Oil-for-Longer.html",
+      "date": "2026-12-23T01:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-22_9uw8d5xm3m.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Iranian Oil Still Moved Through Iraq in November Despite U.S. Blockade, FGE Says",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/Iranian-Oil-Still-Moved-Through-Iraq-in-November-Despite-US-Blockade-FGE-Says.html",
+      "date": "2026-12-23T00:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-22_hw1jndunzb.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "BAAJA Puts Utilities’ Profit Machine Under Pressure",
+      "lien": "https://oilprice.com/Energy/Energy-General/BAAJA-Puts-Utilities-Profit-Machine-Under-Pressure.html",
+      "date": "2026-12-22T22:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-22_2ztno6uvfu.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "US Petroleum Inventories See Big Gains",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/US-Petroleum-Inventories-See-Big-Gains.html",
+      "date": "2026-12-22T22:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-22_cfid5dcnb1.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "OPEC Loses Its Grip on Oil Markets After Iran War",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/OPEC-Loses-Its-Grip-on-Oil-Markets-After-Iran-War.html",
+      "date": "2026-12-22T21:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-22_9ryplk8rdj.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Oil Surges as Tanker Attacks Intensify",
+      "lien": "https://www.rigzone.com/news/wire/oil_surges_as_tanker_attacks_intensify-22-dec-2026-185379-article/?rss=true",
+      "date": "2026-12-22T20:45:50+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Oil-Surges-as-Tanker-Attacks-Intensify-185379-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Oil Executives Predict Future WTI Oil Prices",
+      "lien": "https://www.rigzone.com/news/oil_executives_predict_future_wti_oil_prices-22-dec-2026-185377-article/?rss=true",
+      "date": "2026-12-22T20:00:01+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Oil-Executives-Predict-Future-WTI-Oil-Prices-185377-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
       "titre": "Iraq’s Oil Smuggling Crackdown Could Make or Break Its Prime Minister",
       "lien": "https://oilprice.com/Geopolitics/Middle-East/Iraqs-Oil-Smuggling-Crackdown-Could-Make-or-Break-Its-Prime-Minister.html",
       "date": "2026-12-22T20:00:00+00:00",
@@ -16365,97 +16477,6 @@
       "lien": "https://www.rigzone.com/news/wire/saudis_ease_asia_oil_crunch-24-sep-2026-184695-article/?rss=true",
       "date": "2026-09-24T13:07:29+00:00",
       "image": "https://images.rigzone.com/images/news/articles/Saudis-Ease-Asia-Oil-Crunch-184695-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "FortisBC Gets BC Environmental Clearance for Tilbury LNG Expansion",
-      "lien": "https://www.rigzone.com/news/fortisbc_gets_bc_environmental_clearance_for_tilbury_lng_expansion-24-sep-2026-184694-article/?rss=true",
-      "date": "2026-09-24T12:51:36+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/FortisBC-Gets-BC-Environmental-Clearance-for-Tilbury-LNG-Expansion-184694-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Gas Company Worker Passes Away Following Shark Attack",
-      "lien": "https://www.rigzone.com/news/gas_company_worker_passes_away_following_shark_attack-24-sep-2026-184693-article/?rss=true",
-      "date": "2026-09-24T11:41:46+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Gas-Company-Worker-Passes-Away-Following-Shark-Attack-184693-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Petrobrazi Biofuels Project Progresses toward Startup in 2028",
-      "lien": "https://www.rigzone.com/news/petrobrazi_biofuels_project_progresses_toward_startup_in_2028-24-sep-2026-184692-article/?rss=true",
-      "date": "2026-09-24T10:52:46+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Petrobrazi-Biofuels-Project-Progresses-toward-Startup-in-2028-184692-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Analysts Say China 2026 Oil, Gas Demand Outlook Weakens",
-      "lien": "https://www.rigzone.com/news/analysts_say_china_2026_oil_gas_demand_outlook_weakens-24-sep-2026-184691-article/?rss=true",
-      "date": "2026-09-24T10:42:27+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Analysts-Say-China-2026-Oil-Gas-Demand-Outlook-Weakens-184691-1200x628.png"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "U.S. to Back Argentina’s First LNG Export Project With $6 Billion Loan",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/US-to-Back-Argentinas-First-LNG-Export-Project-With-6-Billion-Loan.html",
-      "date": "2026-09-24T10:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-24_f3baizpukv.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Morgan Stanley: Diesel Export Ban Would Push U.S. Gas Prices Higher",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Morgan-Stanley-Says-Diesel-Export-Ban-Would-Push-US-Gas-Prices-Higher.html",
-      "date": "2026-09-24T09:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-24_juka34izcv.jpg"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Qatar Ramps Up LNG Shipping via Hormuz",
-      "lien": "https://www.rigzone.com/news/wire/qatar_ramps_up_lng_shipping_via_hormuz-24-sep-2026-184690-article/?rss=true",
-      "date": "2026-09-24T08:45:11+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Qatar-Ramps-Up-LNG-Shipping-via-Hormuz-184690-1200x628.png"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Indian Refiners Lift LPG Output Nearly 20% as Hormuz Blockage Chokes Imports",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Indian-Refiners-Lift-LPG-Output-Nearly-20-as-Hormuz-Blockage-Chokes-Imports.html",
-      "date": "2026-09-24T08:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-24_qrxn7tdi0d.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Southeast Asia Keeps Building Gas Plants Despite Hormuz LNG Shock",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Southeast-Asia-Keeps-Building-Gas-Plants-Despite-Hormuz-LNG-Shock.html",
-      "date": "2026-09-24T07:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-24_usk6rvapte.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Brent Holds Above $102 as Iran Talks Stall Over Hormuz Conditions",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Holds-Above-102-as-Iran-Talks-Stall-Over-Hormuz-Conditions.html",
-      "date": "2026-09-24T05:08:03+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-24_7q8miurh2d.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Canada’s Oil Patch On Track For Biggest M&A Wave In A Decade",
-      "lien": "https://oilprice.com/Energy/Crude-Oil/Canadas-Oil-Patch-On-Track-For-Biggest-MA-Wave-In-A-Decade.html",
-      "date": "2026-09-23T23:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-23_gjkoxry05a.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "White House Rules Out Diesel Export Ban as Prices Surge Above $6.50",
-      "lien": "https://oilprice.com/Energy/Energy-General/White-House-Rules-Out-Diesel-Export-Ban-as-Prices-Surge-Above-650.html",
-      "date": "2026-09-23T22:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-23_avkznncv4t.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "China's Newest Power Plant Swaps Steam for Supercritical CO2",
-      "lien": "https://oilprice.com/Energy/Energy-General/Chinas-Newest-Power-Plant-Swaps-Steam-for-Supercritical-CO2.html",
-      "date": "2026-09-23T21:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-23_l06sfnxzia.jpg"
     },
     {
       "source": "EIA",
