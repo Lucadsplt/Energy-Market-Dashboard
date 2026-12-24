@@ -1,6 +1,6 @@
 {
   "meta": {
-    "periode": "2000-01-04 \u2192 2026-12-15",
+    "periode": "2000-01-04 \u2192 2026-12-22",
     "cout_pb_par_jambe": 5.0,
     "retard_reference_jours": 1,
     "nb_tests": 4,
@@ -8,13 +8,13 @@
     "donnees": "Prix spot Brent et WTI (FRED) ; positions des fonds (CFTC, rapports COT)"
   },
   "reference": {
-    "annualise_pct": 4.9,
+    "annualise_pct": 5.4,
     "volatilite_pct": 43.2,
-    "sharpe": 0.33,
+    "sharpe": 0.34,
     "max_drawdown_pct": -93.7,
     "trades": 0,
     "jours_en_position_pct": 100,
-    "p_valeur": 0.055
+    "p_valeur": 0.056
   },
   "signaux": [
     {
@@ -23,17 +23,17 @@
       "actif": "Brent",
       "regle": "Si le prix est plus haut qu'il y a trois mois, on est acheteur ; sinon vendeur. Position invers\u00e9e chaque fois que la tendance change.",
       "metriques": {
-        "annualise_pct": -14.8,
+        "annualise_pct": -15.1,
         "volatilite_pct": 43.0,
-        "sharpe": -0.15,
+        "sharpe": -0.16,
         "max_drawdown_pct": -98.9,
         "trades": 366,
         "jours_en_position_pct": 99
       },
       "metriques_sans_retard": {
-        "annualise_pct": -11.8,
+        "annualise_pct": -12.2,
         "volatilite_pct": 43.0,
-        "sharpe": -0.07,
+        "sharpe": -0.08,
         "max_drawdown_pct": -97.1,
         "trades": 366,
         "jours_en_position_pct": 99
@@ -41,23 +41,23 @@
       "retard": [
         {
           "jours": 0,
-          "sharpe": -0.07
+          "sharpe": -0.08
         },
         {
           "jours": 1,
-          "sharpe": -0.15
+          "sharpe": -0.16
         },
         {
           "jours": 2,
-          "sharpe": -0.17
+          "sharpe": -0.18
         },
         {
           "jours": 3,
-          "sharpe": -0.14
+          "sharpe": -0.15
         },
         {
           "jours": 5,
-          "sharpe": -0.16
+          "sharpe": -0.17
         }
       ],
       "sous_periodes": [
@@ -67,12 +67,12 @@
         },
         {
           "nom": "2013\u20132026",
-          "sharpe": -0.22
+          "sharpe": -0.23
         }
       ],
-      "p_valeur": 0.759,
+      "p_valeur": 0.776,
       "verdict": "non_demontre",
-      "explication": "Non d\u00e9montr\u00e9 : probabilit\u00e9 de hasard de 0,759 (seuil corrig\u00e9 0,0125) ; r\u00e9sultat n\u00e9gatif sur au moins une sous-p\u00e9riode ; le r\u00e9sultat ne r\u00e9siste pas au retard d'ex\u00e9cution.",
+      "explication": "Non d\u00e9montr\u00e9 : probabilit\u00e9 de hasard de 0,776 (seuil corrig\u00e9 0,0125) ; r\u00e9sultat n\u00e9gatif sur au moins une sous-p\u00e9riode ; le r\u00e9sultat ne r\u00e9siste pas au retard d'ex\u00e9cution.",
       "courbe": {
         "dates": [
           "2000-01",
@@ -724,7 +724,7 @@
           1.6,
           1.6,
           1.3,
-          1.6
+          1.4
         ],
         "reference": [
           114.2,
@@ -1050,7 +1050,7 @@
           488.7,
           506.5,
           417.9,
-          351.3
+          392.3
         ]
       },
       "etat": {
@@ -1065,17 +1065,17 @@
       "actif": "Brent",
       "regle": "Acheteur quand la moyenne des 50 derniers jours passe au-dessus de celle des 200 derniers jours, vendeur dans le cas contraire.",
       "metriques": {
-        "annualise_pct": -6.8,
+        "annualise_pct": -6.4,
         "volatilite_pct": 42.2,
-        "sharpe": 0.05,
+        "sharpe": 0.06,
         "max_drawdown_pct": -96.5,
         "trades": 43,
         "jours_en_position_pct": 97
       },
       "metriques_sans_retard": {
-        "annualise_pct": -4.4,
+        "annualise_pct": -4.0,
         "volatilite_pct": 42.2,
-        "sharpe": 0.11,
+        "sharpe": 0.12,
         "max_drawdown_pct": -96.1,
         "trades": 43,
         "jours_en_position_pct": 97
@@ -1083,23 +1083,23 @@
       "retard": [
         {
           "jours": 0,
-          "sharpe": 0.11
+          "sharpe": 0.12
         },
         {
           "jours": 1,
-          "sharpe": 0.05
+          "sharpe": 0.06
         },
         {
           "jours": 2,
-          "sharpe": 0.01
+          "sharpe": 0.02
         },
         {
           "jours": 3,
-          "sharpe": 0.04
+          "sharpe": 0.05
         },
         {
           "jours": 5,
-          "sharpe": -0.05
+          "sharpe": -0.04
         }
       ],
       "sous_periodes": [
@@ -1109,12 +1109,12 @@
         },
         {
           "nom": "2013\u20132026",
-          "sharpe": -0.08
+          "sharpe": -0.06
         }
       ],
-      "p_valeur": 0.393,
+      "p_valeur": 0.369,
       "verdict": "non_demontre",
-      "explication": "Non d\u00e9montr\u00e9 : probabilit\u00e9 de hasard de 0,393 (seuil corrig\u00e9 0,0125) ; r\u00e9sultat n\u00e9gatif sur au moins une sous-p\u00e9riode.",
+      "explication": "Non d\u00e9montr\u00e9 : probabilit\u00e9 de hasard de 0,369 (seuil corrig\u00e9 0,0125) ; r\u00e9sultat n\u00e9gatif sur au moins une sous-p\u00e9riode.",
       "courbe": {
         "dates": [
           "2000-01",
@@ -1766,7 +1766,7 @@
           22.4,
           23.2,
           19.1,
-          16.1
+          18.0
         ],
         "reference": [
           114.2,
@@ -2092,13 +2092,13 @@
           488.7,
           506.5,
           417.9,
-          351.3
+          392.3
         ]
       },
       "etat": {
-        "libelle": "Acheteur : la moyenne 50 jours est au-dessus de la moyenne 200 jours",
-        "depuis": "2026-09-03",
-        "position": 1.0
+        "libelle": "Vendeur : la moyenne 50 jours est sous la moyenne 200 jours",
+        "depuis": "2026-12-22",
+        "position": -1.0
       }
     },
     {
@@ -2115,7 +2115,7 @@
         "jours_en_position_pct": 26
       },
       "metriques_sans_retard": {
-        "annualise_pct": 18.2,
+        "annualise_pct": 18.1,
         "volatilite_pct": 23.2,
         "sharpe": 0.84,
         "max_drawdown_pct": -28.9,
@@ -2154,7 +2154,7 @@
           "sharpe": 0.36
         }
       ],
-      "p_valeur": 0.002,
+      "p_valeur": 0.001,
       "verdict": "artefact",
       "explication": "Le ratio de Sharpe passe de +0,84 sans retard \u00e0 +0,45 avec 1 jour de retard, puis +0,18 avec 3 jours : une grande partie du gain dispara\u00eet d\u00e8s qu'on n'ex\u00e9cute plus exactement \u00e0 la cl\u00f4ture. C'est le signe d'un artefact de mesure (par exemple deux prix relev\u00e9s \u00e0 des heures diff\u00e9rentes), pas d'un gain exploitable. Un \u00e9ventuel petit effet r\u00e9siduel resterait \u00e0 v\u00e9rifier sur des prix \u00e0 terme relev\u00e9s \u00e0 la m\u00eame heure, avec les vrais co\u00fbts.",
       "courbe": {
@@ -2812,7 +2812,7 @@
         ]
       },
       "etat": {
-        "libelle": "Hors march\u00e9 : z-score de -0.5 (seuil d'entr\u00e9e \u00b12)",
+        "libelle": "Hors march\u00e9 : z-score de -0.4 (seuil d'entr\u00e9e \u00b12)",
         "depuis": "2026-10-16",
         "position": 0.0
       }
@@ -2823,17 +2823,17 @@
       "actif": "WTI",
       "regle": "Vendeur quand la position nette des fonds sp\u00e9culatifs est dans les 10 % les plus acheteuses de ses 3 derni\u00e8res ann\u00e9es, acheteur dans les 10 % les plus vendeuses.",
       "metriques": {
-        "annualise_pct": -2.4,
-        "volatilite_pct": 15.1,
-        "sharpe": -0.09,
+        "annualise_pct": -2.0,
+        "volatilite_pct": 15.2,
+        "sharpe": -0.06,
         "max_drawdown_pct": -59.1,
         "trades": 97,
         "jours_en_position_pct": 19
       },
       "metriques_sans_retard": {
-        "annualise_pct": -2.4,
-        "volatilite_pct": 15.8,
-        "sharpe": -0.08,
+        "annualise_pct": -2.0,
+        "volatilite_pct": 15.9,
+        "sharpe": -0.05,
         "max_drawdown_pct": -54.7,
         "trades": 97,
         "jours_en_position_pct": 19
@@ -2841,23 +2841,23 @@
       "retard": [
         {
           "jours": 0,
-          "sharpe": -0.08
+          "sharpe": -0.05
         },
         {
           "jours": 1,
-          "sharpe": -0.09
+          "sharpe": -0.06
         },
         {
           "jours": 2,
-          "sharpe": -0.15
+          "sharpe": -0.12
         },
         {
           "jours": 3,
-          "sharpe": -0.21
+          "sharpe": -0.18
         },
         {
           "jours": 5,
-          "sharpe": -0.29
+          "sharpe": -0.26
         }
       ],
       "sous_periodes": [
@@ -2867,12 +2867,12 @@
         },
         {
           "nom": "2013\u20132026",
-          "sharpe": -0.07
+          "sharpe": -0.02
         }
       ],
-      "p_valeur": 0.687,
+      "p_valeur": 0.621,
       "verdict": "non_demontre",
-      "explication": "Non d\u00e9montr\u00e9 : probabilit\u00e9 de hasard de 0,687 (seuil corrig\u00e9 0,0125) ; r\u00e9sultat n\u00e9gatif sur au moins une sous-p\u00e9riode ; le r\u00e9sultat ne r\u00e9siste pas au retard d'ex\u00e9cution.",
+      "explication": "Non d\u00e9montr\u00e9 : probabilit\u00e9 de hasard de 0,621 (seuil corrig\u00e9 0,0125) ; r\u00e9sultat n\u00e9gatif sur au moins une sous-p\u00e9riode ; le r\u00e9sultat ne r\u00e9siste pas au retard d'ex\u00e9cution.",
       "courbe": {
         "dates": [
           "2000-01",
@@ -3524,7 +3524,7 @@
           59.0,
           59.0,
           59.2,
-          55.6
+          61.9
         ],
         "reference": [
           112.2,
@@ -3850,11 +3850,11 @@
           394.2,
           436.3,
           335.8,
-          315.3
+          351.5
         ]
       },
       "etat": {
-        "libelle": "Acheteur : fonds tr\u00e8s vendeurs (centile 6)",
+        "libelle": "Acheteur : fonds tr\u00e8s vendeurs (centile 10)",
         "depuis": "2026-11-20",
         "position": 1.0
       }

@@ -1,6 +1,62 @@
 {
   "articles": [
     {
+      "source": "Rigzone",
+      "titre": "KMG Brings Chevron, Shell, China Oil Majors to Probe Pre-Caspian Potential",
+      "lien": "https://www.rigzone.com/news/kmg_brings_chevron_shell_china_oil_majors_to_probe_precaspian_potential-24-dec-2026-185398-article/?rss=true",
+      "date": "2026-12-24T12:47:50+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/KMG-Brings-Chevron-Shell-China-Oil-Majors-to-Probe-PreCaspian-Potential-185398-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Uniper Completes Sale of OPAL Pipeline Stake to Hy24",
+      "lien": "https://www.rigzone.com/news/uniper_completes_sale_of_opal_pipeline_stake_to_hy24-24-dec-2026-185397-article/?rss=true",
+      "date": "2026-12-24T10:33:48+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Uniper-Completes-Sale-of-OPAL-Pipeline-Stake-to-Hy24-185397-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Brazil Solar Installations Expected to Slow Down Further after Overbuild",
+      "lien": "https://www.rigzone.com/news/wire/brazil_solar_installations_expected_to_slow_down_further_after_overbuild-24-dec-2026-185396-article/?rss=true",
+      "date": "2026-12-24T09:00:23+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Brazil-Solar-Installations-Expected-to-Slow-Down-Further-after-Overbuild-185396-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "XRG to Acquire Stake in Browse Gas Project",
+      "lien": "https://www.rigzone.com/news/wire/xrg_to_acquire_stake_in_browse_gas_project-24-dec-2026-185395-article/?rss=true",
+      "date": "2026-12-24T08:21:38+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/XRG-to-Acquire-Stake-in-Browse-Gas-Project-185395-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "$320 Billion LNG Investment Boom Revives Oversupply Fears",
+      "lien": "https://oilprice.com/Energy/Natural-Gas/320-Billion-LNG-Investment-Boom-Revives-Oversupply-Fears.html",
+      "date": "2026-12-23T23:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-23_orchd74bpo.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Oil Falls as Trump Eases Iran Strike Fears",
+      "lien": "https://www.rigzone.com/news/wire/oil_falls_as_trump_eases_iran_strike_fears-23-dec-2026-185394-article/?rss=true",
+      "date": "2026-12-23T21:42:11+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Oil-Falls-as-Trump-Eases-Iran-Strike-Fears-185394-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "LNG Glut Pushed Back as Qatar’s Export Disruptions Drag Into 2027",
+      "lien": "https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Pushed-Back-as-Qatars-Export-Disruptions-Drag-Into-2027.html",
+      "date": "2026-12-23T21:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-23_4bkuy36paf.jpg"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "Delek confirms US DPA grants for yield projects at four refineries",
+      "lien": "https://www.ogj.com/refining-processing/news/55427082/delek-confirms-us-dpa-grants-for-yield-projects-at-four-refineries",
+      "date": "2026-12-23T20:20:16+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/12/6b2c27bfc50a34a4cff08774-delek_us_holdings_inc.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
+    },
+    {
       "source": "OilPrice",
       "titre": "China Eyes Rare Earth Export Ban as U.S. Chip War Escalates",
       "lien": "https://oilprice.com/Energy/Energy-General/China-Eyes-Rare-Earth-Export-Ban-as-US-Chip-War-Escalates.html",
@@ -16435,125 +16491,6 @@
       "lien": "https://www.rigzone.com/news/spiritus_secures_preliminary_deals_to_supply_co2_for_eor-25-sep-2026-184704-article/?rss=true",
       "date": "2026-09-25T13:34:40+00:00",
       "image": "https://images.rigzone.com/images/news/articles/Spiritus-Secures-Preliminary-Deals-to-Supply-CO2-for-EOR-184704-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "TotalEnergies Backs Pouyanne to Remain Chair and CEO",
-      "lien": "https://www.rigzone.com/news/totalenergies_backs_pouyanne_to_remain_chair_and_ceo-25-sep-2026-184703-article/?rss=true",
-      "date": "2026-09-25T13:03:42+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/TotalEnergies-Backs-Pouyanne-to-Remain-Chair-and-CEO-184703-1200x628.png"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "WTI Whipsaws as Hormuz Hopes Collide With Diesel Crunch",
-      "lien": "https://oilprice.com/Energy/Energy-General/WTI-Whipsaws-as-Hormuz-Hopes-Collide-With-Diesel-Crunch.html",
-      "date": "2026-09-25T13:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-25_sytv09cjmb.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "U.S.-Iran Talks Revive June Plan for Ending Hormuz Standoff",
-      "lien": "https://oilprice.com/Energy/Energy-General/US-Iran-Talks-Revive-June-Plan-for-Ending-Hormuz-Standoff.html",
-      "date": "2026-09-25T13:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-25_dgctfi9rwp.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Aramco Restores East-West Pipeline as War Risk Closes In on Yanbu",
-      "lien": "https://oilprice.com/Energy/Energy-General/Aramco-Restores-East-West-Pipeline-as-War-Risk-Closes-In-on-Yanbu.html",
-      "date": "2026-09-25T13:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-25_dobre72dvk.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "EU Pressures UK to Match Its Tariffs on Chinese-Made Cars",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/EU-Pressures-UK-to-Match-Its-Tariffs-on-Chinese-Made-Cars.html",
-      "date": "2026-09-25T13:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-25_bm3xwcj0fw.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "India Weighs Mandatory Imported Coal Blending as Plant Stocks Crumble",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/India-Weighs-Mandatory-Imported-Coal-Blending-as-Plant-Stocks-Crumble.html",
-      "date": "2026-09-25T12:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-25_vzadjh3mym.jpg"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "INPEX Pre-Empts JERA's Sale of Ichthys LNG Stake to MidOcean",
-      "lien": "https://www.rigzone.com/news/inpex_preempts_jeras_sale_of_ichthys_lng_stake_to_midocean-25-sep-2026-184702-article/?rss=true",
-      "date": "2026-09-25T11:18:11+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/INPEX-PreEmpts-JERAs-Sale-of-Ichthys-LNG-Stake-to-MidOcean-184702-1200x628.png"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Netherlands Pushes to Scrap EU Gas Storage Mandate After $1.14 Billion Bill",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Netherlands-Pushes-to-Scrap-EU-Gas-Storage-Mandate-After-114-Billion-Bill.html",
-      "date": "2026-09-25T10:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-25_32jcqabrp5.jpg"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Dutch to Ask EU to End Mandatory Gas Storage Targets",
-      "lien": "https://www.rigzone.com/news/wire/dutch_to_ask_eu_to_end_mandatory_gas_storage_targets-25-sep-2026-184701-article/?rss=true",
-      "date": "2026-09-25T09:48:56+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Dutch-to-Ask-EU-to-End-Mandatory-Gas-Storage-Targets-184701-1200x628.png"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "India Says It Will Keep Exporting Diesel",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/India-Says-It-Will-Keep-Exporting-Diesel.html",
-      "date": "2026-09-25T08:30:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-25_cthmzoawqn.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Hormuz Tanker Transits Crash to Single Digits as Crisis Deepens",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Hormuz-Tanker-Transits-Crash-to-Single-Digits-as-Crisis-Deepens.html",
-      "date": "2026-09-25T07:30:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-25_yhsitarlu7.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "VLCC Rates Hit Record $1.27 Million a Day",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/VLCC-Rates-Hit-Record-127-Million-a-Day-as-Oman-Transfer-Capacity-Maxes-Out.html",
-      "date": "2026-09-25T06:17:00+00:00",
-      "image": "https://d1o9e4un86hhpc.cloudfront.net/images/facebook-share-logo.png"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Brent Set for Weekly Gain as Houthi Attacks Rattle Saudi Oil Supply",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Set-for-Weekly-Gain-as-Houthi-Attacks-Rattle-Saudi-Oil-Supply.html",
-      "date": "2026-09-25T05:04:32+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-25_g8q0edrmuu.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "5 Energy Stocks Positioned for a Prolonged Iran War",
-      "lien": "https://oilprice.com/Energy/Crude-Oil/5-Energy-Stocks-Positioned-for-a-Prolonged-Iran-War.html",
-      "date": "2026-09-25T00:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-24_xfbj8ze3k2.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Soaring Freight Costs Make Japan’s Crude Imports the World’s Most Expensive",
-      "lien": "https://oilprice.com/Energy/Crude-Oil/Soaring-Freight-Costs-Make-Japans-Crude-Imports-the-Worlds-Most-Expensive.html",
-      "date": "2026-09-24T23:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-24_xglpfdncui.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Why a U.S. Diesel Export Ban Won’t Lower Fuel Prices",
-      "lien": "https://oilprice.com/Energy/Energy-General/Why-a-US-Diesel-Export-Ban-Wont-Lower-Fuel-Prices.html",
-      "date": "2026-09-24T22:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-24_zzcl2trqrx.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Can the World Hit 35% Electrification by 2035?",
-      "lien": "https://oilprice.com/Energy/Energy-General/Can-the-World-Hit-35-Electrification-by-2035.html",
-      "date": "2026-09-24T21:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-24_zpkh4gr05p.jpg"
     },
     {
       "source": "EIA",
