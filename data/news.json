@@ -30,6 +30,13 @@
     },
     {
       "source": "OilPrice",
+      "titre": "Gas Demand After 2027 Depends on Whether Will AI Pay for Itself",
+      "lien": "https://oilprice.com/Energy/Natural-Gas/Gas-Demand-After-2027-Depends-on-Whether-Will-AI-Pay-for-Itself.html",
+      "date": "2026-12-24T01:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-24_onmc1ov4sw.jpg"
+    },
+    {
+      "source": "OilPrice",
       "titre": "$320 Billion LNG Investment Boom Revives Oversupply Fears",
       "lien": "https://oilprice.com/Energy/Natural-Gas/320-Billion-LNG-Investment-Boom-Revives-Oversupply-Fears.html",
       "date": "2026-12-23T23:00:00+00:00",
@@ -16463,34 +16470,6 @@
       "lien": "https://oilprice.com/Energy/Energy-General/Trumps-Diesel-Export-Threat-Puts-Britain-on-Edge.html",
       "date": "2026-09-25T15:00:00+00:00",
       "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-25_6kgbdnen3x.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Italy Pushes Refineries to Raise Fuel Output Amid Price Surge",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Italy-Pushes-Refineries-to-Raise-Fuel-Output-Amid-Price-Surge.html",
-      "date": "2026-09-25T14:15:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-25_xypwogrzf0.jpg"
-    },
-    {
-      "source": "EIA",
-      "titre": "Henry Hub natural gas prices this summer were 6% lower than last summer",
-      "lien": "https://www.eia.gov/todayinenergy/detail.php?id=68204",
-      "date": "2026-09-25T14:00:00+00:00",
-      "image": null
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Beijing's Iran Oil Trade Draws Fresh Criticism From Capitol Hill",
-      "lien": "https://oilprice.com/Geopolitics/International/Beijings-Iran-Oil-Trade-Draws-Fresh-Criticism-From-Capitol-Hill.html",
-      "date": "2026-09-25T14:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-25_0giqueyr5o.jpg"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Spiritus Secures Preliminary Deals to Supply CO2 for EOR",
-      "lien": "https://www.rigzone.com/news/spiritus_secures_preliminary_deals_to_supply_co2_for_eor-25-sep-2026-184704-article/?rss=true",
-      "date": "2026-09-25T13:34:40+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Spiritus-Secures-Preliminary-Deals-to-Supply-CO2-for-EOR-184704-1200x628.png"
     },
     {
       "source": "EIA",
