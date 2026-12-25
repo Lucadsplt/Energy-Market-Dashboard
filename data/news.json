@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "source": "OilPrice",
+      "titre": "Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader?",
+      "lien": "https://oilprice.com/Energy/Energy-General/Can-Nigeria-Become-an-Oil-Powerhouse-and-a-Clean-Energy-Leader.html",
+      "date": "2026-12-25T20:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-22_ig2ceymopm.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Devon Faces $50MM Court Order in Wastewater Row",
+      "lien": "https://www.rigzone.com/news/wire/devon_faces_50mm_court_order_in_wastewater_row-25-dec-2026-185402-article/?rss=true",
+      "date": "2026-12-25T14:00:00+00:00",
+      "image": null
+    },
+    {
       "source": "Rigzone",
       "titre": "VEN Grants Shell Exploration License for Offshore Field",
       "lien": "https://www.rigzone.com/news/wire/ven_grants_shell_exploration_license_for_offshore_field-25-dec-2026-185385-article/?rss=true",
@@ -16435,27 +16449,6 @@
       "lien": "https://oilprice.com/Energy/Natural-Gas/Global-Gas-Squeeze-Could-Last-Through-Next-Summer.html",
       "date": "2026-09-26T23:00:00+00:00",
       "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-25_jbscxwvuzl.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Brazil's Energy Mix Goes Green Even As Oil Production Climbs",
-      "lien": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Brazils-Energy-Mix-Goes-Green-Even-As-Oil-Production-Climbs.html",
-      "date": "2026-09-26T19:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-25_y78bbjdxqx.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Calls to Overhaul the UN Security Council Gain New Momentum",
-      "lien": "https://oilprice.com/Geopolitics/International/Calls-to-Overhaul-the-UN-Security-Council-Gain-New-Momentum.html",
-      "date": "2026-09-26T17:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-25_xamz38dpr4.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "North Carolina Regulators Reject Duke Energy Gas Power Plant",
-      "lien": "https://oilprice.com/Energy/Energy-General/North-Carolina-Regulators-Reject-Duke-Energy-Gas-Power-Plant.html",
-      "date": "2026-09-26T15:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-25_3dfs7sqgw5.jpg"
     },
     {
       "source": "EIA",
