@@ -2,6 +2,13 @@
   "articles": [
     {
       "source": "OilPrice",
+      "titre": "World’s Largest Wind Farm Begins Operations in North Sea",
+      "lien": "https://oilprice.com/Alternative-Energy/Wind-Power/Worlds-Largest-Wind-Farm-Begins-Operations-in-North-Sea.html",
+      "date": "2026-12-25T22:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-24_mfg12bwl5g.jpg"
+    },
+    {
+      "source": "OilPrice",
       "titre": "Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader?",
       "lien": "https://oilprice.com/Energy/Energy-General/Can-Nigeria-Become-an-Oil-Powerhouse-and-a-Clean-Energy-Leader.html",
       "date": "2026-12-25T20:00:00+00:00",
@@ -16435,20 +16442,6 @@
       "lien": "https://oilprice.com/Energy/Energy-General/EPA-Power-Plant-Rollback-To-Add-123-Million-More-Tons-of-CO2.html",
       "date": "2026-09-27T15:00:00+00:00",
       "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-25_ongv0jpiur.jpg"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "EU May Delay Methane Rules for a Year",
-      "lien": "https://www.rigzone.com/news/wire/eu_may_delay_methane_rules_for_a_year-27-sep-2026-184709-article/?rss=true",
-      "date": "2026-09-27T11:00:00+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/EU-May-Delay-Methane-Rules-for-a-Year-184709-1200x628.png"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Global Gas Squeeze Could Last Through Next Summer",
-      "lien": "https://oilprice.com/Energy/Natural-Gas/Global-Gas-Squeeze-Could-Last-Through-Next-Summer.html",
-      "date": "2026-09-26T23:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-25_jbscxwvuzl.jpg"
     },
     {
       "source": "EIA",
