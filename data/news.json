@@ -1,6 +1,41 @@
 {
   "articles": [
     {
+      "source": "Rigzone",
+      "titre": "Former BP CEO Joins Mercuria as Chair",
+      "lien": "https://www.rigzone.com/news/wire/former_bp_ceo_joins_mercuria_as_chair-27-dec-2026-185404-article/?rss=true",
+      "date": "2026-12-27T11:00:01+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Former-BP-CEO-Joins-Mercuria-as-Chair-185404-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/Inside-The-US-Oil-Play-Unlocking-Iraqs-12-Million-Bpd-Megafield-Reset.html",
+      "date": "2026-12-27T00:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-23_ltjuow91kx.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "The Hidden Cost of the World’s Nuclear Revival",
+      "lien": "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html",
+      "date": "2026-12-26T20:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-23_djqufbzbk1.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "7 Commodities That Could Choke the Clean Energy Boom",
+      "lien": "https://oilprice.com/Metals/Commodities/7-Commodities-That-Could-Choke-the-Clean-Energy-Boom.html",
+      "date": "2026-12-26T16:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-23_fevkg8xsxa.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Trump Signs Farm Policy Package in Biofuel Boost",
+      "lien": "https://www.rigzone.com/news/wire/trump_signs_farm_policy_package_in_biofuel_boost-26-dec-2026-185403-article/?rss=true",
+      "date": "2026-12-26T11:00:00+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Trump-Signs-Farm-Policy-Package-in-Biofuel-Boost-185403-1200x628.png"
+    },
+    {
       "source": "OilPrice",
       "titre": "World’s Largest Wind Farm Begins Operations in North Sea",
       "lien": "https://oilprice.com/Alternative-Energy/Wind-Power/Worlds-Largest-Wind-Farm-Begins-Operations-in-North-Sea.html",
@@ -16330,118 +16365,6 @@
       "lien": "https://www.rigzone.com/news/pttep_approves_bussabong_gas_project-28-sep-2026-184716-article/?rss=true",
       "date": "2026-09-28T13:19:09+00:00",
       "image": "https://images.rigzone.com/images/news/articles/PTTEP-Approves-Bussabong-Gas-Project-184716-1200x628.png"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "UK Grid Operator Warns of Tight Power Margins",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/UK-Grid-Operator-Warns-of-Tight-Power-Margins.html",
-      "date": "2026-09-28T12:30:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-28_h43aqxdcgf.jpg"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Chevron, ExxonMobil Agree Potential Crude Supply to Vietnam",
-      "lien": "https://www.rigzone.com/news/chevron_exxonmobil_agree_potential_crude_supply_to_vietnam-28-sep-2026-184715-article/?rss=true",
-      "date": "2026-09-28T12:17:10+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Chevron-ExxonMobil-Agree-Potential-Crude-Supply-to-Vietnam-184715-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Energy Groups Urge Trump to Reject Fuel Export Restrictions",
-      "lien": "https://www.rigzone.com/news/energy_groups_urge_trump_to_reject_fuel_export_restrictions-28-sep-2026-184714-article/?rss=true",
-      "date": "2026-09-28T11:53:41+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Energy-Groups-Urge-Trump-to-Reject-Fuel-Export-Restrictions-184714-1200x628.png"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "European Gas Prices Rally on U.S.-Iran Stalemate",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Rally-on-US-Iran-Stalemate.html",
-      "date": "2026-09-28T11:30:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-28_90j1ufahql.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "TotalEnergies Targets 3% Annual Oil and Gas Growth Through 2030",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/TotalEnergies-Targets-3-Annual-Oil-and-Gas-Growth-Through-2030.html",
-      "date": "2026-09-28T10:30:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-28_bydx7jp19n.jpg"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Brent Oil Up Over 3 Percent in Intraday Trading",
-      "lien": "https://www.rigzone.com/news/brent_oil_up_over_3_percent_in_intraday_trading-28-sep-2026-184713-article/?rss=true",
-      "date": "2026-09-28T10:22:12+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Brent-Oil-Up-Over-3-Percent-in-Intraday-Trading-184713-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "TotalEnergies Targets 3 Percent Yearly Production Growth",
-      "lien": "https://www.rigzone.com/news/totalenergies_targets_3_percent_yearly_production_growth-28-sep-2026-184712-article/?rss=true",
-      "date": "2026-09-28T10:14:44+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/TotalEnergies-Targets-3-Percent-Yearly-Production-Growth-184712-1200x628.png"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Germany's Gas Storage Sits at 57%, but VNG Says Winter Supply Is Covered",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Germanys-Gas-Storage-Sits-at-57-but-VNG-Says-Winter-Supply-Is-Covered.html",
-      "date": "2026-09-28T09:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-28_furw6jaflm.jpg"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Iran Firm on Demands for Hormuz Reopening",
-      "lien": "https://www.rigzone.com/news/wire/iran_firm_on_demands_for_hormuz_reopening-28-sep-2026-184711-article/?rss=true",
-      "date": "2026-09-28T08:14:05+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Iran-Firm-on-Demands-for-Hormuz-Reopening-184711-1200x628.png"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Goldman Warns Diesel Export Ban Would Send Gasoline Prices Higher",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Warns-Diesel-Export-Ban-Would-Send-Gasoline-Prices-Higher.html",
-      "date": "2026-09-28T08:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-28_9yfjxmacbn.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Middle East Oil Exports Rebound to 12.8 Million Bpd",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Middle-East-Oil-Exports-Rebound-to-128-Million-Bpd.html",
-      "date": "2026-09-28T07:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-28_9yjkzsvlvo.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Oil Prices Jump 3% on Rekindled War Fears",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Moves-Higher-on-Rekindled-War-Fears.html",
-      "date": "2026-09-28T05:37:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-28_f3oghuaryn.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Venezuela’s Oil Comeback Could Cost More Than $100 Billion",
-      "lien": "https://oilprice.com/Energy/Crude-Oil/Venezuelas-Oil-Comeback-Could-Cost-More-Than-100-Billion.html",
-      "date": "2026-09-27T23:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-25_v3idq4cmny.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "The Next Global Energy Crisis Won’t Come From Just One Direction",
-      "lien": "https://oilprice.com/Energy/Energy-General/The-Next-Global-Energy-Crisis-Wont-Come-From-Just-One-Direction.html",
-      "date": "2026-09-27T19:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-25_j3mancxivr.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "The AI Data Center Boom Faces a New Reality Check",
-      "lien": "https://oilprice.com/Energy/Energy-General/The-AI-Data-Center-Boom-Faces-a-New-Reality-Check.html",
-      "date": "2026-09-27T17:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-25_npxiu9ldhx.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "EPA Power Plant Rollback To Add 123 Million More Tons of CO2",
-      "lien": "https://oilprice.com/Energy/Energy-General/EPA-Power-Plant-Rollback-To-Add-123-Million-More-Tons-of-CO2.html",
-      "date": "2026-09-27T15:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-25_ongv0jpiur.jpg"
     },
     {
       "source": "EIA",
