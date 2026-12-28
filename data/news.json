@@ -1,6 +1,111 @@
 {
   "articles": [
     {
+      "source": "OilPrice",
+      "titre": "The 10 Biggest Energy Stories of 2026",
+      "lien": "https://oilprice.com/Energy/Energy-General/The-10-Biggest-Energy-Stories-of-2026.html",
+      "date": "2026-12-28T15:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-27_x5mz6jm0lu.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "US DOE Proposes Rule Restricting Power Grid Equipment Imports",
+      "lien": "https://www.rigzone.com/news/us_doe_proposes_rule_restricting_power_grid_equipment_imports-28-dec-2026-185411-article/?rss=true",
+      "date": "2026-12-28T14:30:52+00:00",
+      "image": "https://images.rigzone.com/images/rz-facebook.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Asia Bargains for Better Term Oil Supply Deals for 2027",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Asia-Bargains-for-Better-Term-Oil-Supply-Deals-for-2027.html",
+      "date": "2026-12-28T14:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-28_satelx4zys.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Analysts Explain USA Natural Gas Price Drop",
+      "lien": "https://www.rigzone.com/news/analysts_explain_usa_natural_gas_price_drop-28-dec-2026-185410-article/?rss=true",
+      "date": "2026-12-28T12:58:12+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Analysts-Explain-USA-Natural-Gas-Price-Drop-185410-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "European Gas Prices Near Four-Month Low as Stock Draws Slow",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Near-Four-Month-Low-as-Stock-Draws-Slow.html",
+      "date": "2026-12-28T12:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-28_qbmxygnb30.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Perenco Allots Part of Onyx Gas for Trinidad and Tobago Electricity",
+      "lien": "https://www.rigzone.com/news/perenco_allots_part_of_onyx_gas_for_trinidad_and_tobago_electricity-28-dec-2026-185409-article/?rss=true",
+      "date": "2026-12-28T12:00:04+00:00",
+      "image": "https://images.rigzone.com/images/rz-facebook.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Oil Prices Shrug Off Cuba Strikes",
+      "lien": "https://www.rigzone.com/news/oil_prices_shrug_off_cuba_strikes-28-dec-2026-185408-article/?rss=true",
+      "date": "2026-12-28T10:42:44+00:00",
+      "image": "https://images.rigzone.com/images/rz-facebook.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Trump Attacks Cuba After Nearly a Year of Oil Blockade",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Trump-Attacks-Cuba-After-Nearly-a-Year-of-Oil-Blockade.html",
+      "date": "2026-12-28T10:31:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-28_qngxu57ivp.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Iran Steps Up Attacks on Ships in the Middle East",
+      "lien": "https://oilprice.com/Energy/Energy-General/Iran-Steps-Up-Attacks-on-Ships-in-the-Middle-East.html",
+      "date": "2026-12-28T10:25:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-28_eqkwdjdzke.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "$80 Oil Could Be the New Normal in 2027",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/80-Oil-Could-Be-the-New-Normal-in-2027.html",
+      "date": "2026-12-28T10:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-28_xsd0tnvfty.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Iraq Shifts the Risks of Hormuz Oil Shipments to Buyers",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Shifts-the-Risks-of-Hormuz-Oil-Shipments-to-Buyers.html",
+      "date": "2026-12-28T08:50:25+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-28_6vks20n5en.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Asian Importers Seek Stronger Oil Contract Safeguards",
+      "lien": "https://www.rigzone.com/news/wire/asian_importers_seek_stronger_oil_contract_safeguards-28-dec-2026-185407-article/?rss=true",
+      "date": "2026-12-28T08:00:05+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Asian-Importers-Seek-Stronger-Oil-Contract-Safeguards-185407-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Switzerland Provides Guarantee to Help Ukraine Buy Gas",
+      "lien": "https://www.rigzone.com/news/switzerland_provides_guarantee_to_help_ukraine_buy_gas-28-dec-2026-185406-article/?rss=true",
+      "date": "2026-12-28T07:48:59+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Switzerland-Provides-Guarantee-to-Help-Ukraine-Buy-Gas-185406-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "India’s LPG Imports Could Surge 30% by 2030",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Indias-LPG-Imports-Could-Surge-30-by-2030.html",
+      "date": "2026-12-28T07:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-28_t9jyy2ob4p.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html",
+      "date": "2026-12-28T05:55:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-27_clzdtsekap.jpg"
+    },
+    {
       "source": "Rigzone",
       "titre": "Former BP CEO Joins Mercuria as Chair",
       "lien": "https://www.rigzone.com/news/wire/former_bp_ceo_joins_mercuria_as_chair-27-dec-2026-185404-article/?rss=true",
@@ -16134,237 +16239,6 @@
       "lien": "https://www.ogj.com/general-interest/economics-markets/news/55408418/sp-global-canadian-oil-sands-output-set-for-record-35-million-b-d-in-2026",
       "date": "2026-09-29T16:44:49+00:00",
       "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/09/6abbd545c506009d6e2dc276-oil_sands.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "EIA USA Demand Forecast Raised for 2026, Dropped for 2027",
-      "lien": "https://www.rigzone.com/news/eia_usa_demand_forecast_raised_for_2026_dropped_for_2027-29-sep-2026-184731-article/?rss=true",
-      "date": "2026-09-29T14:45:15+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/EIA-USA-Demand-Forecast-Raised-for-2026-Dropped-for-2027-184731-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Shell Greenlights Project to Double LNG Canada Capacity",
-      "lien": "https://www.rigzone.com/news/shell_greenlights_project_to_double_lng_canada_capacity-29-sep-2026-184730-article/?rss=true",
-      "date": "2026-09-29T14:30:30+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Shell-Greenlights-Project-to-Double-LNG-Canada-Capacity-184730-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Oman to Boost Oil Storage",
-      "lien": "https://www.rigzone.com/news/wire/oman_to_boost_oil_storage-29-sep-2026-184728-article/?rss=true",
-      "date": "2026-09-29T13:48:05+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Oman-to-Boost-Oil-Storage-184728-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Perenco Signs Preliminary Agreement to Electrify Production offshore Brazil",
-      "lien": "https://www.rigzone.com/news/perenco_signs_preliminary_agreement_to_electrify_production_offshore_brazil-29-sep-2026-184727-article/?rss=true",
-      "date": "2026-09-29T13:27:11+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Perenco-Signs-Preliminary-Agreement-to-Electrify-Production-offshore-Brazil-184727-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Uniper Agrees Major SAF Offtake with Arcadia",
-      "lien": "https://www.rigzone.com/news/uniper_agrees_major_saf_offtake_with_arcadia-29-sep-2026-184726-article/?rss=true",
-      "date": "2026-09-29T12:34:13+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Uniper-Agrees-Major-SAF-Offtake-with-Arcadia-184726-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Texas Oil Regulator Urges Operators to Report Theft",
-      "lien": "https://www.rigzone.com/news/texas_oil_regulator_urges_operators_to_report_theft-29-sep-2026-184725-article/?rss=true",
-      "date": "2026-09-29T12:06:53+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Texas-Oil-Regulator-Urges-Operators-to-Report-Theft-184725-1200x628.png"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "India Looks to Boost Exploration as Hormuz Crisis Threatens Supply",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/India-Looks-to-Boost-Exploration-as-Hormuz-Crisis-Threatens-Supply.html",
-      "date": "2026-09-29T11:30:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-29_q3ludl19ca.jpg"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "SOCAR Expands International Partnerships",
-      "lien": "https://www.rigzone.com/news/socar_expands_international_partnerships-29-sep-2026-184724-article/?rss=true",
-      "date": "2026-09-29T10:52:41+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/SOCAR-Expands-International-Partnerships-184724-1200x628.png"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Saudi Arabia Restarts Red Sea Crude Oil Loadings",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Saudi-Arabia-Restarts-Red-Sea-Crude-Oil-Loadings.html",
-      "date": "2026-09-29T10:30:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-29_7eqjv3hylg.jpg"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Oil Risk Premium Is Becoming Structural",
-      "lien": "https://www.rigzone.com/news/oil_risk_premium_is_becoming_structural-29-sep-2026-184723-article/?rss=true",
-      "date": "2026-09-29T10:16:50+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Oil-Risk-Premium-Is-Becoming-Structural-184723-1200x628.png"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "India Unlikely to Ditch Russian Oil Despite Trump's 100% Tariff Threat",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/India-Unlikely-to-Ditch-Russian-Oil-Despite-Trumps-100-Tariff-Threat.html",
-      "date": "2026-09-29T09:30:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-29_deapuj2ifl.jpg"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Court Pauses $16B Dangote Refinery Project in Kenya",
-      "lien": "https://www.rigzone.com/news/wire/court_pauses_16b_dangote_refinery_project_in_kenya-29-sep-2026-184722-article/?rss=true",
-      "date": "2026-09-29T09:06:09+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Court-Pauses-16B-Dangote-Refinery-Project-in-Kenya-184722-1200x628.png"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "Insights: Prioritizing process safety management across the refining industry (Pt. II)",
-      "lien": "https://www.ogj.com/home/podcast/55407988/insights-prioritizing-process-safety-management-across-the-refining-industry-pt-ii",
-      "date": "2026-09-29T09:00:00+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/09/6aba59364506a5053fc1c124-260928podcast_micid_421589562__ronstik__dreamstime.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Argentina Threatens UK with Court Action Over Falklands Oil Drilling",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Argentina-Threatens-UK-with-Court-Action-Over-Falklands-Oil-Drilling.html",
-      "date": "2026-09-29T08:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-29_on5bomaise.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "China's LNG Imports Set for Second Straight Monthly Drop",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Chinas-LNG-Imports-Set-for-Second-Straight-Monthly-Drop.html",
-      "date": "2026-09-29T07:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-29_ogo5aiskc8.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Oil Extends Rally Despite Higher Hormuz Volume Reports",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Extends-Rally-Despite-Higher-Hormuz-Volume-Reports.html",
-      "date": "2026-09-29T05:19:50+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-29_dqrgwxu476.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Hormuz Rerouting Doubles Cape Traffic Without Delivering a Windfall",
-      "lien": "https://oilprice.com/Energy/Energy-General/Hormuz-Rerouting-Doubles-Cape-Traffic-Without-Delivering-a-Windfall.html",
-      "date": "2026-09-29T00:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-28_fhfq0vbbep.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Why Blocking U.S. Diesel Exports Could Make Fuel More Expensive",
-      "lien": "https://oilprice.com/Energy/Energy-General/Why-Blocking-US-Diesel-Exports-Could-Make-Fuel-More-Expensive.html",
-      "date": "2026-09-28T23:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-28_4rlc1mbiv3.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Standard Chartered: Record CTA Long Bets Are Capping Oil's Upside",
-      "lien": "https://oilprice.com/Energy/Oil-Prices/Standard-Chartered-Record-CTA-Long-Bets-Are-Capping-Oils-Upside.html",
-      "date": "2026-09-28T22:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-28_mswca6ac4b.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "How AI Could Upend the Secretive World of Fuel Trading",
-      "lien": "https://oilprice.com/Energy/Energy-General/How-AI-Could-Upend-the-Secretive-World-of-Fuel-Trading.html",
-      "date": "2026-09-28T21:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-28_dj3scpzmtl.jpg"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Oil Execs Flocking to VEN Set Off Hunt for Golf Clubs",
-      "lien": "https://www.rigzone.com/news/wire/oil_execs_flocking_to_ven_set_off_hunt_for_golf_clubs-28-sep-2026-184719-article/?rss=true",
-      "date": "2026-09-28T21:00:00+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Oil-Execs-Flocking-to-VEN-Set-Off-Hunt-for-Golf-Clubs-184719-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Oil Edges Higher as Supply Tightens",
-      "lien": "https://www.rigzone.com/news/wire/oil_edges_higher_as_supply_tightens-28-sep-2026-184721-article/?rss=true",
-      "date": "2026-09-28T20:12:57+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Oil-Edges-Higher-as-Supply-Tightens-184721-1200x628.png"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "The World Is Entering a New Era of Energy Security",
-      "lien": "https://oilprice.com/Energy/Energy-General/The-World-Is-Entering-a-New-Era-of-Energy-Security.html",
-      "date": "2026-09-28T20:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-28_kiuxjmaocg.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Europe’s Gas Forecasts Are Not an Energy Strategy",
-      "lien": "https://oilprice.com/Energy/Natural-Gas/Europes-Gas-Forecasts-Are-Not-an-Energy-Strategy.html",
-      "date": "2026-09-28T19:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-28_ctustqsoev.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "U.S. Strategic Petroleum Reserve Falls to Lowest Level Since 1982",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/US-Strategic-Petroleum-Reserve-Falls-to-Lowest-Level-Since-1982.html",
-      "date": "2026-09-28T18:30:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-28_u0wz9rdfib.jpg"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "Kimmeridge: US shale oil reserve replacement weakens as gas remains abundant",
-      "lien": "https://www.ogj.com/general-interest/economics-markets/news/55408195/kimmeridge-us-shale-oil-reserve-replacement-weakens-as-gas-remains-abundant",
-      "date": "2026-09-28T18:05:01+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/09/6abaa6a5559d2cfdf91efbba-oil_reserves.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Record Diesel Costs Add Fresh Pressure on UK Economy",
-      "lien": "https://oilprice.com/Energy/Energy-General/Record-Diesel-Costs-Add-Fresh-Pressure-on-UK-Economy.html",
-      "date": "2026-09-28T18:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-28_xkgjy6tqps.jpg"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "Bear River Midstream adds CCO, COO",
-      "lien": "https://www.ogj.com/general-interest/personnel-moves-promotions/news/55408174/bear-river-midstream-adds-cco-coo",
-      "date": "2026-09-28T17:33:10+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/09/6aba9f4ba9cce1d5cc75c033-bear_river_midstream_2.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Russia Tightens Secrecy On Energy Exports",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Tightens-Secrecy-On-Energy-Exports.html",
-      "date": "2026-09-28T17:30:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-28_gnrh0nqytc.jpg"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "North America Adds 15 Rigs WoW, BH Count Shows",
-      "lien": "https://www.rigzone.com/news/north_america_adds_15_rigs_wow_bh_count_shows-28-sep-2026-184720-article/?rss=true",
-      "date": "2026-09-28T14:46:43+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/North-America-Adds-15-Rigs-WoW-BH-Count-Shows-184720-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Eni Wins New Block offshore Indonesia",
-      "lien": "https://www.rigzone.com/news/eni_wins_new_block_offshore_indonesia-28-sep-2026-184717-article/?rss=true",
-      "date": "2026-09-28T13:51:09+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Eni-Wins-New-Block-offshore-Indonesia-184717-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Saudi Arabia's Key Oil Pipeline Starts Exports",
-      "lien": "https://www.rigzone.com/news/wire/saudi_arabias_key_oil_pipeline_starts_exports-28-sep-2026-184718-article/?rss=true",
-      "date": "2026-09-28T13:48:04+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Saudi-Arabias-Key-Oil-Pipeline-Starts-Exports-184718-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "PTTEP Approves Bussabong Gas Project",
-      "lien": "https://www.rigzone.com/news/pttep_approves_bussabong_gas_project-28-sep-2026-184716-article/?rss=true",
-      "date": "2026-09-28T13:19:09+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/PTTEP-Approves-Bussabong-Gas-Project-184716-1200x628.png"
     },
     {
       "source": "EIA",
