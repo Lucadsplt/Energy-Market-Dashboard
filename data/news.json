@@ -2,6 +2,62 @@
   "articles": [
     {
       "source": "OilPrice",
+      "titre": "Grid Constraints Threaten UK Truck and Bus Electrification Goals",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Grid-Constraints-Threaten-UK-Truck-and-Bus-Electrification-Goals.html",
+      "date": "2026-12-28T17:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-28_p5w0wcknz4.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "War and Sanctions Are Driving Iran Into the Arms of the Taliban",
+      "lien": "https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html",
+      "date": "2026-12-28T17:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-27_xl5fojyqms.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Nigeria and Algeria Advance $13 Billion Trans-Saharan Gas Pipeline",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-and-Algeria-Advance-13-Billion-Trans-Saharan-Gas-Pipeline.html",
+      "date": "2026-12-28T16:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-28_jynzvpbc7f.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Rare Earth Stocks Climb as Trump Lets China Chip Bill Pass",
+      "lien": "https://oilprice.com/Metals/Commodities/Rare-Earth-Stocks-Climb-as-Trump-Lets-China-Chip-Bill-Pass.html",
+      "date": "2026-12-28T16:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-28_0qqnmzcyhe.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Gazprom Starts Work on 2 Northern Gas Pipelines in Domestic Expansion",
+      "lien": "https://www.rigzone.com/news/gazprom_starts_work_on_2_northern_gas_pipelines_in_domestic_expansion-28-dec-2026-185415-article/?rss=true",
+      "date": "2026-12-28T15:51:14+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Gazprom-Starts-Work-on-2-Northern-Gas-Pipelines-in-Domestic-Expansion-185415-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "North America Drops More Than 60 Rigs Week on Week",
+      "lien": "https://www.rigzone.com/news/north_america_drops_more_than_60_rigs_week_on_week-28-dec-2026-185414-article/?rss=true",
+      "date": "2026-12-28T15:32:47+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/North-America-Drops-More-Than-60-Rigs-Week-on-Week-185414-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "U.S. Oil Reserve Sinks to 255.7 Million Barrels, Lowest Since 1982",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/US-Oil-Reserve-Sinks-to-2557-Million-Barrels-Lowest-Since-1982.html",
+      "date": "2026-12-28T15:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-28_ofdkqctkcw.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Petroecuador Halts Output at Key Refinery",
+      "lien": "https://www.rigzone.com/news/wire/petroecuador_halts_output_at_key_refinery-28-dec-2026-185412-article/?rss=true",
+      "date": "2026-12-28T15:21:41+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Petroecuador-Halts-Output-at-Key-Refinery-185412-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
       "titre": "The 10 Biggest Energy Stories of 2026",
       "lien": "https://oilprice.com/Energy/Energy-General/The-10-Biggest-Energy-Stories-of-2026.html",
       "date": "2026-12-28T15:00:00+00:00",
@@ -16232,13 +16288,6 @@
       "lien": "https://oilprice.com/Energy/Energy-General/Trump-and-Xi-Buy-Time-But-Solve-Almost-Nothing.html",
       "date": "2026-09-29T18:00:00+00:00",
       "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-29_wtjubvcpna.jpg"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "S&P Global: Canadian oil sands output set for record 3.5 million b/d in 2026",
-      "lien": "https://www.ogj.com/general-interest/economics-markets/news/55408418/sp-global-canadian-oil-sands-output-set-for-record-35-million-b-d-in-2026",
-      "date": "2026-09-29T16:44:49+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/09/6abbd545c506009d6e2dc276-oil_sands.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
     },
     {
       "source": "EIA",
