@@ -1,6 +1,41 @@
 {
   "articles": [
     {
+      "source": "OilPrice",
+      "titre": "UAE’s Economy to Surge 9.4% in 2027 as Oil Output Jumps",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/UAEs-Economy-to-Surge-94-in-2027-as-Oil-Output-Jumps.html",
+      "date": "2026-12-29T15:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-29_sy5oqkfhpz.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Why Trump Is Taking Aim at Cuba’s Drone Arsenal",
+      "lien": "https://oilprice.com/Geopolitics/North-America/Why-Trump-Is-Taking-Aim-at-Cubas-Drone-Arsenal.html",
+      "date": "2026-12-29T15:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-28_lremldbwpj.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Iberdrola Secures EIB Electrification Financing",
+      "lien": "https://www.rigzone.com/news/iberdrola_secures_eib_electrification_financing-29-dec-2026-185422-article/?rss=true",
+      "date": "2026-12-29T14:50:12+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Iberdrola-Secures-EIB-Electrification-Financing-185422-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "UK Urged to Boost Battery Recycling to Source Critical Minerals",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/UK-Urged-to-Boost-Battery-Recycling-to-Source-Critical-Minerals.html",
+      "date": "2026-12-29T14:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-29_d8frevoleh.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Petrovietnam Makes New Oil Discovery in Cuu Long Basin",
+      "lien": "https://www.rigzone.com/news/petrovietnam_makes_new_oil_discovery_in_cuu_long_basin-29-dec-2026-185421-article/?rss=true",
+      "date": "2026-12-29T14:07:02+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Petrovietnam-Makes-New-Oil-Discovery-in-Cuu-Long-Basin-185421-1200x628.png"
+    },
+    {
       "source": "EIA",
       "titre": "U.S. natural gas pipeline exports to Mexico hit record high in 3rd quarter 2026",
       "lien": "https://www.eia.gov/todayinenergy/detail.php?id=68664",
@@ -16239,34 +16274,6 @@
       "lien": "https://www.ogj.com/general-interest/economics-markets/news/55408775/eia-us-crude-oil-inventories-up-900000-bbl",
       "date": "2026-09-30T16:20:35+00:00",
       "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/09/6abd36c28b079825b94ca0d4-ogjrecapsept_30_2026.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "Morningstar DBRS: Global diesel squeeze boosts US refiners",
-      "lien": "https://www.ogj.com/general-interest/economics-markets/news/55408732/morningstar-dbrs-global-diesel-squeeze-boosts-us-refiners",
-      "date": "2026-09-30T15:33:05+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/09/6abd289fc506009d6e302547-dieselgas_oil_exports.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "US seeks to release another 40 million bbl from SPR despite low inventory levels",
-      "lien": "https://www.ogj.com/general-interest/government/news/55408696/us-seeks-to-release-another-40-million-bbl-from-spr-despite-low-inventory-levels",
-      "date": "2026-09-30T14:36:56+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/09/6abd1e15610f41adafbdd73e-260930id_1970553__mary_katherine_wynn__dreamstime.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Analyst Flags 'Dizzying Volatility' for NatGas",
-      "lien": "https://www.rigzone.com/news/analyst_flags_dizzying_volatility_for_natgas-30-sep-2026-184742-article/?rss=true",
-      "date": "2026-09-30T14:34:19+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Analyst-Flags-Dizzying-Volatility-for-NatGas-184742-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Cheniere Notches 22-Year LNG Contract to Supply Petrobras",
-      "lien": "https://www.rigzone.com/news/cheniere_notches_22year_lng_contract_to_supply_petrobras-30-sep-2026-184741-article/?rss=true",
-      "date": "2026-09-30T14:28:24+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Cheniere-Notches-22Year-LNG-Contract-to-Supply-Petrobras-184741-1200x628.png"
     },
     {
       "source": "EIA",
