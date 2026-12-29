@@ -1,6 +1,90 @@
 {
   "articles": [
     {
+      "source": "EIA",
+      "titre": "U.S. natural gas pipeline exports to Mexico hit record high in 3rd quarter 2026",
+      "lien": "https://www.eia.gov/todayinenergy/detail.php?id=68664",
+      "date": "2026-12-29T14:00:00+00:00",
+      "image": null
+    },
+    {
+      "source": "Rigzone",
+      "titre": "There's No Longer a Single Most Likely Future for Energy",
+      "lien": "https://www.rigzone.com/news/theres_no_longer_a_single_most_likely_future_for_energy-29-dec-2026-185420-article/?rss=true",
+      "date": "2026-12-29T13:41:35+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Theres-No-Longer-a-Single-Most-Likely-Future-for-Energy-185420-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Australia Braces for Power Cuts Amid Extreme Heat and Winds",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Australia-Braces-for-Power-Cuts-Amid-Extreme-Heat-and-Winds.html",
+      "date": "2026-12-29T13:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-29_cwcvqsoxiw.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Iraq Trucks Crude to Syria as Hormuz Attacks Mount",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Trucks-Crude-to-Syria-as-Hormuz-Attacks-Mount.html",
+      "date": "2026-12-29T12:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-29_pad2nhgn6i.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Eni Completes Acquisition of Prax Service Stations in Europe",
+      "lien": "https://www.rigzone.com/news/eni_completes_acquisition_of_prax_service_stations_in_europe-29-dec-2026-185419-article/?rss=true",
+      "date": "2026-12-29T12:04:34+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Eni-Completes-Acquisition-of-Prax-Service-Stations-in-Europe-185419-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Tanker Giants Rake In $27 Billion as Hormuz Crisis Sends Rates Soaring",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Tanker-Giants-Rake-In-27-Billion-as-Hormuz-Crisis-Sends-Rates-Soaring.html",
+      "date": "2026-12-29T11:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-29_nwmo83nlpa.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Dryad Warns Vessels Carrying Energy Cargoes to Cuba",
+      "lien": "https://www.rigzone.com/news/dryad_warns_vessels_carrying_energy_cargoes_to_cuba-29-dec-2026-185418-article/?rss=true",
+      "date": "2026-12-29T10:38:18+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Dryad-Warns-Vessels-Carrying-Energy-Cargoes-to-Cuba-185418-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Experts Question Trump’s Claim That Cuba Threatened U.S. Oil Refineries",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Experts-Question-Trumps-Claim-That-Cuba-Threatened-US-Oil-Refineries.html",
+      "date": "2026-12-29T09:45:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-29_3vidjxybrm.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Argentina Set to Resume Oil Imports Despite Record Production",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Argentina-Set-to-Resume-Oil-Imports-Despite-Record-Production.html",
+      "date": "2026-12-29T08:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-29_tqhnfkhrbb.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Iraq Sends Another Oil Cargo via Syria",
+      "lien": "https://www.rigzone.com/news/wire/iraq_sends_another_oil_cargo_via_syria-29-dec-2026-185417-article/?rss=true",
+      "date": "2026-12-29T07:57:04+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Iraq-Sends-Another-Oil-Cargo-via-Syria-185417-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Another Qatari LNG Carrier Hit in the Strait of Hormuz",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Another-Qatari-LNG-Carrier-Hit-in-the-Strait-of-Hormuz.html",
+      "date": "2026-12-29T07:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-29_d24rjnbo7e.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html",
+      "date": "2026-12-29T06:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-29_9a6biwpypf.jpg"
+    },
+    {
       "source": "OilPrice",
       "titre": "Is Greece Europe’s Last Great Gas Exploration Frontier?",
       "lien": "https://oilprice.com/Energy/Natural-Gas/Is-Greece-Europes-Last-Great-Gas-Exploration-Frontier.html",
@@ -16183,104 +16267,6 @@
       "lien": "https://www.rigzone.com/news/cheniere_notches_22year_lng_contract_to_supply_petrobras-30-sep-2026-184741-article/?rss=true",
       "date": "2026-09-30T14:28:24+00:00",
       "image": "https://images.rigzone.com/images/news/articles/Cheniere-Notches-22Year-LNG-Contract-to-Supply-Petrobras-184741-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "China Oil Comeback Loses Steam",
-      "lien": "https://www.rigzone.com/news/wire/china_oil_comeback_loses_steam-30-sep-2026-184739-article/?rss=true",
-      "date": "2026-09-30T14:09:54+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/China-Oil-Comeback-Loses-Steam-184739-1200x628.png"
-    },
-    {
-      "source": "EIA",
-      "titre": "U.S. electricity use for electric vehicles increasing at a slower pace in 2026",
-      "lien": "https://www.eia.gov/todayinenergy/detail.php?id=68224",
-      "date": "2026-09-30T14:00:00+00:00",
-      "image": null
-    },
-    {
-      "source": "Rigzone",
-      "titre": "MidOcean Confirms Participation in LNG Canada",
-      "lien": "https://www.rigzone.com/news/midocean_confirms_participation_in_lng_canada-30-sep-2026-184738-article/?rss=true",
-      "date": "2026-09-30T13:30:58+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/MidOcean-Confirms-Participation-in-LNG-Canada-184738-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "KKR Backs New Indian Storage Terminals Developer",
-      "lien": "https://www.rigzone.com/news/kkr_backs_new_indian_storage_terminals_developer-30-sep-2026-184737-article/?rss=true",
-      "date": "2026-09-30T12:57:26+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/KKR-Backs-New-Indian-Storage-Terminals-Developer-184737-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "WTI Discount to Brent Deepens",
-      "lien": "https://www.rigzone.com/news/wti_discount_to_brent_deepens-30-sep-2026-184736-article/?rss=true",
-      "date": "2026-09-30T11:40:33+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/WTI-Discount-to-Brent-Deepens-184736-1200x628.png"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Analysts Cut China's Q4 Crude Import Forecasts by 400,000 Bpd",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Analysts-Cut-Chinas-Q4-Crude-Import-Forecasts-by-400000-Bpd.html",
-      "date": "2026-09-30T11:30:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-30_vwrqsefyxg.jpg"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Leviathan's Israeli Owners Cancel $6.7B Domestic Supply Deal",
-      "lien": "https://www.rigzone.com/news/leviathans_israeli_owners_cancel_67b_domestic_supply_deal-30-sep-2026-184735-article/?rss=true",
-      "date": "2026-09-30T11:06:10+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Leviathans-Israeli-Owners-Cancel-67B-Domestic-Supply-Deal-184735-1200x628.png"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "China’s Thermal Coal Prices Surge to Three-Year High",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Chinas-Thermal-Coal-Prices-Surge-to-Three-Year-High.html",
-      "date": "2026-09-30T10:30:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-30_j2ce7dm8te.jpg"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Russia Extends Diesel Export Ban through October",
-      "lien": "https://www.rigzone.com/news/wire/russia_extends_diesel_export_ban_through_october-30-sep-2026-184733-article/?rss=true",
-      "date": "2026-09-30T10:01:03+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Russia-Extends-Diesel-Export-Ban-through-October-184733-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Great British Energy Opens Its Doors in Aberdeen",
-      "lien": "https://www.rigzone.com/news/great_british_energy_opens_its_doors_in_aberdeen-30-sep-2026-184734-article/?rss=true",
-      "date": "2026-09-30T09:34:56+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Great-British-Energy-Opens-Its-Doors-in-Aberdeen-184734-1200x628.png"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Foreign Investors Pull $3.2 Billion From Indian Markets as Oil Rally Returns",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Foreign-Investors-Pull-32-Billion-From-Indian-Markets-as-Oil-Rally-Returns.html",
-      "date": "2026-09-30T09:30:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-30_oud05hbmcx.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "India Boosts Middle East Oil Imports, Cuts Russian Flows",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/India-Boosts-Middle-East-Oil-Imports-Cuts-Russian-Flows.html",
-      "date": "2026-09-30T08:30:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-30_qint2zigab.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "JP Morgan, Goldman Diverge on Hormuz Oil Flow Estimates",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/JP-Morgan-Goldman-Diverge-on-Hormuz-Oil-Flow-Estimates.html",
-      "date": "2026-09-30T07:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-30_sept58fpec.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Oil Prices Climb as Trump Rules Out Easing Iran Sanctions",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Climb-as-Trump-Rules-Out-Easing-Iran-Sanctions.html",
-      "date": "2026-09-30T05:37:03+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-09-30_96gqwktivy.jpg"
     },
     {
       "source": "EIA",
