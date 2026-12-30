@@ -2,10 +2,101 @@
   "articles": [
     {
       "source": "OilPrice",
+      "titre": "China’s Diesel Exports Set for 40% Jump in January",
+      "lien": "https://oilprice.com/Energy/Energy-General/Chinas-Diesel-Exports-Set-for-40-Jump-in-January.html",
+      "date": "2026-12-30T20:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-30_g0nfr2pj9y.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Yamal LNG Exports Appear to Slow Ahead of Import Ban",
+      "lien": "https://www.rigzone.com/news/wire/yamal_lng_exports_appear_to_slow_ahead_of_import_ban-30-dec-2026-185438-article/?rss=true",
+      "date": "2026-12-30T20:00:00+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Yamal-LNG-Exports-Appear-to-Slow-Ahead-of-Import-Ban-185438-1200x628.png"
+    },
+    {
+      "source": "Oil & Gas Journal",
+      "titre": "EIA: US refinery rates fall 225,000 b/d",
+      "lien": "https://www.ogj.com/general-interest/economics-markets/news/55427669/eia-us-refinery-rates-fall-225000-b-d",
+      "date": "2026-12-30T19:27:20+00:00",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/12/6b355a5ca2e8d90b74f34e7a-ogjrecapdecember252026_1.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "China Challenges U.S. AI Dominance With New Global Organization",
+      "lien": "https://oilprice.com/Geopolitics/Asia/China-Challenges-US-AI-Dominance-With-New-Global-Organization.html",
+      "date": "2026-12-30T19:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-29_ughqevnjoc.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Russia's Biggest Arctic LNG Plant Slows Before EU Ban",
+      "lien": "https://oilprice.com/Energy/Natural-Gas/Russias-Biggest-Arctic-LNG-Plant-Slows-Before-EU-Ban.html",
+      "date": "2026-12-30T18:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-30_ibuluppilc.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Brazil's Pre-Salt Mero Oilfield Tops 800,000 Barrels a Day",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Brazils-Pre-Salt-Mero-Oilfield-Tops-800000-Barrels-a-Day.html",
+      "date": "2026-12-30T17:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-30_52dtgr8lnu.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Recruitment Giant Warns AI Is ‘Devouring’ British Jobs",
+      "lien": "https://oilprice.com/Energy/Energy-General/Recruitment-Giant-Warns-AI-Is-Devouring-British-Jobs.html",
+      "date": "2026-12-30T17:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-29_qdzpr6umt3.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Germany Faces Daily Attacks on Its Grids",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Germany-Faces-Daily-Attacks-on-Its-Grids.html",
+      "date": "2026-12-30T16:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-30_ag28pj9k7f.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "US Petroleum Inventories See Major Growth As Year Ends",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/US-Petroleum-Inventories-See-Major-Growth-As-Year-Ends.html",
+      "date": "2026-12-30T15:56:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-30_siqb9j7xzw.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "EIA Raises USA Demand Forecast for 2026, 2027",
+      "lien": "https://www.rigzone.com/news/eia_raises_usa_demand_forecast_for_2026_2027-30-dec-2026-185439-article/?rss=true",
+      "date": "2026-12-30T15:42:36+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/EIA-Raises-USA-Demand-Forecast-for-2026-2027-185439-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Europe Jet Fuel Crack Spread Back to Pre-War Levels",
+      "lien": "https://www.rigzone.com/news/wire/europe_jet_fuel_crack_spread_back_to_prewar_levels-30-dec-2026-185437-article/?rss=true",
+      "date": "2026-12-30T15:31:39+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Europe-Jet-Fuel-Crack-Spread-Back-to-PreWar-Levels-185437-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Nigeria Boosts Oil Production as It Targets 2 Million Bpd Next Year",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-Boosts-Oil-Production-as-It-Targets-2-Million-Bpd-Next-Year.html",
+      "date": "2026-12-30T15:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-30_xnvaqi4mhk.jpg"
+    },
+    {
+      "source": "OilPrice",
       "titre": "Russia Pounds Ukraine’s Power Grid Hours Before New Year Cease-Fire",
       "lien": "https://oilprice.com/Energy/Energy-General/Russia-Pounds-Ukraines-Power-Grid-Hours-Before-New-Year-Cease-Fire.html",
       "date": "2026-12-30T15:00:00+00:00",
       "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-30_oqkpblavzd.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "NGL Energy Partners Sells Crude Logistics Business",
+      "lien": "https://www.rigzone.com/news/ngl_energy_partners_sells_crude_logistics_business-30-dec-2026-185435-article/?rss=true",
+      "date": "2026-12-30T14:09:42+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/NGL-Energy-Partners-Sells-Crude-Logistics-Business-185435-1200x628.png"
     },
     {
       "source": "EIA",
@@ -16211,97 +16302,6 @@
       "lien": "https://www.ogj.com/general-interest/companies/news/55409182/matador-outlines-drilling-plans-with-paloma-acquisition-now-closed",
       "date": "2026-10-01T21:17:35+00:00",
       "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/10/6abecddf6a5afbaa55ad64ba-matadorpaloma.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Venezuela’s Oil Exports Drop 9% as Freight Costs Bite",
-      "lien": "https://oilprice.com/Energy/Crude-Oil/Venezuelas-Oil-Exports-Drop-9-as-Freight-Costs-Bite.html",
-      "date": "2026-10-01T21:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-10-01_dklhbynuay.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "China Halts October Fuel Exports as Global Diesel Crunch Deepens",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/China-Halts-October-Fuel-Exports-as-Global-Diesel-Crunch-Deepens.html",
-      "date": "2026-10-01T20:40:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-10-01_wn8molazx6.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "UK Holds Emergency Talks With U.S. as Diesel Crisis Escalates",
-      "lien": "https://oilprice.com/Energy/Energy-General/UK-Holds-Emergency-Talks-With-US-as-Diesel-Crisis-Escalates.html",
-      "date": "2026-10-01T20:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-10-01_qlgy518xwz.jpg"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "India Oil Refiners Shift Tactics",
-      "lien": "https://www.rigzone.com/news/wire/india_oil_refiners_shift_tactics-01-oct-2026-184750-article/?rss=true",
-      "date": "2026-10-01T20:00:00+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/India-Oil-Refiners-Shift-Tactics-184750-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Oil Jumps on Renewed Conflict Fears",
-      "lien": "https://www.rigzone.com/news/wire/oil_jumps_on_renewed_conflict_fears-01-oct-2026-184754-article/?rss=true",
-      "date": "2026-10-01T19:42:58+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Oil-Jumps-on-Renewed-Conflict-Fears-184754-1200x628.png"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Middle East Oil Exports Stage a Remarkable Comeback",
-      "lien": "https://oilprice.com/Energy/Energy-General/Middle-East-Oil-Exports-Stage-a-Remarkable-Comeback.html",
-      "date": "2026-10-01T19:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-10-01_7zsr24ztx3.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Amazon Secures 20 Years of Nuclear Power From Constellation",
-      "lien": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Amazon-Secures-20-Years-of-Nuclear-Power-From-Constellation.html",
-      "date": "2026-10-01T18:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-10-01_7r1sxlnhco.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "BLM Opens 35,000 California Acres to December Oil and Gas Lease Sale",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/BLM-Opens-35000-California-Acres-to-December-Oil-and-Gas-Lease-Sale.html",
-      "date": "2026-10-01T17:30:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-10-01_vtp9bshj0a.jpg"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "Serica Energy completes SNS acquisitions",
-      "lien": "https://www.ogj.com/general-interest/companies/news/55409092/serica-energy-completes-sns-acquisitions",
-      "date": "2026-10-01T17:18:39+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "Oil prices rise amid Chinese fuel export uncertainty, Middle East shipping risks",
-      "lien": "https://www.ogj.com/general-interest/economics-markets/news/55409062/oil-prices-rise-amid-chinese-fuel-export-uncertainty-middle-east-shipping-risks",
-      "date": "2026-10-01T16:14:38+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/10/6abe86aff63581cc85b67153-250930_id196157723__oleg_kachura__dreamstime.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "Magnolia sells non-core South Texas assets, adds Karnes-area acreage during WildFire integration",
-      "lien": "https://www.ogj.com/general-interest/companies/news/55409040/magnolia-sells-non-core-south-texas-assets-adds-karnes-area-acreage-during-wildfire-integration",
-      "date": "2026-10-01T15:44:10+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/10/6abe7b22445979a75b162e83-magnolia2.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "OneSubsea to Deliver Production Systems for Rovuma LNG",
-      "lien": "https://www.rigzone.com/news/onesubsea_to_deliver_production_systems_for_rovuma_lng-01-oct-2026-184753-article/?rss=true",
-      "date": "2026-10-01T15:37:27+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/OneSubsea-to-Deliver-Production-Systems-for-Rovuma-LNG-184753-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "South Korea Takes Steps toward Potential Alaska LNG Investment",
-      "lien": "https://www.rigzone.com/news/south_korea_takes_steps_toward_potential_alaska_lng_investment-01-oct-2026-184752-article/?rss=true",
-      "date": "2026-10-01T15:16:06+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/South-Korea-Takes-Steps-toward-Potential-Alaska-LNG-Investment-184752-1200x628.png"
     },
     {
       "source": "EIA",
