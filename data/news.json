@@ -2,6 +2,90 @@
   "articles": [
     {
       "source": "OilPrice",
+      "titre": "Europe's Gas Prices Sink to Their Lowest Level Since August",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Europes-Gas-Prices-Sink-to-Their-Lowest-Level-Since-August.html",
+      "date": "2026-12-30T13:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-30_38m6ijabwh.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Houthis Claim Attacks on Saudi Energy Facilities as Tanker Is Hit",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Saudi-Energy-Facilities-as-Tanker-Is-Hit.html",
+      "date": "2026-12-30T10:45:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-30_dg1dcm8s0u.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "WoodMac Compares Domestic, Imported Oil Effects on UK",
+      "lien": "https://www.rigzone.com/news/woodmac_compares_domestic_imported_oil_effects_on_uk-30-dec-2026-185432-article/?rss=true",
+      "date": "2026-12-30T10:13:52+00:00",
+      "image": "https://images.rigzone.com/images/rz-facebook.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Iran Says Two More Oil Tankers Explode Near the Strait of Hormuz",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Says-Two-More-Oil-Tankers-Explode-Near-the-Strait-of-Hormuz.html",
+      "date": "2026-12-30T09:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-30_r1qumi9jpn.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Russia Weighs Cuts to Refinery Payouts",
+      "lien": "https://www.rigzone.com/news/wire/russia_weighs_cuts_to_refinery_payouts-30-dec-2026-185429-article/?rss=true",
+      "date": "2026-12-30T08:30:54+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Russia-Weighs-Cuts-to-Refinery-Payouts-185429-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "LNG Tankers Change Course After Trump’s Strikes on Cuba",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/LNG-Tankers-Change-Course-After-Trumps-Strikes-on-Cuba.html",
+      "date": "2026-12-30T08:15:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-30_hpwejl8sgz.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Nigerian Oil Production Stabilizes",
+      "lien": "https://www.rigzone.com/news/nigerian_oil_production_stabilizes-30-dec-2026-185428-article/?rss=true",
+      "date": "2026-12-30T08:13:57+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Nigerian-Oil-Production-Stabilizes-185428-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "India’s Oil Refiners Could Derail the Rupee’s Recovery",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Oil-Refiners-Could-Derail-the-Rupees-Recovery.html",
+      "date": "2026-12-30T07:15:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-30_5yifmjgzda.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Massive-US-Crude-Build-Overshadows-Houthi-Attacks.html",
+      "date": "2026-12-30T06:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-30_qmctko40j8.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Can Saudi Arabia Secure a Houthi Truce in 2027?",
+      "lien": "https://oilprice.com/Geopolitics/Middle-East/Can-Saudi-Arabia-Secure-a-Houthi-Truce-in-2027.html",
+      "date": "2026-12-30T00:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-29_2v4kttlzqd.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Why India Just Joined Trump’s Secretive 100-Year Venezuela Oil Power Play",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/Why-India-Just-Joined-Trumps-Secretive-100-Year-Venezuela-Oil-Power-Play.html",
+      "date": "2026-12-29T23:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-29_e6vciuhnyd.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "API Sees US Crude Inventories Surging",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/API-See-US-Crude-Inventories-Surging.html",
+      "date": "2026-12-29T22:19:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-29_swjqiug2rm.jpg"
+    },
+    {
+      "source": "OilPrice",
       "titre": "Analysts Question Cuba's Threat to U.S. Oil and LNG Exports",
       "lien": "https://oilprice.com/Energy/Crude-Oil/Analysts-Question-Cubas-Threat-to-US-Oil-and-LNG-Exports.html",
       "date": "2026-12-29T22:00:00+00:00",
@@ -16218,104 +16302,6 @@
       "lien": "https://www.eia.gov/todayinenergy/detail.php?id=68244",
       "date": "2026-10-01T14:00:00+00:00",
       "image": null
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Amplitude Energy Goes Ahead with East Coast Supply Project",
-      "lien": "https://www.rigzone.com/news/amplitude_energy_goes_ahead_with_east_coast_supply_project-01-oct-2026-184748-article/?rss=true",
-      "date": "2026-10-01T13:15:35+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Amplitude-Energy-Goes-Ahead-with-East-Coast-Supply-Project-184748-1200x628.png"
-    },
-    {
-      "source": "IFPEN",
-      "titre": "Numéro 61 de Science@ifpen : Spécial \"Sciences et technologies du numérique\"",
-      "lien": "https://www.ifpenergiesnouvelles.fr/article/numero-61-scienceifpen-special-sciences-et-technologies-du-numerique",
-      "date": "2026-10-01T12:22:28+00:00",
-      "image": null
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Analysts Look at WTI-Brent Spread",
-      "lien": "https://www.rigzone.com/news/analysts_look_at_wtibrent_spread-01-oct-2026-184747-article/?rss=true",
-      "date": "2026-10-01T11:45:22+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Analysts-Look-at-WTIBrent-Spread-184747-1200x628.png"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Three Tankers Struck by Unknown Projectiles in Strait of Hormuz",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Three-Tankers-Struck-by-Unknown-Projectiles-in-Strait-of-Hormuz.html",
-      "date": "2026-10-01T11:30:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-10-01_eibygjua7o.jpg"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Eni's Renewables Arm Gets Capital Raise under New Shareholding Structure",
-      "lien": "https://www.rigzone.com/news/enis_renewables_arm_gets_capital_raise_under_new_shareholding_structure-01-oct-2026-184746-article/?rss=true",
-      "date": "2026-10-01T10:55:35+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Enis-Renewables-Arm-Gets-Capital-Raise-under-New-Shareholding-Structure-184746-1200x628.png"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "China Halts Fuel Exports Until Further Notice",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/China-Halts-Fuel-Exports-Until-Further-Notice.html",
-      "date": "2026-10-01T10:30:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-10-01_gd5tdqwyni.jpg"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "JPM Flags 'Remarkable Recovery' for Oil Market",
-      "lien": "https://www.rigzone.com/news/jpm_flags_remarkable_recovery_for_oil_market-01-oct-2026-184745-article/?rss=true",
-      "date": "2026-10-01T10:23:46+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/JPM-Flags-Remarkable-Recovery-for-Oil-Market-184745-1200x628.png"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Taiwan Allocates $13 Billion to Shield Consumers From High Energy Costs",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Taiwan-Allocates-13-Billion-to-Shield-Consumers-From-High-Energy-Costs.html",
-      "date": "2026-10-01T09:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-10-01_yripckc37o.jpg"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "China Fuel Exporters Cancel Some Cargoes",
-      "lien": "https://www.rigzone.com/news/wire/china_fuel_exporters_cancel_some_cargoes-01-oct-2026-184744-article/?rss=true",
-      "date": "2026-10-01T08:39:58+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/China-Fuel-Exporters-Cancel-Some-Cargoes-184744-1200x628.png"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Pakistan Weighs Direct LNG Imports for Power Plants to Ease Energy Crisis",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Pakistan-Weighs-Direct-LNG-Imports-for-Power-Plants-to-Ease-Energy-Crisis.html",
-      "date": "2026-10-01T08:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-10-01_elbe0ch5wr.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Trump Admits Diesel U.S. Export Ban Could Raise Gasoline Prices",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Trump-Admits-Diesel-US-Export-Ban-Could-Raise-Gasoline-Prices.html",
-      "date": "2026-10-01T07:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-10-01_hprxypvcuv.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Brent Tumbles to $96 as Gulf Oil Flows Bounce Back",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Tumbles-to-96-as-Gulf-Oil-Flows-Bounce-Back.html",
-      "date": "2026-10-01T05:17:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-10-01_a3xcczun02.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Iran’s Disappearing Oil Is Becoming Everyone’s Problem",
-      "lien": "https://oilprice.com/Energy/Crude-Oil/Irans-Disappearing-Oil-Is-Becoming-Everyones-Problem.html",
-      "date": "2026-10-01T00:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-30_5fifiuzgxe.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "EU Gas Crunch Forces Rethink of Methane Rules",
-      "lien": "https://oilprice.com/Energy/Natural-Gas/EU-Gas-Crunch-Forces-Rethink-of-Methane-Rules.html",
-      "date": "2026-09-30T23:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-09-30_r8t7iseudw.jpg"
     },
     {
       "source": "EIA",
