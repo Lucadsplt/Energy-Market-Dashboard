@@ -2,10 +2,38 @@
   "articles": [
     {
       "source": "OilPrice",
+      "titre": "Russia Pounds Ukraine’s Power Grid Hours Before New Year Cease-Fire",
+      "lien": "https://oilprice.com/Energy/Energy-General/Russia-Pounds-Ukraines-Power-Grid-Hours-Before-New-Year-Cease-Fire.html",
+      "date": "2026-12-30T15:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-30_oqkpblavzd.jpg"
+    },
+    {
+      "source": "EIA",
+      "titre": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil",
+      "lien": "https://www.eia.gov/todayinenergy/detail.php?id=68684",
+      "date": "2026-12-30T14:00:00+00:00",
+      "image": null
+    },
+    {
+      "source": "OilPrice",
       "titre": "Europe's Gas Prices Sink to Their Lowest Level Since August",
       "lien": "https://oilprice.com/Latest-Energy-News/World-News/Europes-Gas-Prices-Sink-to-Their-Lowest-Level-Since-August.html",
       "date": "2026-12-30T13:30:00+00:00",
       "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-30_38m6ijabwh.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Tamboran Expands Executive Team, Names Sheffield Chair",
+      "lien": "https://www.rigzone.com/news/tamboran_expands_executive_team_names_sheffield_chair-30-dec-2026-185433-article/?rss=true",
+      "date": "2026-12-30T13:13:28+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Tamboran-Expands-Executive-Team-Names-Sheffield-Chair-185433-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Executives Predict Future Henry Hub NatGas Prices",
+      "lien": "https://www.rigzone.com/news/executives_predict_future_henry_hub_natgas_prices-30-dec-2026-185434-article/?rss=true",
+      "date": "2026-12-30T12:45:59+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Executives-Predict-Future-Henry-Hub-NatGas-Prices-185434-1200x628.png"
     },
     {
       "source": "OilPrice",
@@ -16274,34 +16302,6 @@
       "lien": "https://www.rigzone.com/news/south_korea_takes_steps_toward_potential_alaska_lng_investment-01-oct-2026-184752-article/?rss=true",
       "date": "2026-10-01T15:16:06+00:00",
       "image": "https://images.rigzone.com/images/news/articles/South-Korea-Takes-Steps-toward-Potential-Alaska-LNG-Investment-184752-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Rep, Dem Senators Release Bipartisan Permitting Bill",
-      "lien": "https://www.rigzone.com/news/rep_dem_senators_release_bipartisan_permitting_bill-01-oct-2026-184751-article/?rss=true",
-      "date": "2026-10-01T14:43:58+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Rep-Dem-Senators-Release-Bipartisan-Permitting-Bill-184751-1200x628.png"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "US Senate negotiators reach permitting bill deal, ending yearslong impasse",
-      "lien": "https://www.ogj.com/general-interest/government/news/55408949/us-senate-negotiators-reach-permitting-bill-deal-ending-yearslong-impasse",
-      "date": "2026-10-01T14:38:48+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/10/6abe6fc584618bd6941f3271-capitol_landscape_ogj.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Europe Holds Emergency Diesel Talks",
-      "lien": "https://www.rigzone.com/news/wire/europe_holds_emergency_diesel_talks-01-oct-2026-184749-article/?rss=true",
-      "date": "2026-10-01T14:02:34+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Europe-Holds-Emergency-Diesel-Talks-184749-1200x628.png"
-    },
-    {
-      "source": "EIA",
-      "titre": "U.S. exports of propane reached records in the first half of 2026",
-      "lien": "https://www.eia.gov/todayinenergy/detail.php?id=68244",
-      "date": "2026-10-01T14:00:00+00:00",
-      "image": null
     },
     {
       "source": "EIA",
