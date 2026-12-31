@@ -2,6 +2,27 @@
   "articles": [
     {
       "source": "Rigzone",
+      "titre": "Mexico Pushes to Revive Cuba Oil Shipments",
+      "lien": "https://www.rigzone.com/news/wire/mexico_pushes_to_revive_cuba_oil_shipments-31-dec-2026-185446-article/?rss=true",
+      "date": "2026-12-31T13:14:01+00:00",
+      "image": "https://images.rigzone.com/images/rz-facebook.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Trump Weighs Fresh Round of Iran Strikes, Report Says",
+      "lien": "https://www.rigzone.com/news/wire/trump_weighs_fresh_round_of_iran_strikes_report_says-31-dec-2026-185445-article/?rss=true",
+      "date": "2026-12-31T13:06:16+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Trump-Weighs-Fresh-Round-of-Iran-Strikes-Report-Says-185445-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "OPEC Holds Host of Energy Dialogues in December",
+      "lien": "https://www.rigzone.com/news/opec_holds_host_of_energy_dialogues_in_december-31-dec-2026-185444-article/?rss=true",
+      "date": "2026-12-31T12:57:08+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/OPEC-Holds-Host-of-Energy-Dialogues-in-December-185444-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
       "titre": "Analysts Explain Oil Price Rebound",
       "lien": "https://www.rigzone.com/news/analysts_explain_oil_price_rebound-31-dec-2026-185443-article/?rss=true",
       "date": "2026-12-31T12:08:32+00:00",
@@ -16134,90 +16155,6 @@
       "lien": "https://oilprice.com/Latest-Energy-News/World-News/G7-Moves-to-Release-100-Million-Barrels-to-Counter-Diesel-Crisis.html",
       "date": "2026-10-02T15:23:00+00:00",
       "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-10-02_vjnpwcaezt.jpg"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "USA Crude Oil Stocks Rise Almost 1MM Barrels WoW",
-      "lien": "https://www.rigzone.com/news/usa_crude_oil_stocks_rise_almost_1mm_barrels_wow-02-oct-2026-184765-article/?rss=true",
-      "date": "2026-10-02T15:05:29+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/USA-Crude-Oil-Stocks-Rise-Almost-1MM-Barrels-WoW-184765-1200x628.png"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "LNG Shipments Through Hormuz Hit Highest Level Since Iran War Began",
-      "lien": "https://oilprice.com/Energy/Energy-General/LNG-Shipments-Through-Hormuz-Hit-Highest-Level-Since-Iran-War-Began.html",
-      "date": "2026-10-02T15:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-10-02_n380vabpzt.jpg"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "Canada lists Pacific Link as Project of National Interest",
-      "lien": "https://www.ogj.com/pipelines-transportation/pipelines/news/55409286/canada-lists-pacific-link-as-project-of-national-interest",
-      "date": "2026-10-02T14:47:13+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/10/6abfc3a151ac3601f951fd6c-id_14901471__enrique_gomez_tamezdreamstime.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "WTI Whipsaws as Gulf Supply Improves and Middle East Risk Returns",
-      "lien": "https://oilprice.com/Energy/Energy-General/WTI-Whipsaws-as-Gulf-Supply-Improves-and-Middle-East-Risk-Returns.html",
-      "date": "2026-10-02T14:45:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-10-02_4gwmkh35dp.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "U.S. Exit Leaves Iraq With a Militia Problem",
-      "lien": "https://oilprice.com/Energy/Energy-General/US-Exit-Leaves-Iraq-With-a-Militia-Problem.html",
-      "date": "2026-10-02T14:45:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-10-02_a5xuqbn90v.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "The Kremlin Consolidates Power as Russia’s Economic Pain Mounts",
-      "lien": "https://oilprice.com/Geopolitics/Europe/The-Kremlin-Consolidates-Power-as-Russias-Economic-Pain-Mounts.html",
-      "date": "2026-10-02T14:45:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-10-02_7yplc1bsak.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "U.S. Deploys Patriots to Shield Saudi Oil and Qatari Gas Facilities",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/US-Deploys-Patriots-to-Shield-Saudi-Oil-and-Qatari-Gas-Facilities.html",
-      "date": "2026-10-02T14:30:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-10-02_hytv7aocnk.jpg"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "YPF, Eni, XRG target November FID for Argentina LNG",
-      "lien": "https://www.ogj.com/general-interest/news/55409275/ypf-eni-xrg-target-november-fid-for-argentina-lng",
-      "date": "2026-10-02T14:15:34+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
-    },
-    {
-      "source": "IFPEN",
-      "titre": "Flux énergétiques mondiaux 2025 : de nouveaux équilibres se dessinent",
-      "lien": "https://www.ifpenergiesnouvelles.fr/article/flux-energetiques-mondiaux-2025-nouveaux-equilibres-se-dessinent",
-      "date": "2026-10-02T14:03:21+00:00",
-      "image": null
-    },
-    {
-      "source": "EIA",
-      "titre": "U.S. natural gas production reached a record high in July 2026",
-      "lien": "https://www.eia.gov/todayinenergy/detail.php?id=68225",
-      "date": "2026-10-02T14:00:00+00:00",
-      "image": null
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Europe's Soaring Gas Bill Is Sending Utilities Back to Coal",
-      "lien": "https://oilprice.com/Energy/Energy-General/Europes-Soaring-Gas-Bill-Is-Sending-Utilities-Back-to-Coal.html",
-      "date": "2026-10-02T14:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-10-02_mqytdlve2u.jpg"
-    },
-    {
-      "source": "IFPEN",
-      "titre": "IFPEN Energy and Environmental Transition Day 2026 : découvrir les innovations au service de la transition",
-      "lien": "https://www.ifpenergiesnouvelles.fr/article/ifpen-energy-and-environmental-transition-day-2026-decouvrir-les-innovations-au-service-transition",
-      "date": "2026-10-02T13:56:29+00:00",
-      "image": null
     },
     {
       "source": "EIA",

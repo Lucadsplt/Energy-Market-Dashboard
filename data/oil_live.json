@@ -1,9 +1,9 @@
 {
   "brent": {
-    "prix": 89.03,
+    "prix": 88.99,
     "veille": 87.03,
-    "variation": 2.0,
-    "variation_pct": 2.3,
+    "variation": 1.96,
+    "variation_pct": 2.25,
     "heure_utc": "2026-12-31T05:00:00Z",
     "dates": [
       "2026-11-30",
@@ -53,14 +53,14 @@
       90.15,
       89.37,
       87.03,
-      89.03
+      88.99
     ]
   },
   "wti": {
-    "prix": 80.71,
+    "prix": 80.39,
     "veille": 76.36,
-    "variation": 4.35,
-    "variation_pct": 5.7,
+    "variation": 4.03,
+    "variation_pct": 5.28,
     "heure_utc": "2026-12-31T05:00:00Z",
     "dates": [
       "2026-11-30",
@@ -110,7 +110,7 @@
       79.89,
       78.93,
       76.36,
-      80.71
+      80.39
     ]
   }
 }
