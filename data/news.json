@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "source": "OilPrice",
+      "titre": "Central Asia Courts Global Investors as Its Energy Crisis Deepens",
+      "lien": "https://oilprice.com/Energy/Energy-General/Central-Asia-Courts-Global-Investors-as-Its-Energy-Crisis-Deepens.html",
+      "date": "2026-12-31T16:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-30_ow9ucdzhp5.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Rigzone Lists Top 10 2026 Articles",
+      "lien": "https://www.rigzone.com/news/rigzone_lists_top_10_2026_articles-31-dec-2026-185449-article/?rss=true",
+      "date": "2026-12-31T14:46:04+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Rigzone-Lists-Top-10-2026-Articles-185449-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Europe Is Importing LNG at Record Levels",
+      "lien": "https://www.rigzone.com/news/wire/europe_is_importing_lng_at_record_levels-31-dec-2026-185448-article/?rss=true",
+      "date": "2026-12-31T14:39:18+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Europe-Is-Importing-LNG-at-Record-Levels-185448-1200x628.png"
+    },
+    {
       "source": "Rigzone",
       "titre": "Mexico Pushes to Revive Cuba Oil Shipments",
       "lien": "https://www.rigzone.com/news/wire/mexico_pushes_to_revive_cuba_oil_shipments-31-dec-2026-185446-article/?rss=true",
@@ -16092,69 +16113,6 @@
       "lien": "https://www.rigzone.com/news/wire/getting_oil_through_hormuz_is_a_risky_job-03-oct-2026-184762-article/?rss=true",
       "date": "2026-10-03T12:00:01+00:00",
       "image": "https://images.rigzone.com/images/news/articles/Getting-Oil-Through-Hormuz-Is-a-Risky-Job-184762-1200x628.png"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Trump Says South Korea Deal Includes $8.4 Billion U.S. Oil Project",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Trump-Says-South-Korea-Deal-Includes-84-Billion-US-Oil-Project.html",
-      "date": "2026-10-02T21:30:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-10-02_lj3p04fpua.jpg"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Oil Falls as G7 Taps Emergency Supplies",
-      "lien": "https://www.rigzone.com/news/wire/oil_falls_as_g7_taps_emergency_supplies-02-oct-2026-184766-article/?rss=true",
-      "date": "2026-10-02T20:10:17+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Oil-Falls-as-G7-Taps-Emergency-Supplies-184766-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Canada PM Invokes New Powers to Fast-Track Oil Pipeline",
-      "lien": "https://www.rigzone.com/news/wire/canada_pm_invokes_new_powers_to_fasttrack_oil_pipeline-02-oct-2026-184763-article/?rss=true",
-      "date": "2026-10-02T20:00:01+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Canada-PM-Invokes-New-Powers-to-FastTrack-Oil-Pipeline-184763-1200x628.png"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Iranian Oil Starts Flowing to Tajikistan Despite U.S. Sanctions Risk",
-      "lien": "https://oilprice.com/Energy/Energy-General/Iranian-Oil-Starts-Flowing-to-Tajikistan-Despite-US-Sanctions-Risk.html",
-      "date": "2026-10-02T19:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-10-02_nx0f2l6dpw.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "U.S. Oil Drilling Inches Up As Prices Fall",
-      "lien": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Drilling-Inches-Up-As-Prices-Fall.html",
-      "date": "2026-10-02T17:16:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-10-02_uqxclhzddh.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Dated Brent Above $120 Signals a Serious Oil Squeeze",
-      "lien": "https://oilprice.com/Energy/Crude-Oil/Dated-Brent-Above-120-Signals-a-Serious-Oil-Squeeze.html",
-      "date": "2026-10-02T16:50:45+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-10-02_dg01sjqhdy.jpg"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "Chevron Australia extends non-destructive testing contract",
-      "lien": "https://www.ogj.com/general-interest/news/55409324/chevron-australia-extends-non-destructive-testing-contract",
-      "date": "2026-10-02T16:00:09+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "Chevron ups interest in Namibia license with drill-ready prospect",
-      "lien": "https://www.ogj.com/general-interest/companies/news/55409315/chevron-ups-interest-in-namibia-license-with-drill-ready-prospect",
-      "date": "2026-10-02T15:41:30+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/10/6abfd0993f45089d8a61f7e0-260413namibia_id_327002273__juan_alejandro_bernal_.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "G7 Moves to Release 100 Million Barrels to Counter Diesel Crisis",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/G7-Moves-to-Release-100-Million-Barrels-to-Counter-Diesel-Crisis.html",
-      "date": "2026-10-02T15:23:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-10-02_vjnpwcaezt.jpg"
     },
     {
       "source": "EIA",
