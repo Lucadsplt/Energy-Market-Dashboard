@@ -1,6 +1,62 @@
 {
   "articles": [
     {
+      "source": "Rigzone",
+      "titre": "Analysts Explain Oil Price Rebound",
+      "lien": "https://www.rigzone.com/news/analysts_explain_oil_price_rebound-31-dec-2026-185443-article/?rss=true",
+      "date": "2026-12-31T12:08:32+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Analysts-Explain-Oil-Price-Rebound-185443-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Oil’s War Premium Returns With a Vengeance",
+      "lien": "https://oilprice.com/Energy/Oil-Prices/Oils-War-Premium-Returns-With-a-Vengeance.html",
+      "date": "2026-12-31T11:12:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-31_j1pp0fanw5.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "New Stratus Energy to Acquire Majority Stake in 2 Venezuelan Licenses",
+      "lien": "https://www.rigzone.com/news/new_stratus_energy_to_acquire_majority_stake_in_2_venezuelan_licenses-31-dec-2026-185436-article/?rss=true",
+      "date": "2026-12-31T10:41:28+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/New-Stratus-Energy-to-Acquire-Majority-Stake-in-2-Venezuelan-Licenses-185436-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Europe’s New Russia Sanctions Reveal a Deeper Security Fear",
+      "lien": "https://oilprice.com/Geopolitics/Europe/Europes-New-Russia-Sanctions-Reveal-a-Deeper-Security-Fear.html",
+      "date": "2026-12-31T10:36:51+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-31_jppdsvz0lb.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "U.S. Rig Count Posts First Annual Gain Since 2022",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/US-Rig-Count-Holds-at-614-in-Final-Baker-Hughes-Report-of-2026.html",
+      "date": "2026-12-31T09:30:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-31_rvznlxh2lw.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Oil Prices Jump 5.7% as Trump Weighs New Iran Strikes",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html",
+      "date": "2026-12-31T09:28:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-31_ofr4ydvq81.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Top Indian State Refiners Switch to Open Market for Dollars",
+      "lien": "https://www.rigzone.com/news/wire/top_indian_state_refiners_switch_to_open_market_for_dollars-31-dec-2026-185430-article/?rss=true",
+      "date": "2026-12-31T08:00:00+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Top-Indian-State-Refiners-Switch-to-Open-Market-for-Dollars-185430-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Oil Slides as US Crude Stockpiles Surge",
+      "lien": "https://www.rigzone.com/news/wire/oil_slides_as_us_crude_stockpiles_surge-30-dec-2026-185440-article/?rss=true",
+      "date": "2026-12-30T20:41:50+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Oil-Slides-as-US-Crude-Stockpiles-Surge-185440-1200x628.png"
+    },
+    {
       "source": "OilPrice",
       "titre": "China’s Diesel Exports Set for 40% Jump in January",
       "lien": "https://oilprice.com/Energy/Energy-General/Chinas-Diesel-Exports-Set-for-40-Jump-in-January.html",
@@ -16162,146 +16218,6 @@
       "lien": "https://www.ifpenergiesnouvelles.fr/article/ifpen-energy-and-environmental-transition-day-2026-decouvrir-les-innovations-au-service-transition",
       "date": "2026-10-02T13:56:29+00:00",
       "image": null
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "Trump cites $54 billion South Korean plan for Alaska LNG",
-      "lien": "https://www.ogj.com/general-interest/government/news/55409266/trump-cites-54-billion-south-korean-plan-for-alaska-lng",
-      "date": "2026-10-02T13:48:13+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/10/6abfb6e2e01ece1c5873786a-liquefactionfacility.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Japan’s JERA Creates Oil Storage Firm to Manage National Reserve Sites",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Japans-JERA-Creates-Oil-Storage-Firm-to-Manage-National-Reserve-Sites.html",
-      "date": "2026-10-02T13:30:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-10-02_knpk438tif.jpg"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "ConocoPhillips Joins Venture Global's Long-Term LNG Buyers",
-      "lien": "https://www.rigzone.com/news/conocophillips_joins_venture_globals_longterm_lng_buyers-02-oct-2026-184761-article/?rss=true",
-      "date": "2026-10-02T13:26:53+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/ConocoPhillips-Joins-Venture-Globals-LongTerm-LNG-Buyers-184761-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Gunvor Renames Itself",
-      "lien": "https://www.rigzone.com/news/wire/gunvor_renames_itself-02-oct-2026-184760-article/?rss=true",
-      "date": "2026-10-02T13:21:49+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Gunvor-Renames-Itself-184760-1200x628.png"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Alaska LNG Hinges on How Much Asian Buyers Will Pay for Energy Security",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Alaska-LNG-Hinges-on-How-Much-Asian-Buyers-Will-Pay-for-Energy-Security.html",
-      "date": "2026-10-02T12:30:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-10-02_sgcbx6q9u2.jpg"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Iberdrola, GIC Expand Brazilian Power Transmission JV",
-      "lien": "https://www.rigzone.com/news/iberdrola_gic_expand_brazilian_power_transmission_jv-02-oct-2026-184759-article/?rss=true",
-      "date": "2026-10-02T12:19:02+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Iberdrola-GIC-Expand-Brazilian-Power-Transmission-JV-184759-1200x628.png"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Latest Dallas Fed Survey Reveals Theme Among Respondents",
-      "lien": "https://www.rigzone.com/news/latest_dallas_fed_survey_reveals_theme_among_respondents-02-oct-2026-184758-article/?rss=true",
-      "date": "2026-10-02T12:00:46+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Latest-Dallas-Fed-Survey-Reveals-Theme-Among-Respondents-184758-1200x628.png"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "WTI Sinks Nearly 4% as EU Weighs Emergency Stockpile Release",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/WTI-Sinks-Nearly-4-as-EU-Weighs-Emergency-Stockpile-Release.html",
-      "date": "2026-10-02T11:02:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-10-02_r9ybvww0tf.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "JERA CEO Warns LNG Prices Have Further to Climb",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/JERA-CEO-Warns-LNG-Prices-Have-Further-to-Climb.html",
-      "date": "2026-10-02T10:30:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-10-02_lhrwxtjwco.jpg"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Oil Prices Come Under Pressure",
-      "lien": "https://www.rigzone.com/news/oil_prices_come_under_pressure-02-oct-2026-184757-article/?rss=true",
-      "date": "2026-10-02T09:36:44+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Oil-Prices-Come-Under-Pressure-184757-1200x628.png"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "UN Says Global Fuel Subsidies Could Top $1 Trillion",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/UN-Says-Global-Fuel-Subsidies-Could-Top-1-Trillion.html",
-      "date": "2026-10-02T09:30:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-10-02_tfk1zsfjkc.jpg"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Chevron Replenishes Exploration Stake in Namibian Orange Basin",
-      "lien": "https://www.rigzone.com/news/chevron_replenishes_exploration_stake_in_namibian_orange_basin-02-oct-2026-184756-article/?rss=true",
-      "date": "2026-10-02T09:08:10+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Chevron-Replenishes-Exploration-Stake-in-Namibian-Orange-Basin-184756-1200x628.png"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "U.S. Diesel Export Ban Would Hit Latin America Hardest: Goldman",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/US-Diesel-Export-Ban-Would-Hit-Latin-America-Hardest-Goldman.html",
-      "date": "2026-10-02T08:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-10-02_sibdsxeerh.jpg"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Iran Wants Sanctions Eased to Allow Back Nuclear Inspectors",
-      "lien": "https://www.rigzone.com/news/wire/iran_wants_sanctions_eased_to_allow_back_nuclear_inspectors-02-oct-2026-184755-article/?rss=true",
-      "date": "2026-10-02T07:41:30+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Iran-Wants-Sanctions-Eased-to-Allow-Back-Nuclear-Inspectors-184755-1200x628.png"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "ConocoPhillips Signs 20-Year LNG Deal With Venture Global",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/ConocoPhillips-Signs-20-Year-LNG-Deal-With-Venture-Global.html",
-      "date": "2026-10-02T07:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-10-02_7ahwxmoje6.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Brent Holds Above $102 as Gulf Export Rebound Offsets U.S. Military Moves",
-      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Holds-Above-102-as-Gulf-Export-Rebound-Offsets-US-Military-Moves.html",
-      "date": "2026-10-02T05:06:59+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-10-02_6vu3ks1ta5.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "5 Energy ETFs That Have Soared in 2026",
-      "lien": "https://oilprice.com/Energy/Energy-General/5-Energy-ETFs-That-Have-Soared-in-2026.html",
-      "date": "2026-10-02T00:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-10-01_y70atldehg.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "China Targets Solid-State Battery Dominance by 2030",
-      "lien": "https://oilprice.com/Energy/Energy-General/China-Targets-Solid-State-Battery-Dominance-by-2030.html",
-      "date": "2026-10-01T23:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-10-01_7qspuewbdh.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Power Demand Is Surging Faster Than Grids Can Keep Up",
-      "lien": "https://oilprice.com/Energy/Energy-General/Power-Demand-Is-Surging-Faster-Than-Grids-Can-Keep-Up.html",
-      "date": "2026-10-01T22:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-10-01_fekzd2ptyw.jpg"
-    },
-    {
-      "source": "Oil & Gas Journal",
-      "titre": "Matador outlines drilling plans with Paloma acquisition now closed",
-      "lien": "https://www.ogj.com/general-interest/companies/news/55409182/matador-outlines-drilling-plans-with-paloma-acquisition-now-closed",
-      "date": "2026-10-01T21:17:35+00:00",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/10/6abecddf6a5afbaa55ad64ba-matadorpaloma.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630"
     },
     {
       "source": "EIA",
