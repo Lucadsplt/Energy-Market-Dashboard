@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "source": "OilPrice",
+      "titre": "Democrats Prepare to Challenge Trump’s Grip on US Foreign Policy",
+      "lien": "https://oilprice.com/Energy/Energy-General/Democrats-Prepare-to-Challenge-Trumps-Grip-on-US-Foreign-Policy.html",
+      "date": "2027-01-01T22:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-30_u6l4h8blwc.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Mexico Bets Billions on Renewables After Years of Oil and Gas Dominance",
+      "lien": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Mexico-Bets-Billions-on-Renewables-After-Years-of-Oil-and-Gas-Dominance.html",
+      "date": "2027-01-01T18:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-30_xr6borvgl8.jpg"
+    },
+    {
       "source": "Rigzone",
       "titre": "Karpowership Deploys 1st of 2 Power Barges in Venezuela",
       "lien": "https://www.rigzone.com/news/wire/karpowership_deploys_1st_of_2_power_barges_in_venezuela-01-jan-2027-185431-article/?rss=true",
@@ -16134,27 +16148,6 @@
       "lien": "https://www.rigzone.com/news/uniper_biotrend_plan_to_produce_biogas_in_turkiye_for_europe-04-oct-2026-184764-article/?rss=true",
       "date": "2026-10-04T11:00:00+00:00",
       "image": "https://images.rigzone.com/images/news/articles/Uniper-Biotrend-Plan-to-Produce-Biogas-in-Turkiye-for-Europe-184764-1200x628.png"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Could White Hydrogen Succeed Where Green Hydrogen Stumbled?",
-      "lien": "https://oilprice.com/Energy/Energy-General/Could-White-Hydrogen-Succeed-Where-Green-Hydrogen-Stumbled.html",
-      "date": "2026-10-03T21:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-10-02_n6ufxcvo7a.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "Iran Is Losing Some of Its Leverage Over the Strait of Hormuz",
-      "lien": "https://oilprice.com/Energy/Energy-General/Iran-Is-Losing-Some-of-Its-Leverage-Over-the-Strait-of-Hormuz.html",
-      "date": "2026-10-03T19:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-10-02_pof87iuacd.jpg"
-    },
-    {
-      "source": "OilPrice",
-      "titre": "New Research Strengthens the Link Between Warming and Extreme Weather",
-      "lien": "https://oilprice.com/The-Environment/Global-Warming/New-Research-Strengthens-the-Link-Between-Warming-and-Extreme-Weather.html",
-      "date": "2026-10-03T17:00:00+00:00",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-10-02_w8pwqhyzlo.jpg"
     },
     {
       "source": "EIA",
