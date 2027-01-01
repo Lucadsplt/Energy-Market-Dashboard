@@ -1,6 +1,69 @@
 {
   "articles": [
     {
+      "source": "Rigzone",
+      "titre": "Karpowership Deploys 1st of 2 Power Barges in Venezuela",
+      "lien": "https://www.rigzone.com/news/wire/karpowership_deploys_1st_of_2_power_barges_in_venezuela-01-jan-2027-185431-article/?rss=true",
+      "date": "2027-01-01T13:00:00+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Karpowership-Deploys-1st-of-2-Power-Barges-in-Venezuela-185431-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Mexico Pushes to Revive Cuba Oil Shipments",
+      "lien": "https://www.rigzone.com/news/wire/mexico_pushes_to_revive_cuba_oil_shipments-01-jan-2027-185446-article/?rss=true",
+      "date": "2027-01-01T11:00:00+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Mexico-Pushes-to-Revive-Cuba-Oil-Shipments-185446-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "China's Economic Support to Cuba Faces Test",
+      "lien": "https://www.rigzone.com/news/wire/chinas_economic_support_to_cuba_faces_test-01-jan-2027-185452-article/?rss=true",
+      "date": "2027-01-01T10:00:00+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Chinas-Economic-Support-to-Cuba-Faces-Test-185452-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Stellantis Offloads Stake in USA Battery JV",
+      "lien": "https://www.rigzone.com/news/wire/stellantis_offloads_stake_in_usa_battery_jv-01-jan-2027-185453-article/?rss=true",
+      "date": "2027-01-01T09:00:00+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Stellantis-Offloads-Stake-in-USA-Battery-JV-185453-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Turkey Plans to Curb Fuel Tax Hikes",
+      "lien": "https://www.rigzone.com/news/wire/turkey_plans_to_curb_fuel_tax_hikes-01-jan-2027-185454-article/?rss=true",
+      "date": "2027-01-01T09:00:00+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Turkey-Plans-to-Curb-Fuel-Tax-Hikes-185454-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "USA Crude Oil Stocks Rise 5MM Barrels Week on Week",
+      "lien": "https://www.rigzone.com/news/usa_crude_oil_stocks_rise_5mm_barrels_week_on_week-01-jan-2027-185442-article/?rss=true",
+      "date": "2027-01-01T07:00:00+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/USA-Crude-Oil-Stocks-Rise-5MM-Barrels-Week-on-Week-185442-1200x628.png"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "China LNG Imports Set For 8-Year Low",
+      "lien": "https://www.rigzone.com/news/wire/china_lng_imports_set_for_8year_low-01-jan-2027-185450-article/?rss=true",
+      "date": "2027-01-01T07:00:00+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/China-LNG-Imports-Set-For-8Year-Low-185450-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Libya’s Oil Revival Faces a Crisis of Confidence",
+      "lien": "https://oilprice.com/Energy/Crude-Oil/Libyas-Oil-Revival-Faces-a-Crisis-of-Confidence.html",
+      "date": "2027-01-01T00:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-30_xypzjn2brl.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Trump’s Proposed 50% Tariffs Threaten North America’s Auto Industry",
+      "lien": "https://oilprice.com/Energy/Energy-General/Trumps-Proposed-50-Tariffs-Threaten-North-Americas-Auto-Industry.html",
+      "date": "2026-12-31T22:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-30_8yqxld9bfs.jpg"
+    },
+    {
       "source": "OilPrice",
       "titre": "Central Asia Courts Global Investors as Its Energy Crisis Deepens",
       "lien": "https://oilprice.com/Energy/Energy-General/Central-Asia-Courts-Global-Investors-as-Its-Energy-Crisis-Deepens.html",
@@ -16099,20 +16162,6 @@
       "lien": "https://oilprice.com/Energy/Energy-General/Latin-America-Could-Double-Its-Onshore-Wind-Capacity-by-2035.html",
       "date": "2026-10-03T15:00:00+00:00",
       "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-10-02_da8w4pks2i.jpg"
-    },
-    {
-      "source": "IFPEN",
-      "titre": "Fête de la science : venez à la rencontre des chercheurs d’IFPEN !",
-      "lien": "https://www.ifpenergiesnouvelles.fr/article/fete-science-venez-rencontre-des-chercheurs-difpen",
-      "date": "2026-10-03T12:19:31+00:00",
-      "image": null
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Getting Oil Through Hormuz Is a Risky Job",
-      "lien": "https://www.rigzone.com/news/wire/getting_oil_through_hormuz_is_a_risky_job-03-oct-2026-184762-article/?rss=true",
-      "date": "2026-10-03T12:00:01+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Getting-Oil-Through-Hormuz-Is-a-Risky-Job-184762-1200x628.png"
     },
     {
       "source": "EIA",
