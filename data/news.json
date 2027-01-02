@@ -2,6 +2,34 @@
   "articles": [
     {
       "source": "OilPrice",
+      "titre": "Deadly Airstrikes Sweep Iraq as U.S. Embassy Comes Under Attack",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/Deadly-Airstrikes-Sweep-Iraq-as-US-Embassy-Comes-Under-Attack.html",
+      "date": "2027-01-02T09:42:39+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2027-01-02_70wbdxzgt1.jpg"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "U.S. and Israel Reignite Iran War With Massive Wave of Strikes",
+      "lien": "https://oilprice.com/Latest-Energy-News/World-News/US-and-Israel-Reignite-Iran-War-With-Massive-Wave-of-Strikes.html",
+      "date": "2027-01-02T09:09:29+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2027-01-02_qkflkxuyp9.jpg"
+    },
+    {
+      "source": "Rigzone",
+      "titre": "Israel Reviews Domestic Gas Needs before Setting Export Policy",
+      "lien": "https://www.rigzone.com/news/wire/israel_reviews_domestic_gas_needs_before_setting_export_policy-02-jan-2027-185441-article/?rss=true",
+      "date": "2027-01-02T08:00:00+00:00",
+      "image": "https://images.rigzone.com/images/news/articles/Israel-Reviews-Domestic-Gas-Needs-before-Setting-Export-Policy-185441-1200x628.png"
+    },
+    {
+      "source": "OilPrice",
+      "titre": "Cuba’s Critical Minerals Come Under Scrutiny After U.S. Strike",
+      "lien": "https://oilprice.com/Energy/Energy-General/Cubas-Critical-Minerals-Come-Under-Scrutiny-After-US-Strike.html",
+      "date": "2027-01-01T23:00:00+00:00",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-30_nsbj1oobxp.jpg"
+    },
+    {
+      "source": "OilPrice",
       "titre": "Democrats Prepare to Challenge Trump’s Grip on US Foreign Policy",
       "lien": "https://oilprice.com/Energy/Energy-General/Democrats-Prepare-to-Challenge-Trumps-Grip-on-US-Foreign-Policy.html",
       "date": "2027-01-01T22:00:00+00:00",
@@ -16141,13 +16169,6 @@
       "lien": "https://oilprice.com/Energy/Energy-General/Private-Equity-Firms-Double-Down-on-Fossil-Fuels.html",
       "date": "2026-10-04T15:00:00+00:00",
       "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-10-02_qfcnga6emn.jpg"
-    },
-    {
-      "source": "Rigzone",
-      "titre": "Uniper, Biotrend Plan to Produce Biogas in Turkiye for Europe",
-      "lien": "https://www.rigzone.com/news/uniper_biotrend_plan_to_produce_biogas_in_turkiye_for_europe-04-oct-2026-184764-article/?rss=true",
-      "date": "2026-10-04T11:00:00+00:00",
-      "image": "https://images.rigzone.com/images/news/articles/Uniper-Biotrend-Plan-to-Produce-Biogas-in-Turkiye-for-Europe-184764-1200x628.png"
     },
     {
       "source": "EIA",
